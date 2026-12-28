@@ -1,5 +1,7 @@
 # Observatoire de la demande technologique publique
 
+[Cycle 12 · Achats récurrents, prix et transmissions](ETUDE_12.md) · [Veille](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/#veille) · [API v2](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v2/index.json)
+
 [Explorer les trois exercices](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site) · [Résultats et limites du cycle 11](ETUDE_11.md) · [API](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v1/index.json)
 
 [Cycle 10 · Résultats et réserves](ETUDE_10.md) · [Suites contractuelles](SUITES_10.md) · [Base et veille](UTILISATION.md)
