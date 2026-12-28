@@ -1,0 +1,29 @@
+name: Veille des avis instruits
+on:
+  push:
+    branches: [main, programme/registres-et-decisions-2027]
+    paths: [demande/avis_annuels.csv, demande/profil.json, scripts/veille11.py]
+permissions:
+  contents: read
+jobs:
+  comparer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: true
+      - name: Comparer avec la version précédant la mise à jour
+        env:
+          BASE: ${{ github.event.before }}
+        run: |
+          set -eu
+          git fetch --no-tags --depth=1 origin "$BASE"
+          git show "${BASE}:demande/avis_annuels.csv" > "$RUNNER_TEMP/avant.csv"
+          python3 -m scripts.veille11 "$RUNNER_TEMP/avant.csv" demande/profil.json flux
+      - uses: actions/upload-artifact@v4
+        with:
+          name: veille-avis
+          path: flux/
+          if-no-files-found: error
