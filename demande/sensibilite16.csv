@@ -1,0 +1,21 @@
+paire;fonction;a;b;seuil_volume_A_sur_B;variation_5;variation_10;variation_20;variation_30;variation_50;reserve
+1;assurance automobile;1000696.65;1021216.55;0.979906;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;harmoniser fiscalité et période
+2;assurance dommages aux biens;63518.0;63146.88;1.005877;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;garanties à rapprocher
+3;assurance responsabilité civile;58793.0;66602.95;0.882739;ordre conservé;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;risques à rapprocher
+4;contrôle technique de construction;38400.0;41840.0;0.917782;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;programmes immobiliers différents
+5;entretien de voirie;2000000.0;2000000.0;1.000000;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;lier les bons et résoudre les écarts de durée et de code
+6;entretien des ascenseurs;200000.0;200000.0;1.000000;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;parcs différents
+7;entretien des espaces verts;60000.0;60000.0;1.000000;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;écarter de la comparaison des prix
+8;hébergement de sites;45545.0;50000.0;0.910900;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;isoler la part hébergement
+9;maintenance de chauffage;3282712.0;3106051.87;1.056876;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;identité du premier marché à confirmer
+10;maintenance de vidéoprotection;500000.0;500000.0;1.000000;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;séparer extension et exploitation
+11;maintenance des extincteurs;15000.0;15000.0;1.000000;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;contradiction interne à lever
+12;maintenance financière;70000.0;140000.0;0.500000;ordre conservé;ordre conservé;ordre conservé;ordre conservé;deux ordres possibles;écarter de la comparaison des prix
+13;maintenance état civil;80000.0;72000.0;1.111111;ordre conservé;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;isoler le module commun
+14;nettoyage de locaux;1400000.0;1400000.0;1.000000;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;plafond et estimation non interchangeables
+15;postes portables;240000.0;400000.0;0.600000;ordre conservé;ordre conservé;ordre conservé;deux ordres possibles;deux ordres possibles;écarter le panier global
+16;repas en liaison froide;320000.0;320000.0;1.000000;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;volumes de repas manquants
+17;assurance automobile;180283.68;175662.08;1.026310;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;SIRET 31124863700440 au lot 4 contre 31124863700804 déclaré, vérifier le groupement avant de conclure
+18;assurance dommages aux biens;181311.56;183361.16;0.988822;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;deux ordres possibles;isoler le patrimoine de chaque assuré
+19;assurance responsabilité civile;85277.6;110949.84;0.768614;ordre conservé;ordre conservé;deux ordres possibles;deux ordres possibles;deux ordres possibles;ne pas annualiser avant confirmation
+20;contrôle technique de construction;28220.0;22356.0;1.262301;ordre conservé;ordre conservé;deux ordres possibles;deux ordres possibles;deux ordres possibles;projet unique et portefeuille à dissocier

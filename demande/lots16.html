@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achats par lot · Frontière</title>
+<style>
+*{box-sizing:border-box}body{max-width:1160px;margin:auto;padding:24px 5%;font:15px/1.5 system-ui;color:#191919}
+nav,footer,.row{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+nav,footer{font-size:14px;padding-block:12px;border-block:1px solid}nav b,.row strong{margin-right:auto}
+a{color:inherit;text-underline-offset:3px}h1{font-size:23px;margin:32px 0 6px}p{max-width:80ch;margin:6px 0 18px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;padding:20px 0}
+input,select,button{background:white;color:inherit;font:inherit;border:1px solid #888;padding:8px;min-height:42px}
+input,select{display:block;width:100%;margin-top:5px}button{cursor:pointer}button:hover,button:focus{color:white;background:#191919}
+article,.head{display:grid;grid-template-columns:1.2fr 2fr 1.15fr 1fr;gap:20px;padding:17px 0;border-top:1px solid #ccc;overflow-wrap:anywhere}
+.head{border-color:#222;margin-top:16px;font-weight:600}small{display:block;font-size:13px;color:#555;margin-top:5px}
+footer{margin-top:25px}#more{margin-top:15px}details{margin-top:12px}summary{cursor:pointer}
+@media(max-width:720px){article{grid-template-columns:1fr;gap:8px}.head{display:none}article:first-child{margin-top:14px}}
+</style>
+<nav><b><a href="./">Frontière</a>　/　Achats publics</b><a href="repertoire.html">Compétences</a><a href="veille.html">Ma veille</a><a href="v4/index.json">Données</a></nav>
+<main><h1>Qui a obtenu quel lot ?</h1>
+<p>Recherchez une prestation, identifiez les titulaires publiés et vérifiez les échéances indicatives de 2027. Une date prévue ne confirme aucune reconduction.</p>
+<details><summary>Comment lire les résultats</summary><p>Une ligne correspond à un résultat européen, une ligne de formulaire national ou une échéance encore sans résultat relié. Les cotitulaires d’un même résultat européen sont regroupés. Les échéances sont reliées par avis de résultat et lot. Les compétences sont des mots repérés dans l’intitulé. Elles ne certifient aucune qualification. Tous les secteurs du corpus figurent ici, y compris les objets connexes et les exclusions. Les lignes ne mesurent ni les dépenses ni les contrats exécutés.</p></details>
+<form id="filters">
+<label>Acheteur<input type="search" name="buyer" placeholder="SDEC Énergie"></label>
+<label>Titulaire<input type="search" name="supplier" placeholder="SGA Industries"></label>
+<label>Objet ou avis<input type="search" name="subject" placeholder="Bornes, 26-19514"></label>
+<label>Compétence repérée<select name="skill"><option value="">Toutes</option></select></label>
+<label>Échéance<select name="when"><option value="">Toutes</option><option value="2027">Année 2027</option></select></label>
+</form>
+<div class="row"><strong role="status" id="status">Lecture des registres…</strong><button id="clear">Effacer</button><button id="export" disabled>Exporter en JSON</button></div>
+<div class="head"><span>Acheteur et source</span><span>Objet et lot</span><span>Titulaire publié</span><span>Échéance indicative</span></div>
+<div id="rows"></div><button hidden id="more">Afficher la suite</button></main>
+<footer>Frontière · 28 décembre 2026 <a href="v4/methode.txt">Méthode</a><a href="v4/frontiere.sqlite">Base SQLite</a></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), form=$('filters'), fields=form.elements;
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const skills={'Installation':/install|pose\b|deploiement/,'Maintenance':/maintenan|entretien/,'Supervision':/supervision/,'Exploitation':/exploitation/,'Formation':/\bformation/,'Études':/\betudes?\b|diagnostic|audit/,'Développement':/developpement|conception/,'Cartographie':/cartograph|photogrammetr|lidar/,'Accompagnement':/accompagnement|assistance/};
+const data=[],pick=(s,v,label)=>s.add(new Option(label,v));
+Object.keys(skills).forEach(k=>pick(fields.skill,k,k));
+for(let i=1;i<=12;i++)pick(fields.when,'2027-'+String(i).padStart(2,'0'),new Date(2027,i-1,1).toLocaleDateString('fr',{month:'long',year:'numeric'}));
+async function read(n){
+ const res=await fetch('v4/'+n+'.json');
+ if(!res.ok)throw Error(n);
+ return res.json()
+}
+function build([notices,eu,fr,cal]){
+ const index=new Map(notices.map(v=>[v.id,v])), groups=new Map(), linked=new Set();
+ for(const r of eu){
+  const k=JSON.stringify([r.avis,r.lot,r.resultat]);
+  if(!groups.has(k))groups.set(k,{...r,names:new Set()});
+  if(r.titulaires)groups.get(k).names.add(r.titulaires)
+ }
+ function add(r,c){
+  const v=index.get(r.avis), title=r.intitule||v.objet;
+  const tags=Object.keys(skills).filter(k=>skills[k].test(norm(title)));
+  data.push({acheteur:v.acheteur,avis:r.avis,source:v.source,lot:r.lot,objet:title,competences:tags,titulaire:r.titulaires,etat:r.lecture,date:c?.borne_initiale||'',controle:c?.controle||'',initial:c?.id||'',publication:v.date});
+ }
+ for(const r of groups.values()){
+  r.titulaires=[...r.names].join(' · ');
+  const matches=cal.filter(c=>c.lot===r.lot&&c.resultats.split(/[^0-9-]+/).includes(r.avis));
+  if(!matches.length)add(r);
+  for(const c of matches){linked.add(c);add(r,c)}
+ }
+ fr.forEach(r=>add(r));
+ for(const c of cal)if(!linked.has(c))add({avis:c.id,lot:c.lot,titulaires:c.titulaires,lecture:c.controle},c);
+ data.sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999')||b.publication.localeCompare(a.publication));
+}
+let results=[],count=0;
+function cell(parent,text,sub){
+ const el=document.createElement('div'),note=document.createElement('small');
+ el.textContent=text;note.textContent=sub;el.append(note);parent.append(el);return el
+}
+function page(){
+ for(const r of results.slice(count,count+30)){
+  const row=document.createElement('article'),a=document.createElement('a');
+  a.textContent=r.avis;a.href='https://www.boamp.fr/pages/avis/?q=idweb:'+encodeURIComponent(r.avis);
+  cell(row,r.acheteur,r.publication+' · ').lastChild.append(a);
+  cell(row,r.objet,[r.lot,...r.competences].filter(Boolean).join(' · '));
+  cell(row,r.titulaire||'Aucun nom publié',r.etat);
+  cell(row,r.date||'—',r.date?r.controle:'');
+  $('rows').append(row);count++
+ }
+ $('more').hidden=count>=results.length;
+}
+function render(){
+ const f=Object.fromEntries(new FormData(form));
+ results=data.filter(r=>norm(r.acheteur).includes(norm(f.buyer.trim()))&&norm(r.titulaire).includes(norm(f.supplier.trim()))&&norm([r.objet,r.avis,r.initial,r.lot].join(' ')).includes(norm(f.subject.trim()))&&(!f.skill||r.competences.includes(f.skill))&&r.date.startsWith(f.when));
+ $('status').textContent=results.length+' lignes · '+new Set(results.map(r=>r.avis)).size+' avis';
+ $('export').disabled=!results.length;count=0;$('rows').replaceChildren();page()
+}
+Promise.all(['avis','attributions15','formulaires15','calendrier15'].map(read)).then(values=>{
+ build(values);form.oninput=render;form.onsubmit=e=>e.preventDefault();
+ $('clear').onclick=()=>{form.reset();render()};$('more').onclick=page;
+ $('export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(results,null,2)],{type:'application/json'}));a.download='lots.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+ render()
+}).catch(()=>{$('status').textContent='Registres indisponibles. Rechargez la page ou consultez la base SQLite.'});
+</script></html>

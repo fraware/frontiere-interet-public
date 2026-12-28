@@ -1,0 +1,87 @@
+acheteur;secteur;avant;apres;jours;noms_a;noms_b;communs;lecture
+bordeaux metropole;Recharge;23-168739;25-22610;450;;;;incomplet
+bordeaux metropole;Recharge;25-22610;26-5794;324;;CEPECA;;incomplet
+ca du pays de dreux;Télérelève;25-87232;25-115799;80;;SUEZ Smart Solutions;;incomplet
+ca du pays de grasse;Recharge;24-123539;26-48615;566;;;;incomplet
+caisse des depots;IA;24-2571;25-129041;683;;Groupement Computacenter Sopra Steria;;incomplet
+caisse des depots;Recharge;24-108948;25-78443;289;;;;incomplet
+caisse des depots;Recharge;25-78443;26-10383;204;;E-CUBE Stratégy;;incomplet
+carsat auvergne;Recharge;24-122883;26-11240;462;ITC;;;incomplet
+centre hospitalier intercommunal de toulon la seyne sur mer;Santé;25-71557;26-44072;311;;;;incomplet
+centre national de la musique;IA;24-124787;26-35846;524;;;;incomplet
+centre national du cinema et de l image animee;IA;24-87773;25-18185;205;;;;incomplet
+cnfpt direction de l achat public;IA;25-83291;26-36495;265;;;;incomplet
+cnfpt direction de l achat public;IA;26-36495;26-49409;39;;;;incomplet
+cnfpt direction de l achat public;IA;26-49409;26-64694;42;;;;incomplet
+communaute urbaine de dunkerque;Recharge;23-156017;25-108279;693;;;;incomplet
+epide;Recharge;23-175349;24-122278;312;;;;incomplet
+eurometropole de strasbourg;Recharge;24-77258;25-70047;353;AMEXIA;ZE-WATT;;aucun libellé commun
+gip resah;IA;24-58237;24-58238;0;;;;incomplet
+gip resah;IA;24-58238;26-13982;630;;;;incomplet
+gip sesan;Santé;24-56824;24-85186;64;;;;incomplet
+gip sesan;Santé;24-85186;24-115254;83;;;;incomplet
+gip sesan;Santé;24-115254;24-120951;13;;;;incomplet
+gip sesan;Santé;24-120951;26-22569;498;;DEDALUS HEALTHCARE FRANCE;;incomplet
+grenoble alpes metropole;Recharge;24-83554;25-123273;477;BOUYGUES ENERGIES & SERVICES;BOUYGUES ENERGIES & SERVICES;BOUYGUES ENERGIES & SERVICES;recoupement nominal
+grenoble alpes metropole;Recharge;25-123273;25-139362;42;BOUYGUES ENERGIES & SERVICES;;;incomplet
+hopitaux universitaires henri mondor;Santé;24-52400;24-97015;111;;;;incomplet
+hopitaux universitaires henri mondor;Santé;24-97015;25-29087;203;;;;incomplet
+l opcommerce;IA;25-48463;25-132116;217;;;;incomplet
+l opcommerce;IA;25-132116;25-132316;1;;LEEXI;;incomplet
+l opcommerce;IA;25-132316;26-42961;147;LEEXI;;;incomplet
+le mans metropole;Recharge;24-100800;24-115501;38;;;;incomplet
+mairie de cannes;Recharge;25-74880;25-133712;154;Fauché Agence Projets Côte d'Azur;reev;;aucun libellé commun
+nantes metropole;Télérelève;25-19596;25-109476;226;;;;incomplet
+opco atlas;IA;24-34739;24-43005;20;Roland Berger;OLECIO;;aucun libellé commun
+opco atlas;IA;24-43005;25-73733;445;OLECIO;AMBIENT IT | DOCAPOSTE INSTITUTE | EDUGROUPE | GALILEO FORMATION PROFESSIONNELLE | GLOBAL KNOWLEDGE;;aucun libellé commun
+opco atlas;IA;25-73733;25-78592;9;AMBIENT IT | DOCAPOSTE INSTITUTE | EDUGROUPE | GALILEO FORMATION PROFESSIONNELLE | GLOBAL KNOWLEDGE;3E Innovation;;aucun libellé commun
+opco atlas;IA;25-78592;26-38414;278;3E Innovation;"VIF ET VERSA
+Numéro SIRET : 884 740 903 00031";;aucun libellé commun
+opco atlas;IA;26-38414;26-44450;18;"VIF ET VERSA
+Numéro SIRET : 884 740 903 00031";;;incomplet
+opco atlas;IA;26-44450;26-56235;37;;;;incomplet
+opco atlas;IA;26-56235;26-76364;52;;;;incomplet
+opco sante;IA;25-45736;25-115959;178;;NICOMAK;;incomplet
+opco sante;IA;25-115959;25-120258;9;NICOMAK;;;incomplet
+opco sante;IA;25-120258;25-131442;32;;;;incomplet
+opco sante;IA;25-131442;26-14896;76;;;;incomplet
+oph var habitat;Recharge;24-41265;24-131060;225;;;;incomplet
+orleans metropole;Recharge;25-36034;25-112034;191;;;;incomplet
+orleans metropole;Recharge;25-112034;25-118641;16;;GPT CENTRE ELECTRIQUE ENTREPRISE/COGELUM IDF;;incomplet
+orleans metropole;Télérelève;24-80690;24-82413;3;;GPT SOGETREL/REQUEA;;incomplet
+orleans metropole;Télérelève;24-82413;24-113066;84;GPT SOGETREL/REQUEA;SUEZ EAU FRANCE;;aucun libellé commun
+r d t ain;Recharge;24-54893;26-21507;663;BOUYGUES ENERGIES ET SERVICES;;;incomplet
+regie des eaux de montpellier mediterranee metropole;Télérelève;24-93561;26-59326;676;GODIN EAU;;;incomplet
+region grand est;IA;24-95281;26-65044;685;;;;incomplet
+rennes metropole;Recharge;24-36682;24-83423;108;ARTELIA SAS;;;incomplet
+rennes metropole;Recharge;24-83423;24-140064;151;;;;incomplet
+rennes metropole;Recharge;24-140064;26-56672;544;;;;incomplet
+rennes metropole;Recharge;26-56672;26-58547;4;;;;incomplet
+rennes metropole;Recharge;26-58547;26-60492;5;;;;incomplet
+rennes metropole;Recharge;26-60492;26-60648;1;;;;incomplet
+rennes metropole;Recharge;26-60648;26-77548;44;;;;incomplet
+resah;IA;24-118123;26-48348;574;REBRAIN SAS;;;incomplet
+resah;IA;26-48348;26-63480;44;;;;incomplet
+s i r t o m maurienne;Télérelève;24-89175;24-107820;57;;;;incomplet
+s i r t o m maurienne;Télérelève;24-107820;25-128274;422;;;;incomplet
+saint quentin en yvelines communaute d agglomeration;Recharge;24-59159;26-51183;730;Setec Its;;;incomplet
+sdec energie;Recharge;24-1640;24-13165;28;;DBT | ETOTEM | INEO NORMANDIE | INGETEAM | LODMI | SGA INDUSTRIES;;incomplet
+sdec energie;Recharge;24-13165;24-29913;39;DBT | ETOTEM | INEO NORMANDIE | INGETEAM | LODMI | SGA INDUSTRIES;GT FORLUX Omexom Distribution Caen | RESEAUX ENVIRONNEMENT (+SPIE CITYNETWORKS);;aucun libellé commun
+sdec energie;Recharge;24-29913;24-96324;161;GT FORLUX Omexom Distribution Caen | RESEAUX ENVIRONNEMENT (+SPIE CITYNETWORKS);SAS ALLEZ ET CIE | SPIE CITYNETWORKS | TEIM;;aucun libellé commun
+sdec energie;Recharge;24-96324;25-33472;216;SAS ALLEZ ET CIE | SPIE CITYNETWORKS | TEIM;RESONANCE | SAS LOAD STATIONS;;aucun libellé commun
+sdec energie;Recharge;25-33472;25-35363;4;RESONANCE | SAS LOAD STATIONS;GARCZYNSKI TRAPLOIR FORLUX | RESEAUX ENVIRONNEMENT | SATO | SORAPEL | SPIE CITYNETWORKS | STURNO | TEIM;;aucun libellé commun
+sdec energie;Recharge;25-35363;25-94568;148;GARCZYNSKI TRAPLOIR FORLUX | RESEAUX ENVIRONNEMENT | SATO | SORAPEL | SPIE CITYNETWORKS | STURNO | TEIM;Dekra Industrial Sas;;aucun libellé commun
+sdec energie;Recharge;25-94568;25-124204;76;Dekra Industrial Sas;SGA INDUSTRIES;;aucun libellé commun
+sdec energie;Recharge;25-124204;25-126771;5;SGA INDUSTRIES;Qualiconsult;;aucun libellé commun
+siaep de la rozeille;Télérelève;24-74467;25-133141;525;;;;incomplet
+sm artois mobilites;Recharge;25-28598;26-21331;356;;;;incomplet
+smaep vienne briance gorre;Télérelève;24-45691;24-143405;247;;SUEZ DIGITAL SOLUTIONS SAS | SUEZ EAU FRANCE SAS;;incomplet
+syndicat d energie de la corse du sud;Recharge;24-83867;25-115188;456;Ineo Reseaux Sud;;;incomplet
+syndicat departemental d energies de l indre;Recharge;25-11363;26-4673;349;Maintenance Industrielle;Soregies;;aucun libellé commun
+syndicat departemental energie aube;Recharge;24-104402;24-111929;19;;;;incomplet
+tam transports de l agglomeration de montpellier;Recharge;24-92869;24-120636;76;;;;incomplet
+territoire d energie lot et garonne;Recharge;23-173584;26-27614;824;;INEO AQUITAINE | BOUYGUES ENERGIES ET SERVICES | INEO ATLANTIQUE;;incomplet
+universite de picardie jules verne;IA;24-85955;26-28965;608;;;;incomplet
+ville de canet en roussillon;Santé;24-59812;25-83183;424;Endemik Architecture;Asten | Conforalu | Entreprise Boix Et Fabre | Saguy Construc Equipement Elec | Sarl Decal | Sarl Villalongue | Sd Metal | Siprie Batiment | Societe Nouvelle Monros | Speed Renov | professionnel du froid du Roussillon;;aucun libellé commun
+ville de canet en roussillon;Santé;25-83183;26-42403;280;Asten | Conforalu | Entreprise Boix Et Fabre | Saguy Construc Equipement Elec | Sarl Decal | Sarl Villalongue | Sd Metal | Siprie Batiment | Societe Nouvelle Monros | Speed Renov | professionnel du froid du Roussillon;Axima Concept;;aucun libellé commun
+ville de longwy;IA;24-5716;25-120743;651;;;;incomplet
