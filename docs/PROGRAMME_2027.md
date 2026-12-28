@@ -14,9 +14,9 @@ L’Observatoire établit les faits. Les instruments aident à choisir une actio
 
 | État | Travail | Condition de sortie |
 |---|---|---|
-| Prêt à commencer | P0.1 · Relier FAC, TEL, FCR et l’avis 26-77392 au modèle existant | Table de correspondance et contrôles sur les quatre dossiers |
+| Première version contrôlée | P0.1 · [Quatre dossiers](CORRESPONDANCES.md) | [Contrôles et réserves](CONTROLE_P01.md) · original BOAMP à confronter |
 | En préparation | P0.6 · Organiser la contradiction et le terrain | Rôles, lots, accès et décisions d’admissibilité documentés |
-| Ensuite | P0.2 et P0.3 · Produire les premières fiches et leurs précédents | Trois décisions examinables à partir des pièces |
+| Prêt à commencer | P0.2 et P0.3 · Produire les premières fiches et leurs précédents | Trois décisions examinables à partir des pièces |
 | En attente | P0.4 et P0.5 · Équiper les utilisateurs | Premier essai des fiches sur papier |
 | Différé | P1 et P2 · Étendre et évaluer | Conditions de passage ci-dessous |
 
@@ -120,3 +120,6 @@ Pour P2.2, réserver des dossiers inédits. Fixer avant recrutement le résultat
 - Prochaine action vérifiable et responsable à confirmer.
 
 **Point de départ du 27 décembre 2026.** Programme rédigé. Première action ouverte — dresser la table de correspondance P0.1 pour FAC, TEL, FCR et 26-77392. Aucun résultat de terrain attribué à ce programme.
+
+
+**Bilan P0.1 du 27 décembre 2026.** Vue documentaire et export communs sur quatre dossiers, contrôles ciblés et relecture des six pièces de FAC, TEL et FCR. Avis 26-77392 recoupé sur une reproduction, accès direct à la notice officielle à reprendre. Aucune relecture humaine indépendante ni épreuve réelle. Prochaine action P0.2 et P0.3 — instruire la reprise de facturation, distinguer la télérelève et chercher un précédent extérieur comparable avant de proposer un arbitrage.
