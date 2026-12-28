@@ -1,0 +1,36 @@
+{
+  "tache": "FAC",
+  "protocole": "FICTIF",
+  "debut": "2027-01-04",
+  "arret": "2027-01-14",
+  "essais": [
+    {
+      "etape": "routine",
+      "date": "2027-01-04",
+      "lot": "L0",
+      "pilote": "A",
+      "piece": "P0",
+      "execution": true,
+      "qualite": true,
+      "delai": true,
+      "sans_appui": true,
+      "controle": true,
+      "temoin": true,
+      "usage_reel": true
+    },
+    {
+      "etape": "incident",
+      "date": "2027-01-14",
+      "lot": "L1",
+      "pilote": "A",
+      "piece": "P1",
+      "execution": true,
+      "qualite": true,
+      "delai": true,
+      "sans_appui": false,
+      "controle": true,
+      "temoin": true,
+      "usage_reel": false
+    }
+  ]
+}

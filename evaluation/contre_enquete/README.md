@@ -26,3 +26,16 @@ python -m scripts.contre_enquete --rapprocher /prive/A.csv /prive/B.csv > /prive
 Le programme contrôle la couverture, les codes, les URL et le format. Deux textes identiques, même indisponibles, restent une égalité littérale. Vérifier le champ deux_lectures puis procéder à l’adjudication humaine. Un troisième lecteur apparie d’abord les constats par tâche, action et périmètre, avant de consulter les dates ou le registre. Il conserve les événements isolés et les informations nouvelles. Pour chaque observation initiale et chaque ligne de remplacement, noter séparément pour A et B le soutien, la contradiction, l’omission ou l’indétermination, la précision de date et la source première. Refaire le calcul des paires et le retrait sur les relevés de chacun. Conserver les deux résultats avant arbitrage.
 
 Publier les nombres de pièces effectivement lues par chacun et ensemble sur 94, puis les doubles soutiens à précision égale, contradictions, omissions et indéterminations sur 145 et sur 28 séparément. Exiger aussi un décompte des ajouts hors registre. Suspendre les décisions affectées par un désaccord sur l’existence du fait, le périmètre ou le sens temporel. Documenter l’arbitrage motivé et les cas irrésolus. L’étude reste conditionnelle à la sélection des sources. Une recherche libre de pièces manquantes constitue une étape distincte.
+
+## P0.6.2 · Session extérieure
+
+État du 27 décembre 2026 · Aucun retour attesté disponible. Les deux lectures, l’arbitrage et les résultats sont en attente. Aucun zéro à imputer aux constats. Le contrôle automatique des adresses reste séparé.
+
+Le dépositaire utilise un répertoire privé neuf et transmet seulement l’archive de chaque personne après vérification de son indépendance. Les deux empreintes du bilan sont celles des retours gelés, distinctes de celles des archives vierges. Les conserver auprès du tiers avant rapprochement.
+
+```sh
+python -m scripts.lecture_exterieure --preparer ../session-privee
+python -m scripts.lecture_exterieure --bilan ../A.csv ../B.csv "$SHA_A" "$SHA_B"
+```
+
+Le bilan calcule la couverture commune, isolée et absente. Il ne valide ni les personnes ni leurs conclusions. Enregistrer hors dépôt pour chaque lecteur son code, sa déclaration d’intérêts et d’exposition, son accord, les dates de remise et de restitution, le temps consacré, l’empreinte attestée et le journal des versions. Pour chaque arbitrage conserver les deux constats originaux, le motif de rapprochement, la qualification du tiers, les désaccords persistants et leur effet sur les décisions. Publier uniquement les agrégats autorisés.

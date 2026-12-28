@@ -15,10 +15,10 @@ L’Observatoire établit les faits. Les instruments aident à choisir une actio
 | État | Travail | Condition de sortie |
 |---|---|---|
 | Première version contrôlée | P0.1 · [Quatre dossiers](CORRESPONDANCES.md) | [Contrôles et réserves](CONTROLE_P01.md) · [avis original et suites](AUDIT_P01.md) |
-| Vérification partielle | P0.1.4 à P0.1.6 · [Contre-enquête](BILAN_P014.md) | Originaux, suites et informateurs à confirmer |
-| Prêt pour les lecteurs | P0.6.1 · [Deux lots et protocole](../evaluation/contre_enquete/README.md) | Deux restitutions indépendantes et arbitrage |
-| Première série | P0.2.1 et P0.3.1 · [Cinq problèmes et précédents](PROBLEMES.md) | Épreuves de terrain et décisions à recueillir |
-| En attente | P0.4 et P0.5 · Équiper les utilisateurs | Premier essai des fiches sur papier |
+| Vérification partielle | P0.1.7 et P0.1.8 · [Pièces et origines](PREUVES.md) | Originaux, suites et informateurs à confirmer |
+| Prêt pour les lecteurs | P0.6.2 · [Deux lots et protocole](../evaluation/contre_enquete/README.md) | Deux restitutions indépendantes et arbitrage |
+| Deux séries | P0.2.2 et P0.3.2 · [Quinze problèmes et précédents](DECISIONS.md) | Épreuves de terrain et décisions à recueillir |
+| Prototype local | P0.4 et P0.5 · [Diagnostic](DIAGNOSTIC.md) et [trois notes](ARBITRAGES.md) | Essais professionnels et coûts réels à obtenir |
 | Différé | P1 et P2 · Étendre et évaluer | Conditions de passage ci-dessous |
 
 À chaque reprise, lire ce tableau et le dernier bilan. Vérifier les changements du dépôt depuis la référence du bilan. Reprendre le premier travail ouvert dont les dépendances sont satisfaites. Limiter le travail simultané à une livraison et une vérification indépendante. Un blocage externe laisse la production documentaire avancer.
@@ -126,3 +126,5 @@ Pour P2.2, réserver des dossiers inédits. Fixer avant recrutement le résultat
 **Bilan P0.1 du 27 décembre 2026.** Vue documentaire et export communs sur quatre dossiers, contrôles ciblés et relecture des six pièces de FAC, TEL et FCR. La première lecture de l’avis reposait sur une reproduction. Voir la mise à jour ci-dessous. Aucune relecture humaine indépendante ni épreuve réelle. Prochaine action P0.2 et P0.3 — instruire la reprise de facturation, distinguer la télérelève et chercher un précédent extérieur comparable avant de proposer un arbitrage.
 
 **Bilan P0.1.1 à P0.1.3 du 27 décembre 2026.** [Audit des sources](AUDIT_P01.md) et [registre complet](FILIATION.md). Avis original consulté. Le calendrier de PLACE a changé. Attribution et éventuelle récurrence à établir. Correspondances établies pour les 145 observations. Les six tâches à producteurs disjoints dans le périmètre des citations demandent une vérification des informateurs. Maintenir P0.6 ouvert.
+
+**Bilan du 27 décembre 2026 après 2dab6c8.** [Quinze décisions](DECISIONS.md), dont dix nouveaux dossiers reliés au corpus. [Preuves et limites](PREUVES.md). P05 récupéré. P06, P54 et suites contractuelles restent ouverts. [Diagnostic](DIAGNOSTIC.md) éprouvé sur données fictives et [trois arbitrages](ARBITRAGES.md) à recalibrer localement. Aucune validation professionnelle ou extérieure. Prochaine étape pour le dépositaire à désigner, recevoir deux lectures gelées. Pour le service partenaire, fixer les critères du premier essai avant tirage.
