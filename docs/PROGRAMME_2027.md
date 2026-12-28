@@ -14,7 +14,7 @@ L’Observatoire établit les faits. Les instruments aident à choisir une actio
 
 | État | Travail | Condition de sortie |
 |---|---|---|
-| Première version contrôlée | P0.1 · [Quatre dossiers](CORRESPONDANCES.md) | [Contrôles et réserves](CONTROLE_P01.md) · original BOAMP à confronter |
+| Première version contrôlée | P0.1 · [Quatre dossiers](CORRESPONDANCES.md) | [Contrôles et réserves](CONTROLE_P01.md) · [avis original et suites](AUDIT_P01.md) |
 | En préparation | P0.6 · Organiser la contradiction et le terrain | Rôles, lots, accès et décisions d’admissibilité documentés |
 | Prêt à commencer | P0.2 et P0.3 · Produire les premières fiches et leurs précédents | Trois décisions examinables à partir des pièces |
 | En attente | P0.4 et P0.5 · Équiper les utilisateurs | Premier essai des fiches sur papier |
@@ -122,4 +122,6 @@ Pour P2.2, réserver des dossiers inédits. Fixer avant recrutement le résultat
 **Point de départ du 27 décembre 2026.** Programme rédigé. Première action ouverte — dresser la table de correspondance P0.1 pour FAC, TEL, FCR et 26-77392. Aucun résultat de terrain attribué à ce programme.
 
 
-**Bilan P0.1 du 27 décembre 2026.** Vue documentaire et export communs sur quatre dossiers, contrôles ciblés et relecture des six pièces de FAC, TEL et FCR. Avis 26-77392 recoupé sur une reproduction, accès direct à la notice officielle à reprendre. Aucune relecture humaine indépendante ni épreuve réelle. Prochaine action P0.2 et P0.3 — instruire la reprise de facturation, distinguer la télérelève et chercher un précédent extérieur comparable avant de proposer un arbitrage.
+**Bilan P0.1 du 27 décembre 2026.** Vue documentaire et export communs sur quatre dossiers, contrôles ciblés et relecture des six pièces de FAC, TEL et FCR. La première lecture de l’avis reposait sur une reproduction. Voir la mise à jour ci-dessous. Aucune relecture humaine indépendante ni épreuve réelle. Prochaine action P0.2 et P0.3 — instruire la reprise de facturation, distinguer la télérelève et chercher un précédent extérieur comparable avant de proposer un arbitrage.
+
+**Bilan P0.1.1 à P0.1.3 du 27 décembre 2026.** [Audit des sources](AUDIT_P01.md) et [registre complet](FILIATION.md). Avis original consulté. Le calendrier de PLACE a changé. Attribution et éventuelle récurrence à établir. Correspondances établies pour les 145 observations. Les six tâches à producteurs disjoints dans le périmètre des citations demandent une vérification des informateurs. Maintenir P0.6 ouvert.
