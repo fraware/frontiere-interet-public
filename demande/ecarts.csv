@@ -1,0 +1,51 @@
+paire;fonction;forme;technique;prix;execution;indice_volume;indice_option;cout_unitaire
+1;assurance automobile;différent;identique;identique;identique;False;False;non établi
+2;assurance dommages aux biens;identique;identique;identique;identique;False;False;non établi
+3;assurance responsabilité civile;identique;identique;différent;identique;True;False;non établi
+4;collecte déchets;identique;identique;identique;identique;True;False;non établi
+5;contrôle technique de construction;identique;identique;identique;identique;False;False;non établi
+6;copieurs en location;identique;identique;identique;identique;False;False;non établi
+7;entretien de voirie;différent;différent;différent;identique;False;False;non établi
+8;entretien des ascenseurs;identique;identique;identique;identique;False;True;non établi
+9;entretien des espaces verts;différent;identique;identique;différent;False;False;non établi
+10;gestion de bibliothèque;différent;différent;identique;différent;False;False;non établi
+11;hébergement de sites;différent;identique;différent;différent;False;False;non établi
+12;maintenance de chauffage;identique;identique;identique;différent;False;False;non établi
+13;maintenance de paie;différent;différent;différent;différent;False;False;non établi
+14;maintenance de téléphonie;différent;identique;différent;différent;False;False;non établi
+15;maintenance de vidéoprotection;identique;identique;identique;identique;False;False;non établi
+16;maintenance des extincteurs;identique;identique;identique;identique;False;False;non établi
+17;maintenance financière;différent;différent;identique;différent;False;False;non établi
+18;maintenance état civil;identique;identique;identique;identique;False;False;non établi
+19;nettoyage de locaux;identique;différent;différent;identique;False;False;non établi
+20;papier reprographie;identique;identique;différent;identique;False;False;non établi
+21;postes portables;identique;identique;identique;identique;False;False;non établi
+22;refonte de site;différent;différent;identique;différent;False;False;non établi
+23;repas en liaison froide;identique;identique;identique;identique;False;False;non établi
+24;reprographie multifonction;identique;différent;identique;différent;False;False;non établi
+25;assurance automobile;identique;identique;identique;identique;False;False;non établi
+26;assurance dommages aux biens;identique;identique;identique;identique;False;False;non établi
+27;assurance responsabilité civile;identique;identique;différent;identique;False;False;non établi
+28;contrôle technique de construction;identique;identique;différent;identique;True;False;non établi
+29;copieurs en location;identique;identique;identique;identique;False;True;non établi
+30;entretien de voirie;identique;identique;identique;différent;False;False;non établi
+31;entretien des ascenseurs;identique;identique;identique;identique;False;False;non établi
+32;entretien des espaces verts;identique;identique;identique;différent;False;False;non établi
+33;hébergement de sites;identique;identique;identique;identique;False;False;non établi
+34;maintenance de chauffage;identique;différent;identique;différent;False;False;non établi
+35;maintenance de vidéoprotection;identique;différent;différent;différent;False;False;non établi
+36;maintenance des extincteurs;identique;identique;identique;identique;False;False;non établi
+37;maintenance financière;différent;différent;identique;différent;False;False;non établi
+38;nettoyage de locaux;différent;identique;différent;identique;False;False;non établi
+39;papier reprographie;identique;identique;différent;identique;False;False;non établi
+40;refonte de site;identique;identique;identique;différent;False;False;non établi
+41;repas en liaison froide;identique;différent;identique;différent;False;False;non établi
+42;reprographie multifonction;identique;identique;différent;identique;False;False;non établi
+43;assurance automobile;identique;identique;différent;identique;False;False;non établi
+44;assurance dommages aux biens;identique;identique;différent;identique;False;False;non établi
+45;assurance responsabilité civile;identique;identique;différent;identique;False;False;non établi
+46;contrôle technique de construction;différent;identique;différent;différent;False;False;non établi
+47;copieurs en location;différent;différent;différent;différent;True;False;non établi
+48;entretien de voirie;différent;différent;identique;identique;False;False;non établi
+49;entretien des ascenseurs;différent;différent;identique;différent;False;False;non établi
+50;entretien des espaces verts;différent;différent;identique;identique;False;False;non établi

@@ -2,7 +2,7 @@
 
 Capacités scientifiques et techniques des administrations françaises
 
-[Observatoire](https://frontiere-observatoire-public.onrender.com/) · [Atlas hors ligne](atlas/README.md) · [Guide de lecture](docs/README.md) · [Reproduire les résultats](docs/REPRODUCTIBILITE.md) · [Contribuer](CONTRIBUTING.md)
+[Observatoire](https://frontiere-observatoire-public.onrender.com/) · [Achats et échéances](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/) · [API v2](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v2/index.json) · [Atlas hors ligne](atlas/README.md) · [Guide de lecture](docs/README.md) · [Reproduire les résultats](docs/REPRODUCTIBILITE.md) · [Contribuer](CONTRIBUTING.md)
 
 ## Qui sait encore faire ?
 
