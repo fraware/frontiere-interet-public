@@ -15,8 +15,9 @@ L’Observatoire établit les faits. Les instruments aident à choisir une actio
 | État | Travail | Condition de sortie |
 |---|---|---|
 | Première version contrôlée | P0.1 · [Quatre dossiers](CORRESPONDANCES.md) | [Contrôles et réserves](CONTROLE_P01.md) · [avis original et suites](AUDIT_P01.md) |
-| En préparation | P0.6 · Organiser la contradiction et le terrain | Rôles, lots, accès et décisions d’admissibilité documentés |
-| Prêt à commencer | P0.2 et P0.3 · Produire les premières fiches et leurs précédents | Trois décisions examinables à partir des pièces |
+| Vérification partielle | P0.1.4 à P0.1.6 · [Contre-enquête](BILAN_P014.md) | Originaux, suites et informateurs à confirmer |
+| Prêt pour les lecteurs | P0.6.1 · [Deux lots et protocole](../evaluation/contre_enquete/README.md) | Deux restitutions indépendantes et arbitrage |
+| Première série | P0.2.1 et P0.3.1 · [Cinq problèmes et précédents](PROBLEMES.md) | Épreuves de terrain et décisions à recueillir |
 | En attente | P0.4 et P0.5 · Équiper les utilisateurs | Premier essai des fiches sur papier |
 | Différé | P1 et P2 · Étendre et évaluer | Conditions de passage ci-dessous |
 
