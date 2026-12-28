@@ -1,0 +1,21 @@
+paire;fonction;variantes_a;variantes_b;meme_cpv;siren_commun;ecart
+1;copieurs en location;1;9;oui;;2
+2;hébergement de sites;5;1;oui;;3
+3;maintenance de parapheur;2;6;non;;0
+4;maintenance financière;1;1;non;;0
+5;papier reprographie;1;4;oui;659501837;2
+6;refonte de site;1;1;non;;12
+7;copieurs en location;8;1;oui;333321636;1
+8;hébergement de sites;86;60;non;;5
+9;maintenance de parapheur;38;22;non;;4
+10;papier reprographie;1;1;non;;1
+11;copieurs en location;6;1;oui;;2
+12;copieurs en location;1;1;oui;;3
+13;copieurs en location;1;8;oui;;3
+14;copieurs en location;1;4;oui;;0
+15;copieurs en location;1;1;non;;1
+16;archives électroniques;1;1;oui;;0
+17;gestion de bibliothèque;1;1;oui;;5
+18;gestion de temps;1;1;non;;0
+19;hébergement de sites;1;1;oui;;14
+20;licences Adobe;1;1;non;424982650;1

@@ -1,0 +1,9 @@
+famille;activite;condition;test;mesure
+I;Instruction;Mêmes règles et habilitations, voie de recours identifiée;Faire traiter un dossier complet, un incomplet et une exception par un agent nouvellement affecté;Décisions conformes à l’arbitrage indépendant et motifs exacts
+S;Simulation ou détection;Entrées comparables et vérité de référence distincte;Rejouer un cas connu puis modifier une entrée critique sur un lot réservé;Écart à la référence et erreurs sur cas limites
+P;Pilotage;Responsable identifié, ressources et circuit de décision comparables;Transmettre un dossier interrompu à un second pilote et demander une action justifiée;Étapes reprises dans le délai et interventions de l’ancien pilote
+D;Production de données;Mêmes unités, droit de réutilisation et dictionnaire versionné;Reconstruire une livraison sur un nouveau lot avec doublon et valeur manquante;Concordance des lignes, erreurs et traçabilité des corrections
+O;Orientation;Offre locale et critères d’accès actualisés;Soumettre deux profils recevables et un cas hors périmètre puis contrôler la réponse du service destinataire;Orientations confirmées et exclusions motivées
+R;Assistance documentaire ou IA;Références disponibles, périmètre d’usage et contrôle humain définis;Comparer une restitution sur pièces inédites à une double lecture incluant un cas sans réponse;Erreurs factuelles, abstentions justifiées et temps de correction
+F;Formation;Public et niveau initial comparables;Confier la séance à un nouveau formateur puis proposer un exercice inédit à distance;Réussites différées et recours au concepteur
+C;Travail partagé;Rôles, formats et droits de sortie définis;Faire migrer un dossier fictif et vérifier la reprise des accès par une autre équipe;Objets restitués, permissions conformes et temps de reprise

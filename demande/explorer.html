@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frontière · Étudier les suites</title>
+<style>
+*{box-sizing:border-box}body{max-width:970px;margin:auto;padding:28px 5%;font:15px/1.5 system-ui;color:#191919}
+nav,section,details,footer{border-block-start:1px solid #bbb;padding-block:12px}nav,footer,small{font-size:13px}nav,footer{border-color:#222}
+h1{font-size:23px;font-weight:550;letter-spacing:-.02em}h2{font-size:16px}
+p{max-width:76ch}a{color:inherit}input,select,button{padding:7px;border:1px solid #999;background:white;font:inherit;width:100%;min-width:0;color:inherit}
+label{display:grid;gap:6px;min-width:0;font-size:14px;align-content:end}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+summary,button{cursor:pointer}summary{font-weight:550}small{display:block;color:#444;margin:5px 0}
+article{margin:12px 0 0 12px;border-left:2px solid #ddd;padding-left:16px}article p{margin:4px 0}details{overflow-wrap:anywhere}
+#stat{font-size:14px;margin:18px 0}footer{margin-top:24px}[hidden]{display:none!important}
+</style>
+<nav>Frontière · 28 décembre 2026　 <a href="diagnostic.html">Diagnostic local</a>　 <a href="couts.html">Comparer les coûts</a></nav>
+<main><h1>Retrouver une compétence et ses preuves</h1>
+<section class="grille">
+<label>Collection<select id="type"><option>Compétences</option><option>Expérimentations</option><option>Veille sur les achats</option><option>Comparaisons</option></select></label>
+<label id="l1">Filtrer<select id="filtre"></select></label>
+<label>Rechercher<input id="q" type="search" autocomplete="off"></label>
+</section>
+<p id="info"></p>
+<section id="profil" hidden>
+<div class="grille">
+<label>Acheteur ou partie du nom<input id="acheteur" type="search" autocomplete="off"></label>
+<label>Avis à suivre<select id="stade"><option value="">Tous les stades</option><option>consultation</option><option>correction</option><option>résultat</option><option>signal</option></select></label>
+<button id="sauver">Exporter le profil JSON</button>
+</div>
+<p>Le profil retient les mots entiers du titre et du nom de l’acheteur. La recherche suit les avis reliés du même groupe. Pour actualiser, appliquer le profil à une nouvelle édition avec la commande décrite dans le guide. Aucune inscription en ligne.</p>
+</section>
+<div id="stat" role="status"></div><div id="liste"></div></main>
+<footer>Recherche locale · Les liens vers les sources nécessitent une connexion. Aucun suivi professionnel validé. Les dates de phase décrivent les déclarations du programme.</footer>
+<script>
+"use strict";
+const jeux=__DONNEES__;
+const $=id=>document.getElementById(id);
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+const groupes=new Set();
+function add(parent,type,s){const e=document.createElement(type);e.textContent=s;parent.append(e);return e}
+function lien(parent,url,s){const a=add(parent,"a",s);a.href=url;a.target="_blank";a.rel="noreferrer"}
+const cles=["activite","dernier_jalon","secteur","fonction"];
+const notes=[
+"Chaque entrée associe un lancement déclaré à une phase de réalisation et à une épreuve proposée. La disponibilité des équipes reste inconnue.",
+"Cinquante entrées en construction de 2022 à 2024. Un jalon inconnu à un an signifie qu’aucune nouvelle phase n’est enregistrée dans ce délai.",
+"Du 1ᵉʳ octobre 2025 au 30 septembre 2026. Vérifier la clôture, le prix et le périmètre des lots sur les pièces. Un avis de résultat peut constater une procédure infructueuse.",
+"Vingt paires descriptives. Les variantes comptent les combinaisons de date et d’objet pour une même clé acheteur et marché. Vérifier les groupements et les périmètres."];
+function texte(s){return String(s??"").replaceAll("transfere","transfert").replaceAll("opere","en exploitation").replaceAll("acceleration","accélération")}
+function profil(){
+ const p={};for(const [k,id]of Object.entries({secteurs:"filtre",termes:"q",acheteurs:"acheteur",stades:"stade"})){
+ const s=$(id).value.trim();p[k]=s?[s]:[];
+ }return p;
+}
+function maj(){
+ const i=$("type").selectedIndex,j=jeux[i],q=norm($("q").value),f=$("filtre").value;
+ const liste=$("liste");liste.replaceChildren();
+ const mot=(s,v)=>!v||(" "+norm(s)+" ").includes(" "+v+" ");
+ const cible=norm($("acheteur").value);
+ $("sauver").disabled=!!(($("q").value.trim()&&!q)||($("acheteur").value.trim()&&!cible));
+ groupes.clear();
+ if(i===2)for(const r of j)if((!f||r.secteur===f)&&mot(r.objet,q)&&mot(r.acheteur,cible))groupes.add(r.groupe);
+ let n=0;
+ for(const r of j){
+  if(i===2){
+   if(!groupes.has(r.groupe)||($("stade").value&&r.stade!==$("stade").value))continue;
+  }else if((f&&r[cles[i]]!==f)||(q&&!norm(Object.values(r).join(" ")).includes(q)))continue;
+  n++;
+  const b=add(liste,"details","");
+  const titre=add(b,"summary",[r.operation,r.service,r.objet,r.fonction][i]);
+  const p=s=>add(b,"p",s),note=s=>add(titre,"small",s);
+  if(i===0){
+   note(r.service+" · "+r.lancement+" · "+texte(r.dernier_jalon));
+   p("Condition · "+r.condition);p("Épreuve · "+r.test);p("Mesure · "+r.mesure);p(r.epreuve);
+   lien(b,r.fiche,"Consulter la fiche de lancement");
+  }else if(i===1){
+   note("Construction le "+r.construction+" · Dernier jalon connu · "+texte(r.dernier_jalon));
+   p("Nouveau jalon à un an · "+texte(r.nouveau_jalon));p(texte(r.phases));lien(b,r.fiche,"Vérifier le calendrier");
+  }else if(i===2){
+   note(r.date+" · "+r.acheteur+" · "+r.stade);
+   p("Groupe "+r.groupe+" · "+(r.resultat||r.avis_resultats||"Suite inconnue"));
+   if(r.id==="26-87420")p("Prix discordants. Suspendre toute référence de coût.");
+   lien(b,r.pdf,"Avis "+r.id+" · PDF du BOAMP");
+  }else{
+   note("Paire "+r.paire+" · "+r.serie+" · Écart de "+r.ecart+" offre(s)");
+   p(r.objet_a+" · "+r.offres_a+" offre(s)");p(r.objet_b+" · "+r.offres_b+" offre(s)");
+   p("Variantes "+r.variantes_a+" et "+r.variantes_b+" · SIREN commun identifié · "+(r.siren_commun||"aucun repéré"));
+  }
+ }
+ $("stat").textContent=n+" / "+j.length+" éléments";
+}
+$("type").onchange=()=>{
+ const i=$("type").selectedIndex;
+ $("info").textContent=notes[i];$("profil").hidden=i!==2;
+ $("q").value=$("acheteur").value=$("stade").value="";
+ $("filtre").replaceChildren(new Option("Tous",""));
+ for(const s of [...new Set(jeux[i].map(r=>r[cles[i]]))].sort())$("filtre").add(new Option(texte(s),s));
+ maj();
+};
+$("sauver").onclick=()=>{
+ const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(profil(),null,2)],{type:"application/json"}));
+ a.download="profil.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+$("q").oninput=$("acheteur").oninput=$("filtre").onchange=$("stade").onchange=maj;
+$("type").onchange();
+</script></html>

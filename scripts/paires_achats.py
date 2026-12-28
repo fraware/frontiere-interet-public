@@ -14,7 +14,7 @@ from pathlib import Path
 from scripts.rapprocher_contrats import DOSSIER
 
 
-def candidats(racine):
+def candidats(racine, *, avec_cle=False):
     meta = json.loads((DOSSIER / "decp.json").read_text(encoding="utf-8"))
     vus = set()
     for m in range(1, 13):
@@ -28,7 +28,10 @@ def candidats(racine):
             cpv = str(r.get("codeCPV"))
             s = str((r.get("acheteur") or {}).get("id"))
             if not (
-                re.fullmatch("(72|48|30)[0-9]{6}", cpv) and re.fullmatch("[0-9]{14}", s)
+                re.fullmatch(
+                    "(72|48|30)[0-9]{6}" + ("(-[0-9])?" if avec_cle else ""), cpv
+                )
+                and re.fullmatch("[0-9]{14}", s)
             ):
                 continue
             if not (
@@ -43,7 +46,7 @@ def candidats(racine):
                 continue
             vus.add(cle)
             if r.get("procedure") and r.get("nature"):
-                yield (mois, i), r
+                yield (mois, i), dict(r, codeCPV=cpv[:8])
 
 
 def apparier(rows):

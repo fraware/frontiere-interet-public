@@ -1,5 +1,7 @@
 # Frontière · Programme de travail 2027
 
+[Dernier bilan](../demande/ETUDE_10.md) · [Vérifier les contrats](../demande/SUITES_10.md) · [Interroger la base et préparer une veille](../demande/UTILISATION.md) · [Essais à conduire](PILOTES_10.md)
+
 Version de travail du 28 décembre 2026 · [État initial du dépôt](https://github.com/fraware/frontiere-interet-public/tree/9b4e14c37c3f975ee12698bfd9a1793702e71967)
 
 ## Mandat
@@ -136,3 +138,5 @@ Pour P2.2, réserver des dossiers inédits. Fixer avant recrutement le résultat
 **Bilan du 28 décembre 2026 après b08a534.** Les cinq domaines d’achat sont étudiés dans une fenêtre de 60 journées. Les 25 éditions mensuelles de données essentielles servent au rapprochement ciblé. Leurs volumes ne sont pas des nombres de contrats distincts. Trois témoignages publics et aucun essai professionnel direct. Priorité au responsable de terrain pour l’épreuve de relève et au dépositaire pour les deux lectures. Aucun mandat externe engagé.
 
 **Bilan du 28 décembre 2026 après afc1129.** 365 journées contrôlées et 402 extraits BOAMP examinés. Le rapprochement révèle notamment deux prix publiés pour le véhicule sarthois. Les dix paires numériques décrivent les offres reçues. La comparabilité des transferts reste ouverte. Diagnostic et simulation éprouvés localement. Douze références de réalisations, aucune disponibilité confirmée. Aucune séance professionnelle effectuée. La prochaine décision revient au service volontaire qui désignera la tâche et autorisera la séance. La vérification documentaire continue avec le détail du prix signé et les actes de réception.
+
+**Bilan du 28 décembre 2026 après 1bbdc7e.** P0.1.11 et P1.1.5, première reconduction repérée dans les déclarations, actes de réception et prix du véhicule en attente. P0.3.5, quinze paires initiales et cinq complémentaires. P0.4.4 et P0.6.5, trois services pressentis et aucun essai extérieur. P0.5.4, simulation intégrant transition, appui et risque de perte de compétence. P1.1.4, 150 avis hors filtre relus en interne. P1.2.1 et P1.3.1, 115 références qualifiées et 50 trajectoires documentaires. P1.4.1 et P1.5.1, exports contrôlés et veille locale par différences entre éditions. Priorités de terrain, engager les lecteurs indépendants et les services volontaires puis vérifier une réception sur pièce.

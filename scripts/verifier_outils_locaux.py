@@ -111,6 +111,17 @@ with sync_playwright() as pw:
     page.click("#exemple")
     assert not page.is_disabled("#papier")
     print(page.inner_text("#bilan"))
+    assert page.evaluate("complet([20000,36000,3000,10000,1000,5,20000])") == [
+        30000,
+        38000,
+        3000,
+    ]
+    assert page.evaluate("complet([0,5,10,1,7,100,12])") == [1, 24, 10]
+    assert "147000,00" in "".join(page.inner_text("#bilan").split())
+    page.fill("#B5", "101")
+    page.click("#calcul")
+    assert page.is_disabled("#papier")
+    page.click("#exemple")
     for n, t in itertools.product([1, 3, 40], [0, 2.5, 100]):
         z = page.evaluate(
             "([n,t])=>simuler(n,t,20,[0,50000,0],[30000,38000,3000])", [n, t]
