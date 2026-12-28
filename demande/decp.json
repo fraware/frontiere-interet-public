@@ -1,0 +1,1343 @@
+{
+  "2024-12": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/67614c69-f8b7-4df3-adf5-2b29c16643b1/20261214-131303/decp-2024-12.json",
+    "octets": 201153397,
+    "sha1_catalogue": "bc89b7dc18dd2a06f5af5982edb48b6a53b851b1",
+    "extrait": {
+      "sha256": "c36432193b3987c458264d0c3407a0d64c831919b813b963bb77130d0bc18d0c",
+      "lignes": 101525,
+      "candidats": [
+        {
+          "rang": 87155,
+          "id": "202423A02",
+          "acheteur": {
+            "id": "51061105600233"
+          },
+          "objet": "Renouvellement du service de connectivité du réseau de télérelève",
+          "idAccordCadre": "2023A0225",
+          "dateNotification": "2024-12-20",
+          "datePublicationDonnees": "2024-12-24",
+          "dureeMois": 48,
+          "montant": 4000000.0,
+          "offresRecues": 1,
+          "titulaires": [
+            {
+              "titulaire": {
+                "id": "50956139500013",
+                "typeIdentifiant": "SIRET"
+              }
+            }
+          ],
+          "source": "marches-publics_aws"
+        }
+      ]
+    }
+  },
+  "2025-01": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20260805-081906/decp-2025-01.json",
+    "octets": 78018027,
+    "sha1_catalogue": "b11392baf448124e36386ed0fee21055b63cea0a",
+    "extrait": {
+      "sha256": "c83a5faaaa24a6ec1385209b1baa0310856c61a9d14cb6214f231470929ae220",
+      "lignes": 33420,
+      "candidats": [
+        {
+          "rang": 7908,
+          "id": "2023A0225L00",
+          "acheteur": {
+            "id": "22060001900016"
+          },
+          "objet": "Abonnement aux bases de données de l'Agence France Presses (AFP)",
+          "idAccordCadre": "2023A0225L00",
+          "dateNotification": "2023-12-28",
+          "datePublicationDonnees": "2024-04-10",
+          "dureeMois": 48,
+          "montant": 55000.0,
+          "offresRecues": "NC",
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "77565835400011"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_pes"
+        }
+      ]
+    }
+  },
+  "2025-02": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20260623-084824/decp-2025-02.json",
+    "octets": 59210808,
+    "sha1_catalogue": "a01dfcacaa3d07378d72987a85b3845f261e6a05",
+    "extrait": {
+      "sha256": "cce480b9ec354414d794babee394dc260ab5a0219e1bcaba75e56748056e4eae",
+      "lignes": 25031,
+      "candidats": []
+    }
+  },
+  "2025-03": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20260623-084845/decp-2025-03.json",
+    "octets": 64436984,
+    "sha1_catalogue": "eb16ee408e342b06d701b83e7127926de2934e95",
+    "extrait": {
+      "sha256": "e4bed7df255882ef639d822d1420dac048c45330f34da0404d2d75c307bc9c87",
+      "lignes": 27087,
+      "candidats": []
+    }
+  },
+  "2025-04": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20261114-115740/decp-2025-04.json",
+    "octets": 69336613,
+    "sha1_catalogue": "a966add8612d65911d0536207609120f69af38e6",
+    "extrait": {
+      "sha256": "0100bf88bb2dacc0823e700850af99113e9deab1c5894860d9c006c1512e7a32",
+      "lignes": 29335,
+      "candidats": []
+    }
+  },
+  "2025-05": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20260619-122107/decp-2025-05.json",
+    "octets": 76899472,
+    "sha1_catalogue": "900f3665ae90801647ce800a741141c05699bcd1",
+    "extrait": {
+      "sha256": "6c8dc7b486dadf7240cf3fefe5036aebd45d495aa86c9992c3d57b7de808dc6d",
+      "lignes": 33543,
+      "candidats": []
+    }
+  },
+  "2025-06": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20260619-122130/decp-2025-06.json",
+    "octets": 79906652,
+    "sha1_catalogue": "3ae2b0c61d3e3fea67167b36f641e9e12b13f7f7",
+    "extrait": {
+      "sha256": "bae8bb97043b1301f386b39a1041c23bf39b7a0c70c3c01b520263268593d09e",
+      "lignes": 34370,
+      "candidats": []
+    }
+  },
+  "2025-07": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20260728-142835/decp-2025-07.json",
+    "octets": 113793517,
+    "sha1_catalogue": "e7c53bf843861353caf710e088b8929a874c84f2",
+    "extrait": {
+      "sha256": "89bcd8861f4b6b1b7f3f94dea9660122fbadee4e12bf66ad378f39f37961b422",
+      "lignes": 52398,
+      "candidats": []
+    }
+  },
+  "2025-08": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20260728-142858/decp-2025-08.json",
+    "octets": 57625043,
+    "sha1_catalogue": "885229c8df8a0b1545bdfe797838918342469c23",
+    "extrait": {
+      "sha256": "cc15f6dc1b980bfa73f90b120bd61e731a94dd861a080be520b9c8797af02ae9",
+      "lignes": 23414,
+      "candidats": []
+    }
+  },
+  "2025-09": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20260619-122240/decp-2025-09.json",
+    "octets": 61705662,
+    "sha1_catalogue": "924b97899d462d7a70964a2073cc340cbf0f42f6",
+    "extrait": {
+      "sha256": "0837be08084970b43d82e91edf93c2b1826ad5dc8461b7cfcd3c2b74f9978131",
+      "lignes": 24137,
+      "candidats": []
+    }
+  },
+  "2025-10": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20260804-103732/decp-2025-10.json",
+    "octets": 93350551,
+    "sha1_catalogue": "aa3963f6edb61a0b15bbfd2146ee656fd15263d8",
+    "extrait": {
+      "sha256": "51846563246f1bf8de31bee6b318ac1aecff5f365d924f708f6e6e1776ccdbcc",
+      "lignes": 39589,
+      "candidats": []
+    }
+  },
+  "2025-11": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20261012-144100/decp-2025-11.json",
+    "octets": 81114002,
+    "sha1_catalogue": "76032fe9e858c818645b11103237ca8cdac26b74",
+    "extrait": {
+      "sha256": "000385668bb12310397d1f2c52f0a1f16791e941b5c09f970be5e4772a8cc4d8",
+      "lignes": 33660,
+      "candidats": []
+    }
+  },
+  "2025-12": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/7b3ff863-57dd-4039-a7b3-ffd80925106f/20261214-131418/decp-2025-12.json",
+    "octets": 152285457,
+    "sha1_catalogue": "0f45d37c43b4962d80e084feb19e60756305368f",
+    "extrait": {
+      "sha256": "3eeb609e9673fe2c3d0a49077db86df77ca6d80e6495725e6ab77cbcd4588d07",
+      "lignes": 70651,
+      "candidats": []
+    }
+  },
+  "2026-01": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20261114-115824/decp-2026-01.json",
+    "octets": 92488324,
+    "sha1_catalogue": "6275c1c4479b8de4af03a831db221391827d9b32",
+    "extrait": {
+      "sha256": "43bf48fbd34a43e28888935d643f78a76192fe83b4ce9de260134b1cd48b2f13",
+      "lignes": 41899,
+      "candidats": [
+        {
+          "rang": 15959,
+          "id": "2023A0225L00",
+          "acheteur": {
+            "id": "22060001900016"
+          },
+          "objet": "Abonnement aux bases de données de l'Agence France Presses (AFP)",
+          "idAccordCadre": "2023A0225L00",
+          "dateNotification": "2023-12-28",
+          "datePublicationDonnees": "2024-04-10",
+          "dureeMois": 48,
+          "montant": 55000.0,
+          "offresRecues": "NC",
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "77565835400011"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_pes"
+        }
+      ]
+    }
+  },
+  "2026-02": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20260928-090424/decp-2026-02.json",
+    "octets": 73053036,
+    "sha1_catalogue": "bc26ffff8aa7431a95f6c62593666a8ad43fcde4",
+    "extrait": {
+      "sha256": "4813dcade685770115ba10a74837cdc3bf89b5418360f232de19aa7161420caf",
+      "lignes": 30604,
+      "candidats": []
+    }
+  },
+  "2026-03": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20261130-143710/decp-2026-03.json",
+    "octets": 92844601,
+    "sha1_catalogue": "fc3b2103fb937989bac5d171d52a866bda4c8f26",
+    "extrait": {
+      "sha256": "7f1481aefa50b94e5586977a27798a4d492e802e10fbae6dcffb5927fbbcc176",
+      "lignes": 39038,
+      "candidats": []
+    }
+  },
+  "2026-04": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20261102-203800/decp-2026-04.json",
+    "octets": 75725614,
+    "sha1_catalogue": "daca02d71ffef225f9a5d3aa925541fbcb793eea",
+    "extrait": {
+      "sha256": "9aa0c087e48412bd760d0fc6b8e3e1ffa3a7219591a88005bcf265b3a2fd8edf",
+      "lignes": 31166,
+      "candidats": []
+    }
+  },
+  "2026-05": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20261102-203907/decp-2026-05.json",
+    "octets": 69271444,
+    "sha1_catalogue": "ad25926d1ed7e936345518da9d65edea83a56a0c",
+    "extrait": {
+      "sha256": "578fbd7976bab5bfdb996564896406eaaa10905ba9a55154df263e881ddf829f",
+      "lignes": 28350,
+      "candidats": []
+    }
+  },
+  "2026-06": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20261130-143825/decp-2026-06.json",
+    "octets": 140696364,
+    "sha1_catalogue": "c87c3529c28ba246b272ea8cb3e3c71b5f2d37e3",
+    "extrait": {
+      "sha256": "1f72c08b721e951fdb1e89fee5b98140f462178ef1ba0e7150ff314fa1e9b93a",
+      "lignes": 63956,
+      "candidats": [
+        {
+          "rang": 12029,
+          "id": "2025T00018",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - VRD",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 6682.76,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "48167944700021"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 12030,
+          "id": "2025T00019",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Menuiseries extérieures",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 14000.0,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39378143000029"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 12032,
+          "id": "2025T00020",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Plomberie - Chauffage - VMC",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 54127.15,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "47856492500020"
+              }
+            }
+          ],
+          "source": "megalis"
+        }
+      ]
+    }
+  },
+  "2026-07": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/20261104-130606/decp-2026-07.json",
+    "octets": 141670666,
+    "sha1_catalogue": "206362b0c23f64d1e43f064137b8e4aeb8ae7527",
+    "extrait": {
+      "sha256": "0886eb78a2d7ec08aa8fabb56b378b95dd31589a55956040e52530c41ce374c7",
+      "lignes": 64009,
+      "candidats": [
+        {
+          "rang": 11718,
+          "id": "2025T00020",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Plomberie - Chauffage - VMC",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 54127.15,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "47856492500020"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 11722,
+          "id": "2025T00019",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Menuiseries extérieures",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 14000.0,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39378143000029"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 11729,
+          "id": "2025T00018",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - VRD",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 6682.76,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "48167944700021"
+              }
+            }
+          ],
+          "source": "megalis"
+        }
+      ]
+    }
+  },
+  "2026-08": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/9e1c326d-4c4c-4340-ad12-c3dd3d994967/20261203-153823/decp-2026-08.json",
+    "octets": 134909876,
+    "sha1_catalogue": "c5be249cc2c7209ac9fb9b6e30edca0cdb2adc4a",
+    "extrait": {
+      "sha256": "c8f1c77f421a9df0b1f801eda695d77bcf3d3e638e168c9d9d3d35e2bdcf7605",
+      "lignes": 62173,
+      "candidats": [
+        {
+          "rang": 8665,
+          "id": "2025T00020",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Plomberie - Chauffage - VMC",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 54127.15,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "47856492500020"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 8666,
+          "id": "2025T00019",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Menuiseries extérieures",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 14000.0,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39378143000029"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 8667,
+          "id": "2025T00018",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - VRD",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 6682.76,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "48167944700021"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 11397,
+          "id": "2025T00021",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Relance LOT 2",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 57640.3,
+          "offresRecues": 1,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "47760641200013"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 35685,
+          "id": "202626WG0521",
+          "acheteur": {
+            "id": "20007136300010"
+          },
+          "objet": "FOURNITURE COMPTEURS D'EAU TELERELEVE",
+          "idAccordCadre": "202626WG0521",
+          "dateNotification": "2026-08-03",
+          "datePublicationDonnees": "2026-08-04",
+          "dureeMois": 48,
+          "montant": 650000.0,
+          "offresRecues": 2,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "43402724900243"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_pes"
+        },
+        {
+          "rang": 44692,
+          "id": "2026S06064",
+          "acheteur": {
+            "id": "51365471500046"
+          },
+          "objet": "Le présent marché a pour objet la fourniture et la mise en œuvre du Service Régional reposant sur la DRIMbox (Système de diffusion d’imagerie médicale dans le cadre du projet national DRIM-M du SEGUR du numérique en sante VAGUE 2). Il comprend notamment la fourniture de logiciels et des prestations associées à la conception, le déploiement, la maintenance et l’exploitation d’un service Socle, d’un Service de Diffusion et le cas échéant, des Services Additionnels. \nPourront être bénéficiaires du marché service régional DRIMbox l’ensemble des Adhérents SESAN.\n",
+          "idAccordCadre": null,
+          "dateNotification": "2026-07-15",
+          "datePublicationDonnees": "2026-08-07",
+          "dureeMois": 48,
+          "montant": 2400000.0,
+          "offresRecues": 4,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "41459958900028"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        },
+        {
+          "rang": 50270,
+          "id": "2026F07024",
+          "acheteur": {
+            "id": "21750001600019"
+          },
+          "objet": "Fourniture d’équipements pour la télérelève des niveaux piézométriques de l’Inspection générale des carrières, mise à disposition et gestion d’un serveur et d’une plateforme de traitement des données - Fourniture d’équipements pour la télérelève de niveaux piézométriques",
+          "idAccordCadre": null,
+          "dateNotification": "2026-08-04",
+          "datePublicationDonnees": "2026-08-16",
+          "dureeMois": 48,
+          "montant": 560000.0,
+          "offresRecues": 6,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39831850100051"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        },
+        {
+          "rang": 50271,
+          "id": "2026F07025",
+          "acheteur": {
+            "id": "21750001600019"
+          },
+          "objet": "Fourniture d’équipements pour la télérelève des niveaux piézométriques de l’Inspection générale des carrières, mise à disposition et gestion d’un serveur et d’une plateforme de traitement des données - Mise à disposition et gestion d’un serveur et d’une plateforme",
+          "idAccordCadre": null,
+          "dateNotification": "2026-08-04",
+          "datePublicationDonnees": "2026-08-16",
+          "dureeMois": 48,
+          "montant": 540000.0,
+          "offresRecues": 6,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "78847428600010"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        }
+      ]
+    }
+  },
+  "2026-09": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/f0839416-6fee-4a88-85d0-137361c39eec/20261203-153921/decp-2026-09.json",
+    "octets": 144164914,
+    "sha1_catalogue": "bba25cd6958668d06c4c2cd8662a5a8ecc4ebc27",
+    "extrait": {
+      "sha256": "45aa938468efd5c3fada15cf9f8728e933b6e7ac237452d3c21b7c27d951dc30",
+      "lignes": 65821,
+      "candidats": [
+        {
+          "rang": 8224,
+          "id": "2025T00020",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Plomberie - Chauffage - VMC",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 54127.15,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "47856492500020"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 8225,
+          "id": "2025T00019",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Menuiseries extérieures",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 14000.0,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39378143000029"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 8227,
+          "id": "2025T00018",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - VRD",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 6682.76,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "48167944700021"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 11288,
+          "id": "2025T00021",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Relance LOT 2",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 57640.3,
+          "offresRecues": 1,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "47760641200013"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 34450,
+          "id": "2026S06064",
+          "acheteur": {
+            "id": "51365471500046"
+          },
+          "objet": "Le présent marché a pour objet la fourniture et la mise en œuvre du Service Régional reposant sur la DRIMbox (Système de diffusion d’imagerie médicale dans le cadre du projet national DRIM-M du SEGUR du numérique en sante VAGUE 2). Il comprend notamment la fourniture de logiciels et des prestations associées à la conception, le déploiement, la maintenance et l’exploitation d’un service Socle, d’un Service de Diffusion et le cas échéant, des Services Additionnels. \nPourront être bénéficiaires du marché service régional DRIMbox l’ensemble des Adhérents SESAN.\n",
+          "idAccordCadre": null,
+          "dateNotification": "2026-07-15",
+          "datePublicationDonnees": "2026-08-07",
+          "dureeMois": 48,
+          "montant": 2400000.0,
+          "offresRecues": 4,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "41459958900028"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        },
+        {
+          "rang": 35946,
+          "id": "2026F07025",
+          "acheteur": {
+            "id": "21750001600019"
+          },
+          "objet": "Fourniture d’équipements pour la télérelève des niveaux piézométriques de l’Inspection générale des carrières, mise à disposition et gestion d’un serveur et d’une plateforme de traitement des données - Mise à disposition et gestion d’un serveur et d’une plateforme",
+          "idAccordCadre": null,
+          "dateNotification": "2026-08-04",
+          "datePublicationDonnees": "2026-08-16",
+          "dureeMois": 48,
+          "montant": 540000.0,
+          "offresRecues": 6,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "78847428600010"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        },
+        {
+          "rang": 35947,
+          "id": "2026F07024",
+          "acheteur": {
+            "id": "21750001600019"
+          },
+          "objet": "Fourniture d’équipements pour la télérelève des niveaux piézométriques de l’Inspection générale des carrières, mise à disposition et gestion d’un serveur et d’une plateforme de traitement des données - Fourniture d’équipements pour la télérelève de niveaux piézométriques",
+          "idAccordCadre": null,
+          "dateNotification": "2026-08-04",
+          "datePublicationDonnees": "2026-08-16",
+          "dureeMois": 48,
+          "montant": 560000.0,
+          "offresRecues": 6,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39831850100051"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        }
+      ]
+    }
+  },
+  "2026-10": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/9cd07cc6-736a-423f-aeea-0f2c0726f65d/20261208-122345/decp-2026-10.json",
+    "octets": 223890306,
+    "sha1_catalogue": "9cd5b647af29e62e86ae646d6c6c72513b594c18",
+    "extrait": {
+      "sha256": "616e3912f7378d4da7661327b4924150695c66016eb13f9a0a4aa6d6fda20a6f",
+      "lignes": 106624,
+      "candidats": [
+        {
+          "rang": 18168,
+          "id": "2025T00020",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Plomberie - Chauffage - VMC",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 54127.15,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "47856492500020"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 18170,
+          "id": "2025T00019",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Menuiseries extérieures",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 14000.0,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39378143000029"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 18199,
+          "id": "2025T00018",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - VRD",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 6682.76,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "48167944700021"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 25194,
+          "id": "2025T00021",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Relance LOT 2",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 57640.3,
+          "offresRecues": 1,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "47760641200013"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 59659,
+          "id": "2026S06064",
+          "acheteur": {
+            "id": "51365471500046"
+          },
+          "objet": "Le présent marché a pour objet la fourniture et la mise en œuvre du Service Régional reposant sur la DRIMbox (Système de diffusion d’imagerie médicale dans le cadre du projet national DRIM-M du SEGUR du numérique en sante VAGUE 2). Il comprend notamment la fourniture de logiciels et des prestations associées à la conception, le déploiement, la maintenance et l’exploitation d’un service Socle, d’un Service de Diffusion et le cas échéant, des Services Additionnels. \nPourront être bénéficiaires du marché service régional DRIMbox l’ensemble des Adhérents SESAN.\n",
+          "idAccordCadre": null,
+          "dateNotification": "2026-07-15",
+          "datePublicationDonnees": "2026-08-07",
+          "dureeMois": 48,
+          "montant": 2400000.0,
+          "offresRecues": 4,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "41459958900028"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        },
+        {
+          "rang": 64117,
+          "id": "2026F07024",
+          "acheteur": {
+            "id": "21750001600019"
+          },
+          "objet": "Fourniture d’équipements pour la télérelève des niveaux piézométriques de l’Inspection générale des carrières, mise à disposition et gestion d’un serveur et d’une plateforme de traitement des données - Fourniture d’équipements pour la télérelève de niveaux piézométriques",
+          "idAccordCadre": null,
+          "dateNotification": "2026-08-04",
+          "datePublicationDonnees": "2026-08-16",
+          "dureeMois": 48,
+          "montant": 560000.0,
+          "offresRecues": 6,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39831850100051"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        },
+        {
+          "rang": 64118,
+          "id": "2026F07025",
+          "acheteur": {
+            "id": "21750001600019"
+          },
+          "objet": "Fourniture d’équipements pour la télérelève des niveaux piézométriques de l’Inspection générale des carrières, mise à disposition et gestion d’un serveur et d’une plateforme de traitement des données - Mise à disposition et gestion d’un serveur et d’une plateforme",
+          "idAccordCadre": null,
+          "dateNotification": "2026-08-04",
+          "datePublicationDonnees": "2026-08-16",
+          "dureeMois": 48,
+          "montant": 540000.0,
+          "offresRecues": 6,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "78847428600010"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        },
+        {
+          "rang": 99534,
+          "id": "2026F070240000",
+          "acheteur": {
+            "id": "21750001600019"
+          },
+          "objet": "SA3 ACBC EQUIPEMENT TELERELEVE NIVEAU PIEZOMETRIQUES L1",
+          "idAccordCadre": null,
+          "dateNotification": "2026-08-04",
+          "datePublicationDonnees": "2026-10-26",
+          "dureeMois": 52,
+          "montant": 560000.0,
+          "offresRecues": 8,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39831850100051"
+              }
+            }
+          ],
+          "source": "AIFE_VILLE-DE-PARIS"
+        },
+        {
+          "rang": 99615,
+          "id": "2026F070250000",
+          "acheteur": {
+            "id": "21750001600019"
+          },
+          "objet": "SA3 MISE A DISPO GESTION D'UN SERVEUR & D'UNE PLATEFORME L2",
+          "idAccordCadre": null,
+          "dateNotification": "2026-08-04",
+          "datePublicationDonnees": "2026-10-26",
+          "dureeMois": 52,
+          "montant": 540000.0,
+          "offresRecues": 8,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "78847428600028"
+              }
+            }
+          ],
+          "source": "AIFE_VILLE-DE-PARIS"
+        }
+      ]
+    }
+  },
+  "2026-11": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/9e3b4968-19b0-4feb-9ad4-570d093b8891/20261208-122529/decp-2026-11.json",
+    "octets": 225121649,
+    "sha1_catalogue": "611c6b86aa54d66a2c50334ed42bac044b584d68",
+    "extrait": {
+      "sha256": "620728947b68b8ddc2923c120ecc8f5e78ddd19f9f8e0444e4267f41d43e1e76",
+      "lignes": 108412,
+      "candidats": [
+        {
+          "rang": 21052,
+          "id": "2025T00020",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Plomberie - Chauffage - VMC",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 54127.15,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "47856492500020"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 21053,
+          "id": "2025T00019",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Menuiseries extérieures",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 14000.0,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39378143000029"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 21054,
+          "id": "2025T00018",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - VRD",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 6682.76,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "48167944700021"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 29031,
+          "id": "2025T00021",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Relance LOT 2",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 57640.3,
+          "offresRecues": 1,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "47760641200013"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 65102,
+          "id": "2026S06064",
+          "acheteur": {
+            "id": "51365471500046"
+          },
+          "objet": "Le présent marché a pour objet la fourniture et la mise en œuvre du Service Régional reposant sur la DRIMbox (Système de diffusion d’imagerie médicale dans le cadre du projet national DRIM-M du SEGUR du numérique en sante VAGUE 2). Il comprend notamment la fourniture de logiciels et des prestations associées à la conception, le déploiement, la maintenance et l’exploitation d’un service Socle, d’un Service de Diffusion et le cas échéant, des Services Additionnels. \nPourront être bénéficiaires du marché service régional DRIMbox l’ensemble des Adhérents SESAN.\n",
+          "idAccordCadre": null,
+          "dateNotification": "2026-07-15",
+          "datePublicationDonnees": "2026-08-07",
+          "dureeMois": 48,
+          "montant": 2400000.0,
+          "offresRecues": 4,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "41459958900028"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        },
+        {
+          "rang": 69549,
+          "id": "2026F07025",
+          "acheteur": {
+            "id": "21750001600019"
+          },
+          "objet": "Fourniture d’équipements pour la télérelève des niveaux piézométriques de l’Inspection générale des carrières, mise à disposition et gestion d’un serveur et d’une plateforme de traitement des données - Mise à disposition et gestion d’un serveur et d’une plateforme",
+          "idAccordCadre": null,
+          "dateNotification": "2026-08-04",
+          "datePublicationDonnees": "2026-08-16",
+          "dureeMois": 48,
+          "montant": 540000.0,
+          "offresRecues": 6,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "78847428600010"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        },
+        {
+          "rang": 69585,
+          "id": "2026F07024",
+          "acheteur": {
+            "id": "21750001600019"
+          },
+          "objet": "Fourniture d’équipements pour la télérelève des niveaux piézométriques de l’Inspection générale des carrières, mise à disposition et gestion d’un serveur et d’une plateforme de traitement des données - Fourniture d’équipements pour la télérelève de niveaux piézométriques",
+          "idAccordCadre": null,
+          "dateNotification": "2026-08-04",
+          "datePublicationDonnees": "2026-08-16",
+          "dureeMois": 48,
+          "montant": 560000.0,
+          "offresRecues": 6,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39831850100051"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        }
+      ]
+    }
+  },
+  "2026-12": {
+    "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-fichiers-consolides/0e3ec0f6-82e3-4968-9b1b-88361fb5e75e/20261214-131605/decp-2026-12.json",
+    "octets": 202202333,
+    "sha1_catalogue": "97475d888bdd73a47de914e2e6767ea6da43edb2",
+    "extrait": {
+      "sha256": "cd8cf92a205420f591add8a9964ba2061cf29401b713b85529c615a86309133a",
+      "lignes": 99765,
+      "candidats": [
+        {
+          "rang": 21062,
+          "id": "2025T00018",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - VRD",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 6682.76,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "48167944700021"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 21063,
+          "id": "2025T00019",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Menuiseries extérieures",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 14000.0,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39378143000029"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 21064,
+          "id": "2025T00020",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Plomberie - Chauffage - VMC",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 54127.15,
+          "offresRecues": 3,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "47856492500020"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 29007,
+          "id": "2025T00021",
+          "acheteur": {
+            "id": "27220001500027"
+          },
+          "objet": "LANGUEUX Le Sépia - Réhabilitation d'une maison - Relance LOT 2",
+          "idAccordCadre": null,
+          "dateNotification": "2024-09-19",
+          "datePublicationDonnees": "2025-04-04",
+          "dureeMois": 9,
+          "montant": 57640.3,
+          "offresRecues": 1,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "47760641200013"
+              }
+            }
+          ],
+          "source": "megalis"
+        },
+        {
+          "rang": 66522,
+          "id": "2026S06064",
+          "acheteur": {
+            "id": "51365471500046"
+          },
+          "objet": "Le présent marché a pour objet la fourniture et la mise en œuvre du Service Régional reposant sur la DRIMbox (Système de diffusion d’imagerie médicale dans le cadre du projet national DRIM-M du SEGUR du numérique en sante VAGUE 2). Il comprend notamment la fourniture de logiciels et des prestations associées à la conception, le déploiement, la maintenance et l’exploitation d’un service Socle, d’un Service de Diffusion et le cas échéant, des Services Additionnels. \nPourront être bénéficiaires du marché service régional DRIMbox l’ensemble des Adhérents SESAN.\n",
+          "idAccordCadre": null,
+          "dateNotification": "2026-07-15",
+          "datePublicationDonnees": "2026-08-07",
+          "dureeMois": 48,
+          "montant": 2400000.0,
+          "offresRecues": 4,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "41459958900028"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        },
+        {
+          "rang": 68810,
+          "id": "2026F07025",
+          "acheteur": {
+            "id": "21750001600019"
+          },
+          "objet": "Fourniture d’équipements pour la télérelève des niveaux piézométriques de l’Inspection générale des carrières, mise à disposition et gestion d’un serveur et d’une plateforme de traitement des données - Mise à disposition et gestion d’un serveur et d’une plateforme",
+          "idAccordCadre": null,
+          "dateNotification": "2026-08-04",
+          "datePublicationDonnees": "2026-08-16",
+          "dureeMois": 48,
+          "montant": 540000.0,
+          "offresRecues": 6,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "78847428600010"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        },
+        {
+          "rang": 68811,
+          "id": "2026F07024",
+          "acheteur": {
+            "id": "21750001600019"
+          },
+          "objet": "Fourniture d’équipements pour la télérelève des niveaux piézométriques de l’Inspection générale des carrières, mise à disposition et gestion d’un serveur et d’une plateforme de traitement des données - Fourniture d’équipements pour la télérelève de niveaux piézométriques",
+          "idAccordCadre": null,
+          "dateNotification": "2026-08-04",
+          "datePublicationDonnees": "2026-08-16",
+          "dureeMois": 48,
+          "montant": 560000.0,
+          "offresRecues": 6,
+          "titulaires": [
+            {
+              "titulaire": {
+                "typeIdentifiant": "SIRET",
+                "id": "39831850100051"
+              }
+            }
+          ],
+          "source": "data.gouv.fr_atexo"
+        }
+      ]
+    }
+  }
+}

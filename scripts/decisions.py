@@ -18,7 +18,7 @@ def dossiers():
                         "transposition limite options essai entreprise").split():
             raise ValueError("Format des dossiers")
         rows = [dict(zip(colonnes, row, strict=True)) for row in lecteur]
-    if [x["id"] for x in rows] != [f"{i:02}" for i in range(6, 16)]:
+    if [x["id"] for x in rows] != [f"{i:02}" for i in range(6, 26)]:
         raise ValueError("Numérotation des dossiers")
     for x in rows:
         if any(not v.strip() for v in x.values()):
@@ -39,9 +39,9 @@ def vue():
              if line.startswith("| [0")]
     if len(index) != 5:
         raise ValueError("Index initial incomplet")
-    lignes = ["# Quinze décisions publiques", "",
-              "[Notes chiffrées](ARBITRAGES.md) · [Diagnostic local](DIAGNOSTIC.md) · "
-              "[Qualité des preuves](PREUVES.md)", "",
+    lignes = ["# Vingt-cinq décisions publiques", "",
+              "[Comparaisons](APPARIEMENTS.md) · [Notes économiques](ARBITRAGES_VERIFIES.md) · [Diagnostic local](DIAGNOSTIC.md) · "
+              "[Observatoire](../demande/OBSERVATOIRE.md)", "",
               "Choisir un cas par institution ou territoire. Les dates incluent faits, "
               "publications et jalons. Les épreuves proposées restent à conduire. "
               "Les comparaisons portent sur une opération précise, sans inférence causale.", "",
@@ -56,6 +56,8 @@ def vue():
                       f"{min(dates)}–{max(dates)} | {x['question']} | {b[0][:3]} |")
         detail += ["", f'<a id="cas-{n}"></a>', f"## {n} · {x['question']}", "",
                    f"**{x['responsable']}** · {x['options']}"]
+        if n == "19":
+            detail.extend(["", "[Suite de juillet 2026 · notification rapportée par le Sénat](ARBITRAGES_VERIFIES.md)."])
         for titre, ids in [("Situation", a), ("Précédent " + n, b)]:
             detail.extend(["", f"**{titre} · {ids[0][:3]}**", ""])
             for i in ids:

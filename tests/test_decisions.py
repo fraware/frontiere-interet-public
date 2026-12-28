@@ -12,8 +12,8 @@ from scripts.contre_enquete import formulaire, lot
 
 def test_index():
     assert d.vue() == d.VUE.read_text(encoding="utf-8")
-    assert len({x["precedent"][:3] for x in d.dossiers()}) == 10
-    assert len({x["observations"][:3] for x in d.dossiers()}) == 10
+    assert len({x["precedent"][:3] for x in d.dossiers()}) == 20
+    assert len({x["observations"][:3] for x in d.dossiers()}) == 20
 
 
 def test_acces():

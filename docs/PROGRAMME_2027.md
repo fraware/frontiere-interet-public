@@ -1,6 +1,6 @@
 # Frontière · Programme de travail 2027
 
-Version de travail du 27 décembre 2026 · [État initial du dépôt](https://github.com/fraware/frontiere-interet-public/tree/9b4e14c37c3f975ee12698bfd9a1793702e71967)
+Version de travail du 28 décembre 2026 · [État initial du dépôt](https://github.com/fraware/frontiere-interet-public/tree/9b4e14c37c3f975ee12698bfd9a1793702e71967)
 
 ## Mandat
 
@@ -15,11 +15,12 @@ L’Observatoire établit les faits. Les instruments aident à choisir une actio
 | État | Travail | Condition de sortie |
 |---|---|---|
 | Première version contrôlée | P0.1 · [Quatre dossiers](CORRESPONDANCES.md) | [Contrôles et réserves](CONTROLE_P01.md) · [avis original et suites](AUDIT_P01.md) |
-| Vérification partielle | P0.1.7 et P0.1.8 · [Pièces et origines](PREUVES.md) | Originaux, suites et informateurs à confirmer |
-| Prêt pour les lecteurs | P0.6.2 · [Deux lots et protocole](../evaluation/contre_enquete/README.md) | Deux restitutions indépendantes et arbitrage |
-| Deux séries | P0.2.2 et P0.3.2 · [Quinze problèmes et précédents](DECISIONS.md) | Épreuves de terrain et décisions à recueillir |
-| Prototype local | P0.4 et P0.5 · [Diagnostic](DIAGNOSTIC.md) et [trois notes](ARBITRAGES.md) | Essais professionnels et coûts réels à obtenir |
-| Différé | P1 et P2 · Étendre et évaluer | Conditions de passage ci-dessous |
+| Partiel | P0.1.9 · [Rapprochements et contrats](../demande/CONTRATS.md) | Originaux, annexes et réception à obtenir |
+| Première série complète | P0.2.3 et P0.3.3 · [25 problèmes](DECISIONS.md) et [cinq appariements](APPARIEMENTS.md) | Comparabilité à vérifier sur le terrain |
+| Prototype testé localement | P0.4.2 · [Interface](DIAGNOSTIC.md) | Première séance en service à conduire |
+| Paramètres vérifiés | P0.5.2 · [Cinq arbitrages](ARBITRAGES_VERIFIES.md) | Charges locales et devis à recueillir |
+| Collecte documentaire | P0.6 · [Observations professionnelles](OBSERVATIONS_PRO.md) et [double lecture](../evaluation/contre_enquete/README.md) | Retours directs et arbitrage extérieurs |
+| Première fenêtre | P1.1 · [Demande technologique publique](../demande/README.md) | Étendre les dates, mesurer les omissions et vérifier les suites |
 
 À chaque reprise, lire ce tableau et le dernier bilan. Vérifier les changements du dépôt depuis la référence du bilan. Reprendre le premier travail ouvert dont les dépendances sont satisfaites. Limiter le travail simultané à une livraison et une vérification indépendante. Un blocage externe laisse la production documentaire avancer.
 
@@ -128,3 +129,5 @@ Pour P2.2, réserver des dossiers inédits. Fixer avant recrutement le résultat
 **Bilan P0.1.1 à P0.1.3 du 27 décembre 2026.** [Audit des sources](AUDIT_P01.md) et [registre complet](FILIATION.md). Avis original consulté. Le calendrier de PLACE a changé. Attribution et éventuelle récurrence à établir. Correspondances établies pour les 145 observations. Les six tâches à producteurs disjoints dans le périmètre des citations demandent une vérification des informateurs. Maintenir P0.6 ouvert.
 
 **Bilan du 27 décembre 2026 après 2dab6c8.** [Quinze décisions](DECISIONS.md), dont dix nouveaux dossiers reliés au corpus. [Preuves et limites](PREUVES.md). P05 récupéré. P06, P54 et suites contractuelles restent ouverts. [Diagnostic](DIAGNOSTIC.md) éprouvé sur données fictives et [trois arbitrages](ARBITRAGES.md) à recalibrer localement. Aucune validation professionnelle ou extérieure. Prochaine étape pour le dépositaire à désigner, recevoir deux lectures gelées. Pour le service partenaire, fixer les critères du premier essai avant tirage.
+
+**Bilan du 28 décembre 2026 après b08a534.** Les cinq domaines d’achat sont étudiés dans une fenêtre de 60 journées. Les 25 éditions mensuelles de données essentielles servent au rapprochement ciblé. Leurs volumes ne sont pas des nombres de contrats distincts. Trois témoignages publics et aucun essai professionnel direct. Priorité au responsable de terrain pour l’épreuve de relève et au dépositaire pour les deux lectures. Aucun mandat externe engagé.
