@@ -3,8 +3,8 @@
 Capacités scientifiques et techniques des administrations françaises
 
 [Observatoire](https://frontiere-observatoire-public.onrender.com/) · [Achats et échéances](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/) · [API v2](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v2/index.json) · [Atlas hors ligne](atlas/README.md) · [Guide de lecture](docs/README.md) · [Reproduire les résultats](docs/REPRODUCTIBILITE.md) · [Contribuer](CONTRIBUTING.md)
-[Ma veille](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/veille.html) · [Données v3](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v3/index.json) · [Méthode et résultats](demande/ETUDE_13.md) · [Vérifier les prix de vingt paires](demande/ETUDE_14.md)
 
+[Ma veille](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/veille.html) · [Titulaire et suites par lot](demande/ETUDE_15.md) · [Vérifier les prix de vingt paires](demande/ETUDE_14.md) · [Base SQLite](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v4/frontiere.sqlite) · [Catalogue v4](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v4/index.json) · [Données v3](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v3/index.json) · [Méthode](demande/ETUDE_13.md)
 
 ## Qui sait encore faire ?
 

@@ -149,7 +149,7 @@ Chaque lien est suivi des observations à réexaminer si la pièce disparaît. L
 - [P50 · Eau du Grand Lyon](https://www.eaudugrandlyon.com/mon-service-public/histoire-eau-lyon/) (document) — Frise du retour en régie au 1er janvier 2023 et nouvelle tarification au 1er janvier 2025.  · LYO01, LYO02
 - [P51 · Cour des comptes](https://www.ccomptes.fr/fr/documents/53354) (document) — Rapport sur les projets numériques. Louvois, ONP, Cassiopée, Sirhen, PAS et interceptions. Le taux de 92 % concerne 2019.  · CAS01, CAS02, LOU01, LOU02, ONP01, PAS01, PAS02, PNJ01, PNJ02, PNJ03, SRH01, SRH02
 - [P52 · Cour des comptes](https://www.ccomptes.fr/fr/publications/le-programme-scribe) (document) — Scribe. Lancement en décembre 2015, retrait en novembre 2016, gel puis abandon décrit en 2021.  · SCR01, SCR02, SCR03, SCR04
-- [P53 · Sénat](https://www.senat.fr/rap/l16-140-316/l16-140-3161.pdf) (document) — PDF 26. Lancement en 2008 contre 2007 en P51. Arrêt du volet SI-Paye le 10 mars 2014.  · ONP01, ONP02
+- [P53 · Sénat](https://www.senat.fr/rap/l16-140-316/l16-140-3161.pdf) (document) — PDF 26. Lancement en 2008 contre 2007 en P51. Arrêt du volet système d’information de paie le 10 mars 2014.  · ONP01, ONP02
 - [P54 · Ministère des Armées](https://archives.defense.gouv.fr/content/download/606360/10187252/Synth%C3%A8se%20de%20l%27actualit%C3%A9%20hebdomadaire%20du%20minist%C3%A8re%20des%20Arm%C3%A9es%20du%2011-fevrier-2021.pdf) (index) — Actu Défense du 11 février 2021, p. 2. Déplacement du 8 février et annonce de la relève de Louvois.  · LOU03
 - [P55 · CRC Pays de la Loire](https://www.ccomptes.fr/fr/documents/70367) (document) — Sarthe, p. 50 et 52, note 108. Poste difficile à doubler et départ du 1er septembre 2023 sur un autre projet.  · SAR01, SAR02, SOC01, SOC02, SOC03
 - [P56 · CRC Pays de la Loire](https://www.ccomptes.fr/fr/publications/departement-de-la-sarthe) (document) — Notice du 24 juin 2024. Elle date la publication associée au contrôle, sans dater la perte.  · SAR02, SOC03
@@ -414,7 +414,7 @@ La mise à disposition de deux millésimes ne désigne pas les personnes capable
 La Cour date le programme de 2007 et le Sénat le projet de 2008. Aucun délai précis n’est calculé.
 
 - **ONP01** · 2007 (fait) · P51 + P53 · Année de lancement retenue par la Cour pour le programme. Le Sénat donne 2008. — Les échecs des projets, programme ONP. P53 précédent de l’ONP
-- **ONP02** · 2014-03-10 (fait) · P53 · Fin du volet SI-Paye. Le Sénat cite l’hétérogénéité des systèmes, le pilotage et les retards techniques. — Précédent de l’Opérateur national de paye, volet SI-Paye
+- **ONP02** · 2014-03-10 (fait) · P53 · Fin du volet système d’information de paie. Le Sénat cite l’hétérogénéité des systèmes, le pilotage et les retards techniques. — Précédent de l’Opérateur national de paye, volet système d’information de paie
 
 ### PAC · Pacoupa · Conseiller le chauffage en copropriété
 

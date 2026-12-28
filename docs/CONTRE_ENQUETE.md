@@ -62,8 +62,8 @@ Chaque ligne est une lecture de remplacement. Le corpus initial reste inchangé.
 
 ### ONP
 
-- **2009-10** · R12 · Construction du SI Paye · nouveau repère (autre chronologie) — Début de construction du logiciel, distinct de la création de l’opérateur.
-- **2014-03-10** · P53 · PDF 26, précédent de l’ONP · ONP02 (même événement) — Arrêt du volet SI-Paye. R12 confirme le mois, non le jour.
+- **2009-10** · R12 · Construction du système d’information de paie · nouveau repère (autre chronologie) — Début de construction du logiciel, distinct de la création de l’opérateur.
+- **2014-03-10** · P53 · PDF 26, précédent de l’ONP · ONP02 (même événement) — Arrêt du volet système d’information de paie. R12 confirme le mois, non le jour.
 
 ### PAS
 
@@ -159,7 +159,7 @@ R21, R22, R23 et R24 servent à la contradiction ou au contexte. Les codes P ren
 - [R09 · Assemblée nationale · Rapport 3177, Cassiopée](https://www.assemblee-nationale.fr/13/rap-info/i3177.asp)
 - [R10 · Ministère de la Justice · Réponse 2542 du 16 octobre 2012](https://questions.assemblee-nationale.fr/q14/14-2542QE.htm)
 - [R11 · Sénat · PLF 2013, soutien de la défense](https://www.senat.fr/rap/a12-150-7/a12-150-7_mono.html)
-- [R12 · Budget de l’État · Rapport annuel de performances 2014, SI Paye](https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2014/rap/pdf/RAP2014_BG_Gestion_finances_publiques_ressources_humaines.pdf)
+- [R12 · Budget de l’État · Rapport annuel de performances 2014, système d’information de paie](https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2014/rap/pdf/RAP2014_BG_Gestion_finances_publiques_ressources_humaines.pdf)
 - [R13 · DGFiP · Bilan des tests du 3 septembre 2018](https://www.economie.gouv.fr/actualites/prelevement-la-source-la-dgfip-confirme-que-la-mise-en-oeuvre-peut-se-faire-dans-de-bonnes-conditions-techniques)
 - [R14 · DGFiP · Rapport 2019](https://www.economie.gouv.fr/files/files/directions_services/dgfip/Rapport/2019/ra2019.pdf)
 - [R15 · Ministère de la Justice · Réponse 20759 du 20 octobre 2016](https://www.senat.fr/questions/base/2016/qSEQ160320759.html)

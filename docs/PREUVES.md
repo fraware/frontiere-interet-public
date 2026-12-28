@@ -2,7 +2,7 @@
 
 27 décembre 2026 · [État antérieur](BILAN_P014.md) · [Journal des accès](../capacites/decision/acces.csv) · [Correspondance des 18 observations](../capacites/contre_enquete/origines.csv)
 
-## P0.1.7 · Ce qui a été récupéré
+## Ce qui a été récupéré
 
 Dernière réponse de collecte pour chaque adresse, nouvelles tentatives incluses. Sur les 94 adresses des lots, 84 réponses HTTP 200 et 10 réponses 403 ou 503. Le journal ajoute trois adresses d’achat S01–S03. Un code 200 ne garantit même pas l’accès au contenu. S02 affiche un refus. Les empreintes SHA-256 portent sur les corps reçus avec succès, y compris les pages dynamiques. Un changement impose une comparaison éditoriale. Les deux lots initiaux restent inchangés.
 
@@ -18,7 +18,7 @@ Six PDF conservés séparément du dépôt public avec les empreintes du journal
 
 **Demandes préparées, non envoyées.** Pour Eau de Paris, adresser au service achats indiqué en R02 une demande de consultation du marché 2023a0225, de ses annexes de réversibilité et des éventuels comptes rendus de transfert, avec dates, réserves et levées de réserves. Pour le SGDSN, demander au contact de S01 le règlement final, la rectification datée et la décision sur les suites de la consultation, puis le cas échéant la date, le montant et le périmètre notifiés. Limiter la communication aux éléments administratifs communicables.
 
-## P0.1.8 · Origine effective
+## Origine effective
 
 Chaque flèche du [registre des paires](CONTRE_ENQUETE.md) relie deux événements successifs. Le tableau regroupe uniquement les chaînes ayant la même limite. Pour conclure à l’indépendance, identifier les auteurs de la collecte, leurs entrées et les voies de transmission. Une comparaison de deux dates n’est jamais une double attestation de la même action.
 

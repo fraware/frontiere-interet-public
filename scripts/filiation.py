@@ -183,7 +183,13 @@ def vue(d):
             lignes.append(f"- **{i}** · {o['date']} ({o['horloge']}) · {' + '.join(o['pieces'])} "
                           f"· {o['fait']} — {o['localisation']}")
         lignes.append("")
-    return "\n".join(lignes + ["Empreinte SHA-256 du JSON · `" + sha256(exporter(d).encode()).hexdigest() + "`", ""])
+    lignes_publiques = [
+        ligne.replace("SI-Paye", "système d’information de paie").replace(
+            "SI Paye", "système d’information de paie"
+        )
+        for ligne in lignes
+    ]
+    return "\n".join(lignes_publiques + ["Empreinte SHA-256 du JSON · `" + sha256(exporter(d).encode()).hexdigest() + "`", ""])
 
 
 if __name__ == "__main__":

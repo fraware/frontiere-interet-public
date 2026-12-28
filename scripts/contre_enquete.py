@@ -115,7 +115,13 @@ def vue(d):
                 "Les codes P renvoient au [registre des pièces initiales](FILIATION.md).", ""])
     for k, x in d["pieces"].items():
         out.append(f"- [{k} · {x['producteur']} · {x['titre']}]({x['url']})")
-    return "\n".join(out) + "\n"
+    lignes_publiques = [
+        ligne.replace("SI-Paye", "système d’information de paie").replace(
+            "SI Paye", "système d’information de paie"
+        )
+        for ligne in out
+    ]
+    return "\n".join(lignes_publiques) + "\n"
 
 
 def lot(lecteur):

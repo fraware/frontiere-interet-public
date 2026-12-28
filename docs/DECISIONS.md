@@ -9,7 +9,7 @@ Choisir un cas par institution ou territoire. Les dates incluent faits, publicat
 | [01](PROBLEMES.md#01) | Eau de Paris · Paris | 2010–2024 | Séparer deux réceptions | Relation usagers à Montpellier |
 | [02](PROBLEMES.md#02) | France compétences · France | 2024–2025 | Organiser une relève | Modèle Ines |
 | [03](PROBLEMES.md#03) | SGDSN · France | 2026 | Engager ou différer une offre | Foncier innovant |
-| [04](PROBLEMES.md#04) | Armées · France | 2011–2021 | Autoriser une migration de paie | SI Paye de l’ONP |
+| [04](PROBLEMES.md#04) | Armées · France | 2011–2021 | Autoriser une migration de paie | système d’information de paie de l’ONP |
 | [05](PROBLEMES.md#05) | Régie des eaux · Montpellier | 2020–2024 | Étendre un service aux usagers | Déploiement d’UNIDIS à Paris |
 | [06](#cas-06) | Action sociale · Île-de-France et autres territoires | 2019–2024 | Qui forme les nouvelles équipes de maraude après la passation ? | LEX |
 | [07](#cas-07) | Mobilité · France | 2017–2021 | Qui corrige un flux de transport erroné après le changement de tutelle ? | API |

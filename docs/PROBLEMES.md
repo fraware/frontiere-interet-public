@@ -7,7 +7,7 @@
 | [01](#01) | Eau de Paris · Paris | 2010–2024 | Séparer deux réceptions | Relation usagers à Montpellier |
 | [02](#02) | France compétences · France | 2024–2025 | Organiser une relève | Modèle Ines |
 | [03](#03) | SGDSN · France | 2026 | Engager ou différer une offre | Foncier innovant |
-| [04](#04) | Armées · France | 2011–2021 | Autoriser une migration de paie | SI Paye de l’ONP |
+| [04](#04) | Armées · France | 2011–2021 | Autoriser une migration de paie | système d’information de paie de l’ONP |
 | [05](#05) | Régie des eaux · Montpellier | 2020–2024 | Étendre un service aux usagers | Déploiement d’UNIDIS à Paris |
 
 **Mode de lecture.** Les décisions sont des exercices destinés à des équipes confrontées aujourd’hui à une situation analogue. Aucun mandat ni besoin actuel présumé. Comparer d’abord le produit à livrer, le changement de responsable, l’erreur à éviter et la preuve de réception. Retenir une analogie pour le seul mécanisme commun. Écarter toute estimation d’effet lorsque populations, mesures ou conditions de départ diffèrent. Sélection rétrospective, sans préenregistrement. Les deux sens de la comparaison Paris–Montpellier portent sur des gestes distincts.
@@ -58,7 +58,7 @@ Pour chaque essai, le responsable fixe avant ouverture du lot les cas critiques,
 
 **Faits.** Le [Sénat, bascule de l’armée de terre](https://www.senat.fr/rap/a12-150-7/a12-150-7_mono.html) rapporte neuf mois de paie en double avant octobre 2011. Le ministère annonce la fin de Louvois en février 2021 (P54). La durée des essais laisse inconnues la couverture des situations atypiques et la qualité des données entrantes.
 
-**Précédent 04 · ONP.** Le [rapport de performances 2014, SI Paye](https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2014/rap/pdf/RAP2014_BG_Gestion_finances_publiques_ressources_humaines.pdf) situe la construction en octobre 2009 et l’arrêt en mars 2014. Prévoir une décision explicite d’abandon avant généralisation. La solde militaire et la paie interministérielle ont des règles différentes. L’arrêt d’une construction ne mesure pas un taux d’erreur en production.
+**Précédent 04 · ONP.** Le [rapport de performances 2014, système d’information de paie](https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2014/rap/pdf/RAP2014_BG_Gestion_finances_publiques_ressources_humaines.pdf) situe la construction en octobre 2009 et l’arrêt en mars 2014. Prévoir une décision explicite d’abandon avant généralisation. La solde militaire et la paie interministérielle ont des règles différentes. L’arrêt d’une construction ne mesure pas un taux d’erreur en production.
 
 **Épreuve et décision.** Le métier garde un lot caché de mutations, rappels, départs et changements simultanés. Rapprocher chaque net et chaque droit avec un calcul métier distinct de l’ancien logiciel. Isoler les écarts de saisie en rejouant à entrées constantes. Tout paiement absent, doublé ou inexpliqué bloque le lot. Tester le retour à l’ancien circuit avant extension. Budgéter les deux chaînes et la correction individuelle.
 

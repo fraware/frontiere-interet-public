@@ -8,6 +8,9 @@ Chaque document figure dans une rubrique principale. Les versions antérieures d
 
 ## Recherche
 
+- [Frontière · Programme de travail 2027](PROGRAMME_2027.md)
+- [Cinq problèmes publics à instruire](PROBLEMES.md)
+- [Vingt-cinq décisions publiques](DECISIONS.md)
 - [Qui sait encore faire ? Transmission, dépendance et reconstitution](../capacites/releve/README.md)
 - [Après la rupture · Comparaisons et mesure de la dépréciation](../capacites/suivi/README.md)
 - [Que reste-t-il quand l’équipe change ? Cinquante trajectoires et quatre mécanismes](../capacites/panel/README.md)
@@ -63,6 +66,11 @@ Quels obstacles retardent la contribution scientifique ?
 
 ## Méthodes
 
+- [Comment vérifier les quatre dossiers](CONTROLE_P01.md)
+- [Premier essai professionnel · Décider avant de consulter la réponse](SEANCE.md)
+- [Décider si une équipe est prête à reprendre une tâche](DIAGNOSTIC.md)
+- [Trois séances proposées et demandes de pièces](PILOTES_10.md)
+- [Cinq comparaisons appariées](APPARIEMENTS.md)
 - [Éprouver la relève · Protocole de terrain](../capacites/PROTOCOLE.md)
 
 Comment mettre une hypothèse à l’épreuve ?
@@ -113,6 +121,15 @@ Comment mettre une hypothèse à l’épreuve ?
 
 ## Résultats
 
+- [Après le retrait de quatre pièces](CONTRE_ENQUETE.md)
+- [Vérifier les sources et mesurer l’effet de leur retrait](AUDIT_P01.md)
+- [Quatre dossiers pour préparer une décision](CORRESPONDANCES.md)
+- [Qui documente les cinquante tâches ?](FILIATION.md)
+- [Que reste-t-il quand on retire les quatre principales pièces ?](BILAN_P014.md)
+- [Cinq notes pour décider avec des coûts observables](ARBITRAGES_VERIFIES.md)
+- [Originaux, contrats et informateurs](PREUVES.md)
+- [Trois notes d’arbitrage](ARBITRAGES.md)
+- [Retours professionnels publiés](OBSERVATIONS_PRO.md)
 Que permettent de conclure les pièces disponibles ?
 
 ### Dossiers et chronologies
@@ -226,6 +243,7 @@ Quelles sources utiliser et quelle population couvrent-elles ?
 
 ## Logiciel
 
+- [Instruments de décision · Édition expérimentale](OUTILS.md)
 Comment interroger les archives et retrouver une institution ?
 
 ### Architecture et recherche

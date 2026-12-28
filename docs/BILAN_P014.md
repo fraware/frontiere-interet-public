@@ -4,7 +4,7 @@
 
 Sur 50 tâches, 34 disposent de deux faits sur des périodes disjointes. En retirant simultanément P01, P44, P51 et P58, **20 conservent une telle paire**. Le calcul retire aussi toute observation qui cite la pièce comme complément ou la reprend par un lien connu. Les 145 observations d’origine sont conservées pour rendre ce scénario réfutable.
 
-## P0.1.4 · Les réserves qui changent une décision
+## Les réserves qui changent une décision
 
 | Objet | Résultat et limite | Pièce décisive à obtenir |
 |---|---|---|
@@ -18,11 +18,11 @@ Pour ces trois PDF, nouvelle lecture du texte indexé des [publications officiel
 
 **Contre-vérifications.** R21 indique 2022 pour le service collectif 215058, avec données publiées sans vérification. R05 et R06 situent l’extension métropolitaine en 2023. Demander la convention et les périmètres avant rapprochement. R24 documente la création de l’opérateur en 2007, R12 la construction du logiciel en 2009. Le désaccord sur le lancement ONP en 2007 ou 2008 subsiste. R23 décrit un incident de 2017 différent de celui de R15 en 2016. R22 et l’annonce du GART ne suffisent pas à dater le premier jour d’exploitation par le repreneur.
 
-## P0.1.5 · Qui a produit le renseignement ?
+## Qui a produit le renseignement ?
 
 Les [18 observations](../capacites/contre_enquete/origines.csv) des 12 paires à producteurs disjoints couvrent FAC, LOU, MAN, PNJ, SCR et TRA. Pour chacune, distinguer éditeur, déclarant, registre primaire et reprise. Exiger deux chaînes de collecte identifiables et distinctes pour conclure à l’indépendance. **Aucune des 12 paires ne satisfait ce niveau de preuve à ce stade.** La dépendance n’est pas davantage établie dans chaque cas. Surtout, deux faits successifs ne corroborent pas automatiquement le même événement. Hors de ces paires, P20 reprend explicitement P19.
 
-## P0.1.6 · Ce qu’on peut reconstruire
+## Ce qu’on peut reconstruire
 
 | Correspondance des deux repères | Tâches | Conséquence |
 |---|---|---|
@@ -43,4 +43,4 @@ python -m scripts.contre_enquete
 python -m pytest -q tests/test_contre_enquete.py
 ```
 
-[P0.6.1 · Organisation de la reconstruction extérieure](../evaluation/contre_enquete/README.md). Aucun lecteur externe engagé, aucune validation extérieure acquise. Pour la prochaine collecte, demander d’abord les preuves de réception d’Eau de Paris et la décision sur SEPIA. Elles changeraient directement les arbitrages 01 et 03.
+[Organisation de la reconstruction extérieure](../evaluation/contre_enquete/README.md). Aucun lecteur externe engagé, aucune validation extérieure acquise. Pour la prochaine collecte, demander d’abord les preuves de réception d’Eau de Paris et la décision sur SEPIA. Elles changeraient directement les arbitrages 01 et 03.

@@ -8,7 +8,7 @@ Durée par séance, 25 minutes. N’utiliser que les scénarios fictifs. L’ani
 
 Recueillir d’abord la décision habituelle de retrait, maintien ou report du secours et les pièces jugées nécessaires. Verrouiller la réponse avant la saisie dans le diagnostic. Relever ensuite la seconde décision, ses raisons, le temps et chaque aide fournie. Faire préciser ce qui serait vérifiable dans le service réel. Suivre séparément la mise en pratique après trente jours. N’imputer aucune amélioration causale à un changement de réponse.
 
-Tous les exercices partent du 4 janvier 2027, plan EX10, observation arrêtée au 3 juillet 2027. Les dates de routine, incident, relève et maintien sont les 4 et 14 janvier, le 4 avril et le 3 juillet. Utiliser les lots L1 à L4 et pièces P1 à P4, pilotes A, A, B, B. Tous les critères sont satisfaits sauf l’exception de la fiche. L’incident est simulé en milieu isolé. Les dates sont fictives.
+Tous les exercices partent du 4 janvier 2027, plan EX10, observation arrêtée au 3 juillet 2027. Les dates de routine, incident, relève et maintien sont les 4 et 14 janvier, le 4 avril et le 3 juillet. Utiliser les lots L1 à L4 et pièces `P1` à `P4`, pilotes A, A, B, B. Tous les critères sont satisfaits sauf l’exception de la fiche. L’incident est simulé en milieu isolé. Les dates sont fictives.
 
 | Destinataire proposé | Mission et consigne | Exception à reproduire |
 |---|---|---|
