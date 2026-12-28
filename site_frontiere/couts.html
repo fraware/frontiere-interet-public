@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparer les coûts · Frontière</title>
+<style>
+*{box-sizing:border-box}body{max-width:880px;margin:auto;padding:28px 5%;font:15px/1.5 system-ui;color:#191919}
+nav,section,footer{border-block-start:1px solid;padding-block:14px}nav,footer,small{font-size:13px}
+h1{font-size:24px;letter-spacing:-.03em;font-weight:550;margin:12px 0}h2{font-size:17px}
+p{max-width:74ch}a{color:inherit}input,select,button{padding:7px;border:1px solid #888;background:white;font:inherit;width:100%;min-width:0;color:inherit}
+button{cursor:pointer;width:auto;margin:5px 5px 5px 0}button:first-of-type{background:#191919;color:white}
+label{display:grid;gap:6px;min-width:0;font-size:14px;align-content:end}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
+#bilan{background:#f4f4f4;padding:18px;white-space:pre-line;font-variant-numeric:tabular-nums;margin:16px 0}
+#repere{border-left:2px solid;padding-left:14px}footer{margin-top:24px}
+@media print{button,nav{display:none}section{break-inside:avoid}body{font-size:12px}}
+</style>
+<nav><a href="releve.html">Frontière / La relève</a> · <a href="diagnostic.html">Diagnostic local</a></nav>
+<main><h1>À quel coût changer de dispositif ?</h1>
+<p>Comparer le maintien de la situation et une alternative à service rendu égal. Choisir la même base de prix pour les deux options. Les repères documentaires restent séparés de votre chiffrage.</p>
+<label>Décision<select id="cas"></select></label>
+<p id="repere"></p>
+<div class="grille">
+<label>Horizon en années<input id="n" type="number" min="1" max="40" step="1"></label>
+<label>Actualisation réelle en % par an<input id="t" type="number" min="0" max="100" step="any"></label>
+<label>Variation des coûts annuels de B en ± %<input id="s" type="number" min="0" max="100" step="any"></label>
+</div>
+<p>Renseigner chaque poste. Inscrire zéro si son absence est établie. Inclure la charge interne dans les coûts annuels et le coût de transfert à la sortie.</p>
+<div id="options"></div>
+<button id="calcul">Comparer</button><button id="exemple">Essai fictif</button><button id="reset">Effacer</button><button id="papier" disabled>Imprimer</button>
+<div role="status" id="bilan">En attente du chiffrage local.</div>
+<details><summary>Hypothèses et calcul</summary>
+<p>Euros constants. Investissement immédiat, charges constantes en fin de chaque année, sortie à la fin de la dernière année. Chaque flux de l’année k est divisé par (1 + taux / 100) à la puissance k. L’écart mesure B moins A. Le seuil annuel de B égalise les coûts actualisés en gardant fixes son investissement et sa sortie. Calcul avant arrondi au centime. La sensibilité modifie uniquement le poste annuel de B.</p>
+<p>Documenter la source de chaque devis, la date et les coûts partagés. Examiner séparément qualité, calendrier, continuité et faisabilité. Aucun bénéfice non chiffré ni probabilité de succès imputé.</p></details></main>
+<footer>Calcul expérimental dans cette page. Aucun enregistrement automatique. <a href="https://github.com/fraware/frontiere-interet-public/blob/afc11299d2d20ad8f1b9d10cb9906c48548de53a/docs/ARBITRAGES_VERIFIES.md">Sources des cinq notes</a></footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const cas=[
+ ["Eau de Paris · reprise séparée ou conjointe","Connectivité seule, 4 M€ déclarés sur 48 mois. Vérifier les bons et isoler la facturation. Comparer les périodes de double exploitation."],
+ ["France compétences · second exécutant","Charges 2024 de 8 820 391 € pour 88,95 ETPT. Chiffrer avec les ressources humaines le temps de doublure et les exercices de maintien."],
+ ["Évaluation de l’IA · équipe permanente","Estimation SEPIA de 60 000 à 110 000 € HT sur douze mois. Comparer mobilisation ponctuelle et capacité permanente. Aucun revenu garanti."],
+ ["Paiements · résorption des retards","En 2012, 846 583 € d’intérêts payés. Inclure dans chaque option les intérêts résiduels estimés sur le stock actuel."],
+ ["Météo-France · coexistence des équipements","Enveloppe de 404 M€ incluant plusieurs postes. Chiffrer séparément les mois de chevauchement sur devis et intégrer la transition au poste initial."]];
+cas.forEach(([nom],i)=>$("cas").add(new Option(nom,i)));
+for(const code of ["A","B"]){
+ const bloc=document.createElement("section");
+ const h=document.createElement("h2");
+ h.textContent=code==="A"?"A · Maintien":"B · Alternative";
+ const g=document.createElement("div");g.className="grille";
+ ["Engagement initial (€)","Charges annuelles (€)","Sortie (€)"].forEach((nom,i)=>{
+  const label=document.createElement("label"),n=document.createElement("input");
+  label.textContent=nom;n.type="number";n.min="0";n.max="100000000000";n.step="0.01";n.id=code+i;
+  n.setAttribute("aria-label",code+" · "+nom);label.append(n);g.append(label);
+ });
+ bloc.append(h,g);$("options").append(bloc);
+}
+function invalider(){
+ $("papier").disabled=true;
+ $("bilan").textContent="En attente du chiffrage local.";
+}
+function effacer(){
+ document.querySelectorAll("input").forEach(n=>n.value="");
+ $("repere").textContent=cas[$("cas").selectedIndex][1];
+ invalider();
+}
+function simuler(n,t,s,a,b){
+ const fin=(1+t/100)**(-n);
+ let facteur=0;
+ for(let k=1;k<=n;k++)facteur+=(1+t/100)**(-k);
+ const cout=([initial,annuel,sortie])=>initial+annuel*facteur+sortie*fin;
+ const A=cout(a), B=cout(b), seuil=(A-b[0]-b[2]*fin)/facteur;
+ const amplitude=b[1]*facteur*s/100;
+ return {A,B,seuil,bas:B-A-amplitude,haut:B-A+amplitude};
+}
+function comparer(){
+ const champs=[...document.querySelectorAll("input")];
+ if(champs.some(n=>!Number.isFinite(n.valueAsNumber)||!n.validity.valid)){
+  invalider();$("bilan").textContent="Compléter les champs. Horizon entier de 1 à 40 ans, taux et variation de 0 à 100 %, montants de 0 à 100 milliards au centime.";return;
+ }
+ const [n,t,s,...v]=champs.map(x=>x.valueAsNumber);
+ const {A,B,seuil,bas,haut}=simuler(n,t,s,v.slice(0,3),v.slice(3));
+ const eur=x=>(Math.abs(x)<0.005?0:x).toLocaleString("fr-FR",{style:"currency",currency:"EUR"});
+ $("bilan").textContent=[
+  "Maintien actualisé    "+eur(A),"Alternative actualisée    "+eur(B),
+  "Écart B − A    "+eur(B-A),
+  seuil<0?"Les seuls coûts fixes de B dépassent A.":"Seuil annuel de B    "+eur(seuil),
+  "Écart après variation    "+eur(bas)+" à "+eur(haut),
+  bas<=0&&haut>=0?"L’égalité est dans la plage étudiée.":haut<0?"B reste moins coûteuse sur cette plage.":"A reste moins coûteuse sur cette plage."
+ ].join("\n");
+ $("papier").disabled=false;
+}
+document.addEventListener("input",invalider);
+$("cas").onchange=effacer;
+$("reset").onclick=effacer;
+$("calcul").onclick=comparer;
+$("papier").onclick=()=>window.print();
+$("exemple").onclick=()=>{
+ document.querySelectorAll("input").forEach((n,i)=>n.value=[3,0,20,0,50000,0,30000,38000,3000][i]);
+ comparer();$("bilan").prepend("Exemple fictif, indépendant du dossier choisi.\n");
+};
+window.addEventListener("pagehide",effacer);
+effacer();
+</script></html>

@@ -1,5 +1,7 @@
 # Observatoire de la demande technologique publique
 
+[Douze mois et contrôles](ANNEE.md) · [Chaînes contractuelles](EXECUTION.md) · [Comparaisons](PAIRES.md) · [Répertoire](competences.csv)
+
 [Consulter les avis](OBSERVATOIRE.md) · [Résultats par lot](resultats.csv) · [Rapprochements avec les déclarations](CONTRATS.md) · [Arbitrages](../docs/ARBITRAGES_VERIFIES.md)
 
 ## Décisions visées

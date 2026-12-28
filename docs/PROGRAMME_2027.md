@@ -21,6 +21,9 @@ L’Observatoire établit les faits. Les instruments aident à choisir une actio
 | Paramètres vérifiés | P0.5.2 · [Cinq arbitrages](ARBITRAGES_VERIFIES.md) | Charges locales et devis à recueillir |
 | Collecte documentaire | P0.6 · [Observations professionnelles](OBSERVATIONS_PRO.md) et [double lecture](../evaluation/contre_enquete/README.md) | Retours directs et arbitrage extérieurs |
 | Première fenêtre | P1.1 · [Demande technologique publique](../demande/README.md) | Étendre les dates, mesurer les omissions et vérifier les suites |
+| Série annuelle | P1.1.1 à P1.1.3 · [Douze mois](../demande/ANNEE.md) et P0.1.10 · [Exécution](../demande/EXECUTION.md) | Revoir les prix discordants, obtenir réceptions et décisions de reconduction |
+| Série descriptive | P0.3.4 · [Dix paires](../demande/PAIRES.md) et P1.2 · [Répertoire](../demande/competences.csv) | Vérifier les groupements et la disponibilité des équipes |
+| Essais techniques | P0.4.3 et P0.5.3 · [Outils](OUTILS.md) | P0.6.4 · [Séance extérieure à conduire](SEANCE.md) |
 
 À chaque reprise, lire ce tableau et le dernier bilan. Vérifier les changements du dépôt depuis la référence du bilan. Reprendre le premier travail ouvert dont les dépendances sont satisfaites. Limiter le travail simultané à une livraison et une vérification indépendante. Un blocage externe laisse la production documentaire avancer.
 
@@ -131,3 +134,5 @@ Pour P2.2, réserver des dossiers inédits. Fixer avant recrutement le résultat
 **Bilan du 27 décembre 2026 après 2dab6c8.** [Quinze décisions](DECISIONS.md), dont dix nouveaux dossiers reliés au corpus. [Preuves et limites](PREUVES.md). P05 récupéré. P06, P54 et suites contractuelles restent ouverts. [Diagnostic](DIAGNOSTIC.md) éprouvé sur données fictives et [trois arbitrages](ARBITRAGES.md) à recalibrer localement. Aucune validation professionnelle ou extérieure. Prochaine étape pour le dépositaire à désigner, recevoir deux lectures gelées. Pour le service partenaire, fixer les critères du premier essai avant tirage.
 
 **Bilan du 28 décembre 2026 après b08a534.** Les cinq domaines d’achat sont étudiés dans une fenêtre de 60 journées. Les 25 éditions mensuelles de données essentielles servent au rapprochement ciblé. Leurs volumes ne sont pas des nombres de contrats distincts. Trois témoignages publics et aucun essai professionnel direct. Priorité au responsable de terrain pour l’épreuve de relève et au dépositaire pour les deux lectures. Aucun mandat externe engagé.
+
+**Bilan du 28 décembre 2026 après afc1129.** 365 journées contrôlées et 402 extraits BOAMP examinés. Le rapprochement révèle notamment deux prix publiés pour le véhicule sarthois. Les dix paires numériques décrivent les offres reçues. La comparabilité des transferts reste ouverte. Diagnostic et simulation éprouvés localement. Douze références de réalisations, aucune disponibilité confirmée. Aucune séance professionnelle effectuée. La prochaine décision revient au service volontaire qui désignera la tâche et autorisera la séance. La vérification documentaire continue avec le détail du prix signé et les actes de réception.
