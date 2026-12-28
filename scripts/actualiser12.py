@@ -31,6 +31,10 @@ FILTRES = [
         "Recharge",
         "recharge (de |des |pour |pour les |pour des )?vehicules|stations? de recharge|points? de recharge",
     ),
+    (
+        "Recharge",
+        r"\bservices? de recharge ouverts?\b(?=.*(?:vehicule|electriqu|mobilite|hybride))",
+    ),
     ("Géomatique", "lasergrammetrie|photogrammetriqu|nuages? de points|lidars"),
 ]
 

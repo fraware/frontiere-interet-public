@@ -65,18 +65,22 @@ def identite(r):
     )
 
 
-def choisir(flux):
+def choisir(flux, *, conditions=None, nombre=50, fonctions=FONCTIONS):
     groupes = defaultdict(dict)
     for m, i, r in flux:
         s = str((r.get("acheteur") or {}).get("id"))
         if r.get("id") and re.fullmatch("[0-9]{14}", s):
-            groupes[s[:9], r["id"]].setdefault(identite(r), []).append(f"{m}/{i}")
+            signature = identite(r)
+            if conditions and signature is not None:
+                economie = conditions(r)
+                signature = signature + (economie,) if economie else None
+            groupes[s[:9], r["id"]].setdefault(signature, []).append(f"{m}/{i}")
     print(len(groupes), sum(len(x) > 1 for x in groupes.values()), flush=True)
     classes = defaultdict(list)
     for (s, k), g in groupes.items():
         if len(g) != 1 or None in g:
             continue
-        (a, d, o, x, h, p, n, c, t), sources = next(iter(g.items()))
+        (a, d, o, x, h, p, n, c, t, *supp), sources = next(iter(g.items()))
         if not (
             str(d).startswith("2025-")
             and (x or 0) >= 10000
@@ -86,9 +90,9 @@ def choisir(flux):
             and re.fullmatch("[0-9]{8}", c)
         ):
             continue
-        for f, motifs in FONCTIONS.items():
+        for f, motifs in fonctions.items():
             if all(re.search(m, o) for m in motifs):
-                classes[f, h, p, n, c].append(
+                classes[f, h, p, n, c, tuple(supp)].append(
                     dict(
                         siret=a,
                         marche=k,
@@ -97,11 +101,20 @@ def choisir(flux):
                         montant=x,
                         titulaires=" ".join(t),
                         sources=" ".join(sources),
+                        **(
+                            dict(
+                                zip(
+                                    ("forme", "technique", "prix", "execution"), supp[0]
+                                )
+                            )
+                            if supp
+                            else {}
+                        ),
                     )
                 )
                 break
     candidats = defaultdict(list)
-    for (f, h, p, n, c), g in classes.items():
+    for (f, h, p, n, c, _), g in classes.items():
         for a, b in itertools.combinations(g, 2):
             if (
                 a["siret"][:9] == b["siret"][:9]
@@ -134,7 +147,7 @@ def choisir(flux):
                 )
     vus = set()
     rows = []
-    while len(rows) < 100:
+    while len(rows) < 2 * nombre:
         avant = len(rows)
         for f in sorted(candidats):
             for _, j, _, _, h, p, n, c, a, b in sorted(candidats[f]):
@@ -157,7 +170,7 @@ def choisir(flux):
                         )
                     )
                 break
-            if len(rows) == 100:
+            if len(rows) == 2 * nombre:
                 break
         if avant == len(rows):
             break

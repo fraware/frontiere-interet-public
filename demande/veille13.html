@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontière · Ma veille</title>
+<style>
+*{box-sizing:border-box}body{max-width:1120px;padding:24px 5%;margin:auto;font:16px/1.5 system-ui;color:#191919}
+nav,form,footer,.ligne{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}nav,footer{font-size:14px;padding-block:12px;border-block:1px solid}
+nav b{margin-right:auto}a{color:inherit;text-underline-offset:3px}h1{font-size:23px;font-weight:550;letter-spacing:-.02em;margin:28px 0 8px}p{max-width:81ch;margin:6px 0 16px}
+form{padding-block:14px}label{flex:1 1 190px;font-size:14px}label:first-child{flex-grow:1.55}input,select,button{width:100%;font:inherit;background:white;border:1px solid #777;padding:9px;color:inherit;margin-top:5px;border-radius:0}
+select{appearance:none;padding-right:25px;background:linear-gradient(45deg,transparent 50%,#333 50%) right 14px center/5px 5px no-repeat,linear-gradient(135deg,#333 50%,transparent 50%) right 9px center/5px 5px no-repeat}
+details{border-top:1px solid #ccc;padding:12px 0;overflow-wrap:anywhere}button,summary{cursor:pointer}summary{font-weight:500}summary span,dt,.ligne,aside{font-size:14px;color:#444}summary span{display:block;margin-left:17px;font-weight:400}
+dl{display:grid;grid-template-columns: minmax(100px,24%) 1fr;gap:6px 10px;font-size:14px}dd{margin:0}aside{max-width:84ch}footer{margin-top:24px}.ligne{margin:18px 0;justify-content:space-between}button:hover{background:#eee}code{overflow-wrap:anywhere}button[hidden]{display:none}
+</style>
+<nav><b><a href="./">Frontière　/　Achats publics</a></b><a href="v2/veille.json">Données</a><a href="v3/etude.txt">Couverture</a></nav>
+<main><h1>Ma veille</h1>
+<p id="date">Chargement des avis…</p>
+<p>Les profils restent dans ce navigateur. Enregistrez vos critères, puis marquez les avis consultés. Au retour, le filtre des nouveautés inclut les révisions. Aucun courriel envoyé.</p>
+<form id="filters">
+<label>Profil enregistré<select id="profile"><option value="">Nouveau profil</option></select></label>
+<label>Secteur<select id="secteur"><option value="">Tous</option></select></label>
+<label>Nature<select id="nature"><option value="">Toutes</option></select></label>
+<label>Objet, tous les mots<input id="objet" type="search"></label>
+<label>Acheteur<input id="acheteur" type="search"></label>
+</form>
+<form id="prefs"><label>Nom du profil<input id="nom" maxlength="60" required></label>
+<div style="flex:1 1 190px"><button id="save">Enregistrer les critères</button></div>
+<div style="flex:1 1 190px"><button type="button" id="remove" disabled>Supprimer le profil</button></div></form>
+<div class="ligne"><label><input id="fresh" type="checkbox" style="width:auto"> Nouveaux ou modifiés seulement</label><div style="flex:1 1 190px"><button id="read" disabled>Marquer la sélection comme lue</button></div></div>
+<aside id="msg" role="status"></aside><div class="ligne"><b id="count" aria-live="polite"></b><a id="download" download="selection.json" hidden>Exporter la sélection</a></div>
+<section id="rows"></section></main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), key='frontiere.profils.1';
+const fields=['secteur','nature','objet','acheteur'];
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+let profiles=new Map(), data=[], matches=[], ready=false;
+const criteria=()=>Object.fromEntries(fields.map(k=>[k,el(k).value.trim()]));
+const active=()=>profiles.get(el('profile').value);
+function menu(name){
+ el('profile').replaceChildren(new Option('Nouveau profil',''));
+ for(const k of profiles.keys())el('profile').add(new Option(k,k));
+ el('profile').value=name;
+ select();
+}
+function select(){
+ const p=active();
+ el('nom').value=el('profile').value;
+ for(const k of fields)el(k).value=p?.filters[k]||'';
+ el('fresh').checked=!!p;
+ draw();
+}
+function persist(next,name,message){
+ try{localStorage.setItem(key,JSON.stringify([...next]));}
+ catch{el('msg').textContent='Stockage local indisponible ou plein. Exportez votre sélection.';return;}
+ profiles=next;menu(name);el('msg').textContent=message;
+}
+function draw(){
+ const p=active(), f=criteria();
+ el('remove').disabled=!p;
+ el('read').disabled=!p||!ready||JSON.stringify(p.filters)!==JSON.stringify(f);
+ matches=data.filter(r=>(!f.secteur||f.secteur===r.secteur)&&(!f.nature||f.nature===r.nature)&&norm(r.acheteur).includes(norm(f.acheteur))&&norm(f.objet).split(/\s+/).every(w=>norm(r.objet).includes(w)));
+ const rows=el('rows');rows.replaceChildren();
+ const shown=matches.filter(r=>!el('fresh').checked||p?.seen[r.id]!==JSON.stringify(r));
+ el('count').textContent=shown.length+' avis affichés sur '+matches.length+' correspondances';
+ for(const r of shown){
+  const box=document.createElement('details'),head=document.createElement('summary'),sub=document.createElement('span'),link=document.createElement('a');
+  head.textContent=r.objet;
+  const last=p?.seen[r.id];
+  sub.textContent=[r.date,r.acheteur,r.nature,last?(last===JSON.stringify(r)?'Lu':'Modifié'):'Nouveau'].join(' · ');
+  head.append(sub);link.href='https://www.boamp.fr/pages/avis/?q=idweb:'+encodeURIComponent(r.id);
+  link.textContent='Vérifier au BOAMP · '+r.id;
+  box.append(head,(r.echeance?'Échéance publiée '+r.echeance+' · ':'')+r.lecture+' · ',link);rows.append(box);
+ }
+ const dl=el('download');
+ if(dl.href)URL.revokeObjectURL(dl.href);
+ dl.hidden=!shown.length;
+ dl.href=URL.createObjectURL(new Blob([JSON.stringify(shown,null,2)],{type:'application/json'}));
+}
+el('profile').onchange=select;
+el('filters').onsubmit=e=>e.preventDefault();
+el('filters').oninput=el('fresh').onchange=draw;
+el('prefs').onsubmit=e=>{
+ e.preventDefault();const name=el('nom').value.trim();
+ if(!name||profiles.has(name)&&el('profile').value!==name){el('msg').textContent='Choisissez un nom libre ou sélectionnez le profil existant.';return;}
+ persist(new Map(profiles).set(name,{filters:criteria(),seen:profiles.get(name)?.seen||{}}),name,'Profil enregistré.');
+};
+el('remove').onclick=()=>{const next=new Map(profiles);next.delete(el('profile').value);persist(next,'','Profil supprimé.');};
+el('read').onclick=()=>{
+ const name=el('profile').value,p=active(),seen={...p.seen};
+ for(const r of matches)seen[r.id]=JSON.stringify(r);
+ persist(new Map(profiles).set(name,{...p,seen}),name,'Sélection marquée comme lue.');
+};
+async function init(){
+ const get=async path=>{const res=await fetch('v2/'+path,{cache:'no-store'});if(!res.ok)throw Error();return res};
+ const idx=(await (await get('index.json')).json()).veille;
+ const raw=await (await get('veille.json')).arrayBuffer();
+ const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),b=>b.toString(16).padStart(2,'0')).join('');
+ if(digest!==idx.sha256)throw Error();
+ const rows=JSON.parse(new TextDecoder().decode(raw));
+ if(rows.length!==idx.lignes)throw Error();
+ data=rows;
+ try{profiles=new Map(JSON.parse(localStorage.getItem(key)||'[]'))}catch{el('msg').textContent='Lecture des profils indisponible.'}
+ for(const k of ['secteur','nature']){
+  const values=new Set(data.map(r=>r[k]).filter(Boolean));
+  for(const p of profiles.values())if(p.filters[k])values.add(p.filters[k]);
+  for(const v of [...values].sort())el(k).add(new Option(v,v));
+ }
+ el('date').textContent=data.length+' signaux du 01/10/2026 au '+idx.fin+'. Repérage automatique sur cinq secteurs. Vérifiez le statut et les délais au BOAMP.';
+ ready=true;menu('');
+}
+el('save').disabled=true;
+init().then(()=>el('save').disabled=false).catch(()=>el('date').textContent='Veille indisponible ou édition incohérente. Rechargez la page.');
+</script></html>
