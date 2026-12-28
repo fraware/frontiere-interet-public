@@ -1,6 +1,6 @@
 # Frontière
 
-Institut pour l’intérêt public · Capacités scientifiques et techniques des administrations françaises
+Capacités scientifiques et techniques des administrations françaises
 
 [Observatoire](https://frontiere-observatoire-public.onrender.com/) · [Atlas hors ligne](atlas/README.md) · [Guide de lecture](docs/README.md) · [Reproduire les résultats](docs/REPRODUCTIBILITE.md) · [Contribuer](CONTRIBUTING.md)
 
