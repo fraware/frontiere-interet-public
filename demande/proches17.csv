@@ -1,0 +1,11 @@
+seuil;acheteur;secteur;procedures;retour;avis;probabilite;reference
+0.4;ca du pays de dreux;Télérelève;1;1;25-115799;0.0201005;0.04017857
+0.4;cnfpt direction de l achat public;IA;1;1;26-49409;0.0201005;0.04017857
+0.4;nantes metropole;Télérelève;1;1;25-109476;0.0201005;0.04017857
+0.4;opco atlas;IA;2;1;26-44450;0.22222222;0.04017857
+0.4;ville de canet en roussillon;Santé;1;1;26-42403;0.0201005;0.04017857
+0.6;ca du pays de dreux;Télérelève;1;1;25-115799;0.01507538;0.02678571
+0.6;cnfpt direction de l achat public;IA;1;1;26-49409;0.01507538;0.02678571
+0.6;opco atlas;IA;2;1;26-44450;0.14814815;0.02678571
+0.8;ca du pays de dreux;Télérelève;1;1;25-115799;0.01005025;0.01785714
+0.8;cnfpt direction de l achat public;IA;1;1;26-49409;0.01005025;0.01785714

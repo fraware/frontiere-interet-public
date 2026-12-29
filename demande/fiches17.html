@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Historique des achats · Frontière</title>
+<style>
+*{box-sizing:border-box}body{max-width:1080px;padding:24px 5%;font:15px/1.55 system-ui;margin:auto;color:#181818}
+nav,footer,.line{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+nav,footer{font-size:14px;border-block:1px solid;padding-block:12px}nav b{margin-right:auto}a{color:inherit;text-underline-offset:3px}
+h1,h2{font-size:22px;letter-spacing:-.02em;margin:28px 0 6px}h2{font-size:19px}p{max-width:80ch;margin:6px 0 16px}
+select,input,button{font:inherit;background:white;color:inherit;padding:9px;border:1px solid #888;width:100%;min-width:0}
+label{display:grid;gap:5px;font-size:14px;min-width:0}form{display:grid;grid-template-columns:1fr 1.4fr 2fr;gap:15px}
+button{cursor:pointer;width:auto}button:hover{background:#eee}small{display:block;color:#545454;margin-top:3px;font-size:13px}
+article{display:grid;grid-template-columns:144px 1.5fr 1fr;border-top:1px solid #ccc;padding:17px 0;gap:14px;overflow-wrap:anywhere}footer{margin-top:24px}
+.line{justify-content:space-between;margin:16px 0;font-size:14px}#summary{border-block:1px solid;padding:12px 0;margin-top:16px}
+@media(max-width:680px){article,form{grid-template-columns:1fr;gap:10px}h1{font-size:20px}}
+@media print{form,button,nav{display:none}article{break-inside:avoid}}
+</style>
+<nav><b><a href="./">Frontière</a>　/　Achats publics</b><a href="lots16.html">Lots et titulaires</a><a href="couts.html">Coûts</a><a href="v4/index.json">Données</a></nav>
+<main><h1>Historique par acheteur et titulaire</h1>
+<p>Retrouvez les consultations, les attributions et les dates à surveiller. Chaque fiche regroupe les libellés identiques après retrait des accents et de la ponctuation. Des homonymes peuvent subsister.</p>
+<form id="filters">
+<label>Type de fiche<select id="type"><option value="buyer">Acheteur</option><option value="supplier">Titulaire</option><option value="siren">SIREN</option></select></label>
+<label>Rechercher un nom ou SIREN<input id="search" type="search" placeholder="SDEC Énergie" autocomplete="off"></label>
+<label>Fiche<select id="entity"></select></label></form>
+<div class="line"><span role="status" id="status">Lecture des registres…</span><button id="print">Imprimer la fiche</button></div>
+<div id="summary"></div>
+<p>La date en première colonne est celle de publication. Les échéances de 2027 sont indicatives. Les noms et les identifiants sont propres à chaque avis. Une concordance numérique ne certifie pas la qualification du fournisseur.</p>
+<div id="timeline"></div></main>
+<footer>28 décembre 2026 · Corpus BOAMP, y compris les résultats hors sélection initiale. <a href="v4/methode.txt">Méthode de collecte</a></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+const db={buyer:new Map(),supplier:new Map(),siren:new Map()};
+function include(kind,name,row){
+ const k=kind==='siren'?row.siren:norm(name);if(!k)return;
+ if(!db[kind].has(k))db[kind].set(k,{name,rows:[],numbers:new Set()});
+ const group=db[kind].get(k);group.rows.push(row);
+ if(row.siren)group.numbers.add(row.siren)
+}
+async function load(file){
+ const r=await fetch(file+'.json');if(!r.ok)throw Error(file);return r.json()
+}
+function build([notices,eu,fr,cal,extra]){
+ const index=new Map(notices.map(x=>[x.id,x])),seen=new Set();
+ const ids=new Map(extra.ids.map(r=>[JSON.stringify([r.avis,r.lot,r.contrat,r.offre,r.nom]),r]));
+ const functions=new Map(extra.links.map(x=>[x.id,x]));
+ for(const r of [...eu,...fr]){
+  const n=index.get(r.avis),lot=r.lot||'';
+  const date=cal.find(c=>c.resultats===r.avis&&c.lot===lot)?.borne_initiale;
+  const common={...n,objet:r.intitule||n.objet,lot,deadline:date,stage:r.lecture};
+  seen.add(n.id);
+  if(!r.titulaires){include('buyer',n.acheteur,{...common,name:'Titulaire non indiqué'});continue}
+  for(const name of r.titulaires.split(' | ')){
+   const id=ids.get(JSON.stringify([r.avis,r.lot,r.contrat,r.offre,name]));
+   const row={...common,name,siren:id?.siren,reference:r.reference,qualification:id?.qualification,siret:id?.siret,legal:id?.denomination,etat:id?.etat};
+   include('buyer',n.acheteur,row);include('supplier',name,row);if(row.siren)include('siren',row.siren+' '+(row.legal||''),row)
+  }
+ }
+ for(const n of notices){
+  if(seen.has(n.id))continue;
+  const f=functions.get(n.id),dates=[...new Set(cal.filter(r=>r.id===n.id).map(r=>r.borne_initiale))];
+  include('buyer',n.acheteur,{...n,stage:n.stade,name:f?.fonction||n.secteur||n.serie,prior:f?.precedent,deadline:dates.join(' · ')})
+ }
+}
+function item(el,tag,t){const x=document.createElement(tag);x.textContent=t;el.append(x);return x}
+function source(el,id){
+ const a=item(el,'a',id);a.href='https://www.boamp.fr/pages/avis/?q=idweb:'+encodeURIComponent(id)
+}
+function render(){
+ const kind=$('type').value,key=$('entity').value,group=db[kind].get(key);
+ const timeline=$('timeline'),summary=$('summary');timeline.replaceChildren();summary.replaceChildren();
+ $('print').disabled=!group;
+ history.replaceState(null,'','#'+encodeURIComponent(kind+'/'+key));
+ if(!group){$('status').textContent='Aucune fiche correspondante';return}
+ const rows=group.rows.slice().sort((a,b)=>a.date.localeCompare(b.date)||a.id.localeCompare(b.id));
+ $('status').textContent=$('entity').length+( $('entity').length===1?' fiche dans la sélection':' fiches dans la sélection');
+ item(summary,'strong',group.name);
+ const count=new Set(rows.map(r=>r.id)).size;
+ item(summary,'div',count+(count===1?' avis distinct · ':' avis distincts · ')+rows[0].date+' au '+rows.at(-1).date);
+ if(kind==='siren')item(summary,'small','Uniquement les mentions reliées à ce numéro. Vérifier les candidats par nom et adresse.');
+ if(kind==='supplier')item(summary,'small',new Set(rows.map(r=>norm(r.acheteur))).size+' libellés acheteurs · '+group.numbers.size+' SIREN distincts repérés, candidats inclus');
+ for(const r of rows){
+  const line=item(timeline,'article',''),date=item(line,'div',r.date);item(date,'small',r.stage);source(date,r.id);
+  const title=item(line,'div',r.objet);item(title,'small',[r.lot,r.reference].filter(Boolean).join(' · '));
+  const other=item(line,'div',''),name=kind==='buyer'?r.name:r.acheteur;
+  if(r.reference!==undefined&&db[kind==='buyer'?'supplier':'buyer'].has(norm(name))){
+   const a=item(other,'a',name);a.href='#'+encodeURIComponent((kind==='buyer'?'supplier':'buyer')+'/'+norm(name))
+  }else item(other,'span',name);
+  if(kind==='siren')item(other,'small','Libellé publié · '+r.name);
+  if(r.siren){const a=item(item(other,'small',r.qualification+' · '),'a',r.siret||r.siren);a.href='https://annuaire-entreprises.data.gouv.fr/entreprise/'+r.siren}
+  if(r.legal)item(other,'small','Registre · '+r.legal+(r.etat==='F'?' · établissement fermé au relevé':''));if(r.deadline)item(other,'small','Échéance indicative · '+r.deadline);
+  if(r.prior)source(item(other,'small','Fonction proche · '),r.prior)
+ }
+}
+function filter(target){
+ const q=norm($('search').value),select=$('entity');select.replaceChildren();
+ for(const [k,g] of [...db[$('type').value]].sort((a,b)=>a[0].localeCompare(b[0]))){
+  if(k.includes(q)||norm(g.name).includes(q)||[...g.numbers].some(x=>x.startsWith(q)))select.add(new Option(g.name,k))
+ }
+ if(target&&db[$('type').value].has(target))select.value=target;
+ render()
+}
+function route(){
+ let value='';try{value=decodeURIComponent(location.hash.slice(1))}catch{}
+ const [kind,key]=value.split('/');$('type').value=['supplier','siren'].includes(kind)?kind:'buyer';$('search').value='';filter(key||'sdec energie')
+}
+$('filters').onsubmit=e=>e.preventDefault();
+Promise.all(['v4/avis','v4/attributions15','v4/formulaires15','v4/calendrier15','annexe17'].map(load)).then(data=>{
+ build(data);$('search').oninput=()=>filter();$('type').onchange=()=>filter();$('entity').onchange=render;
+ $('print').onclick=()=>window.print();window.onhashchange=route;route()
+}).catch(()=>{$('status').textContent='Échec de lecture. Rechargez les données.'});
+</script></html>

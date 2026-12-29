@@ -2,6 +2,8 @@
 
 Capacités scientifiques et techniques des administrations françaises
 
+[Historiques par acheteur et titulaire](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/fiches17.html) · [Simuler les coûts](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/couts.html) · [Résultats du cycle 17](demande/ETUDE_17.md)
+
 [Explorer les lots](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/lots16.html) · [Continuité des titulaires, prix et échéances](demande/ETUDE_16.md)
 
 [Observatoire](https://frontiere-observatoire-public.onrender.com/) · [Achats et échéances](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/) · [API v2](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v2/index.json) · [Atlas hors ligne](atlas/README.md) · [Guide de lecture](docs/README.md) · [Reproduire les résultats](docs/REPRODUCTIBILITE.md) · [Contribuer](CONTRIBUTING.md)
