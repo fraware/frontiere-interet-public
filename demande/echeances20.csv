@@ -1,0 +1,9 @@
+zone;fonction;attribution;lot;options_exercees_hypothese;fin_exclue;consultation;lot_suivant;publication;avance_jours;dans_180_jours
+FRD11;exploitation et maintenance;21-105489;unique;0;2023-01-01;25-33472;unique;2025-03-26;-815;0
+FRD11;exploitation et maintenance;21-105489;unique;1;2024-01-01;25-33472;unique;2025-03-26;-450;0
+FRD11;exploitation et maintenance;21-105489;unique;2;2025-01-01;25-33472;unique;2025-03-26;-84;0
+FRD11;exploitation et maintenance;21-105489;unique;3;2026-01-01;25-33472;unique;2025-03-26;281;0
+FRD11;7 kVA AC;24-62652;1;0;2025-01-01;25-124204;1;2025-11-09;-312;0
+FRD11;7 kVA AC;24-62652;1;1;2026-01-01;25-124204;1;2025-11-09;53;1
+FRD11;20 à 30 kVA DC et 22 kVA AC;24-62652;3;0;2025-01-01;25-124204;2;2025-11-09;-312;0
+FRD11;20 à 30 kVA DC et 22 kVA AC;24-62652;3;1;2026-01-01;25-124204;2;2025-11-09;53;1

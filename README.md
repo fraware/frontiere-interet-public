@@ -2,6 +2,8 @@
 
 Capacités scientifiques et techniques des administrations françaises
 
+[Générer une note d’arbitrage](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison20.html) · [Paiements, reprise et coût du risque](demande/ETUDE_20.md)
+
 [Comparer et exporter un dossier de décision](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison19.html) · [Reconductions, coûts et continuité technique](demande/ETUDE_19.md)
 
 [Simulateur du cycle 18](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison18.html) · [Paiements, comparaisons et limites des prévisions](demande/ETUDE_18.md)
