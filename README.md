@@ -2,6 +2,8 @@
 
 Capacités scientifiques et techniques des administrations françaises
 
+[Choisir le destinataire de la note](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison21.html) · [Prévisions, acheteurs et disponibilité des équipements](demande/ETUDE_21.md)
+
 [Générer une note d’arbitrage](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison20.html) · [Paiements, reprise et coût du risque](demande/ETUDE_20.md)
 
 [Comparer et exporter un dossier de décision](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison19.html) · [Reconductions, coûts et continuité technique](demande/ETUDE_19.md)
