@@ -2,7 +2,9 @@
 
 Capacités scientifiques et techniques des administrations françaises
 
-[Comparer deux acheteurs et calculer un seuil d’internalisation](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison18.html) · [Paiements, comparaisons et limites des prévisions](demande/ETUDE_18.md)
+[Comparer et exporter un dossier de décision](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison19.html) · [Reconductions, coûts et continuité technique](demande/ETUDE_19.md)
+
+[Simulateur du cycle 18](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison18.html) · [Paiements, comparaisons et limites des prévisions](demande/ETUDE_18.md)
 
 [Historiques par acheteur et titulaire](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/fiches17.html) · [Simuler les coûts](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/couts.html) · [Résultats du cycle 17](demande/ETUDE_17.md)
 
