@@ -27,4 +27,4 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/cli" --ignore-scripts --no-fund --no-audit npm@11.21.3
           export PATH="$RUNNER_TEMP/cli/node_modules/.bin:$PATH"
-          REPRISE_NODE=${{ matrix.version }} python3 -m scripts.machines24 "$RUNNER_TEMP/rejeu"
+          VERIFIER_REFUS=1 REPRISE_NODE=${{ matrix.version }} python3 -m scripts.machines24 "$RUNNER_TEMP/rejeu"

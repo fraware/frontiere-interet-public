@@ -78,7 +78,24 @@ def run(p):
                     res[cmd] = subprocess.check_output(
                         [cmd, "--version"], text=True
                     ).strip()
-                res.update(mesurer(root, x, essais_http=45))
+                if (
+                    version == "24.24.0"
+                    and nom.startswith("agrements")
+                    and os.environ.get("VERIFIER_REFUS") == "1"
+                ):
+                    try:
+                        mesurer(root, x, essais_http=45)
+                    except RuntimeError:
+                        log = (root / (nom + ".installation")).read_text()
+                        if "EBADENGINE" not in log or "26.12.1" not in log:
+                            raise
+                        res.update(
+                            code=0, controle_negatif="EBADENGINE", reconstruit=False
+                        )
+                    else:
+                        raise ValueError("refus de version attendu")
+                else:
+                    res.update(mesurer(root, x, essais_http=45))
             finally:
                 os.environ["PATH"] = old
         except (RuntimeError, ValueError, OSError, subprocess.CalledProcessError) as e:
