@@ -223,3 +223,36 @@ def test_depenses():
     assert (
         sum(int(x["rapprochement"]) for x in u if x["meme_exercice_2024"] == "1") == 7
     )
+
+
+def test_lecture_connecteurs():
+    b = (
+        "id_pdc_itinerance,horodatage,etat_pdc,etat_prise_type_2,etat_prise_type_ef\n"
+        "a,2026-12-30T17:01:00+00:00,hors_service,hors_service,\n"
+        "b,2026-12-30T17:00:00+00:00,en_service,fonctionnel,hors_service\n"
+    ).encode()
+    x = instant(["a", "b", "c"], b, DEBUT, enrichir=True)
+    assert (x["etats"], x["prises"], x["moins_une_heure"]) == ("HS-", "HM-", "10-")
+    t = lire("prises23.csv")
+    assert len(t) == 6 and len(set(x["point"] for x in t)) == 4
+    assert sum(bool(x["apres"]) for x in t) == 5
+    for x in t:
+        assert x["horloge_avance"] == "1"
+
+
+def test_panne_ou_flux():
+    from scripts.heures23 import indicateurs
+
+    ids = ["FR123a", "FR123b"]
+    b = (
+        "id_pdc_itinerance,horodatage,etat_pdc,etat_prise_type_2\n"
+        "FR123a,2026-12-30T17:01:00+00:00,hors_service,hors_service\n"
+        "FR123b,2026-12-30T17:00:00+00:00,hors_service,fonctionnel\n"
+    ).encode()
+    x = instant(ids, b, DEBUT, enrichir=True)
+    (y,) = indicateurs(ids, [x])
+    assert y["messages_moins_une_heure"] == 1
+    assert y["hors_service_avec_prises_hors_service"] == 1
+    assert y["hors_service_avec_prise_fonctionnelle"] == 1
+    with pytest.raises(ValueError):
+        list(indicateurs(ids, [dict(x, prises="x")]))

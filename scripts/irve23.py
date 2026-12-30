@@ -1,6 +1,5 @@
 """Conserver une coupe compacte des points du cycle 22, sans imputer les heures absentes."""
 
-from collections import Counter
 import csv, hashlib, io, json, sys, subprocess
 from datetime import datetime, timezone
 from pathlib import Path
@@ -18,7 +17,7 @@ def parc(f):
     return ids
 
 
-def encoder(ids, b, fin):
+def encoder(ids, b, fin, details=None):
     observations = {}
     points = set(ids)
     for x in csv.DictReader(io.StringIO(b.decode("utf-8-sig"))):
@@ -30,20 +29,46 @@ def encoder(ids, b, fin):
         t = datetime.fromisoformat(x["horodatage"]) if x["horodatage"] else None
         age = (fin - t).total_seconds() if t else -1
         etat = {"en_service": "S", "hors_service": "H"}.get(x["etat_pdc"], "I")
+        if details is not None:
+            etats = {
+                v for key, v in x.items() if key and key.startswith("etat_prise_") and v
+            }
+            prise = (
+                "-"
+                if not etats
+                else (
+                    "F"
+                    if etats == {"fonctionnel"}
+                    else (
+                        "H"
+                        if etats == {"hors_service"}
+                        else "M" if {"fonctionnel", "hors_service"} <= etats else "?"
+                    )
+                )
+            )
+            details[k] = (
+                prise,
+                "1" if 0 <= age < 3600 else "0" if age >= 3600 else "?",
+            )
         observations[k] = "X" if age < 0 else etat.lower() if age > 86400 else etat
     if not observations:
         raise ValueError("aucune observation")
     return "".join(observations.get(k, "-") for k in ids)
 
 
-def instant(ids, b, fin):
-    return dict(
+def instant(ids, b, fin, *, enrichir=False):
+    details = {} if enrichir else None
+    coupe = dict(
         fin=fin.isoformat(),
         parc=hashlib.sha256("\n".join(ids).encode()).hexdigest(),
         source=URL,
         sha256=hashlib.sha256(b).hexdigest(),
-        etats=encoder(ids, b, fin),
+        etats=encoder(ids, b, fin, details),
     )
+    if enrichir:
+        coupe["prises"] = "".join(details.get(k, "--")[0] for k in ids)
+        coupe["moins_une_heure"] = "".join(details.get(k, "--")[1] for k in ids)
+    return coupe
 
 
 def capturer(ids):
@@ -52,7 +77,7 @@ def capturer(ids):
     if q.returncode:
         return dict(fin=t.isoformat(), source=URL, erreur=q.returncode)
     try:
-        return instant(ids, q.stdout, t)
+        return instant(ids, q.stdout, t, enrichir=True)
     except (ValueError, TypeError, KeyError) as e:
         return dict(fin=t.isoformat(), source=URL, erreur=type(e).__name__)
 

@@ -1,0 +1,7 @@
+point;transition;coupe_avant;coupe_apres;message_avant;message_apres;horloge_avance;avant;apres;occupation_avant;occupation_apres;cause_physique
+FRS14EDBTL2961D441;HS;2026-12-30T17:17:48.370933+00:00;2026-12-30T17:18:47.563434+00:00;2026-12-30 17:15:42+00:00;2026-12-30 17:17:10.228000+00:00;1;type_2=hors_service;type_2=fonctionnel;inconnu;libre;non établie
+FRBFCEVDSII2;HS;2026-12-30T17:19:50.891825+00:00;2026-12-30T17:20:45.557835+00:00;2026-12-30 17:14:30.465968+00:00;2026-12-30 17:15:50.895001+00:00;1;;;inconnu;libre;non établie
+FRS14EDBTL2961D441;SH;2026-12-30T17:19:50.891825+00:00;2026-12-30T17:20:45.557835+00:00;2026-12-30 17:18:17.524000+00:00;2026-12-30 17:19:14.228000+00:00;1;type_2=fonctionnel;type_2=hors_service;libre;inconnu;non établie
+FRS14EDBTQCNG0211512100977726402;SH;2026-12-30T17:19:50.891825+00:00;2026-12-30T17:20:45.557835+00:00;2026-12-30 17:14:17.452000+00:00;2026-12-30 17:18:25.764000+00:00;1;type_chademo=fonctionnel;type_chademo=hors_service;libre;inconnu;non établie
+FRS14EDBTL2961D441;SH;2026-12-30T17:22:47.019056+00:00;2026-12-30T17:23:46.827839+00:00;2026-12-30 17:21:11.524000+00:00;2026-12-30 17:21:46.580000+00:00;1;type_2=fonctionnel;type_2=hors_service;libre;inconnu;non établie
+FRS14EQCNG02292;HS;2026-12-30T17:22:47.019056+00:00;2026-12-30T17:23:46.827839+00:00;2026-12-30 16:49:15.436000+00:00;2026-12-30 17:21:44.772000+00:00;1;type_chademo=hors_service;type_chademo=fonctionnel;inconnu;libre;non établie

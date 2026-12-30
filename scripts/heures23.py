@@ -26,11 +26,46 @@ def lire_heures(p, fin):
         yield x
 
 
+def indicateurs(ids, rows):
+    """Recouper les états du même flux sans leur attribuer une cause technique."""
+    par_reseau = {}
+    for i, k in enumerate(ids):
+        par_reseau.setdefault(k[:5], []).append(i)
+
+    def verifier():
+        nonlocal courant
+        for courant in rows:
+            if "erreur" not in courant:
+                for cle, codes in (("prises", "FHM?-"), ("moins_une_heure", "01?-")):
+                    v = courant[cle]
+                    if len(v) != len(ids) or set(v) - set(codes):
+                        raise ValueError(cle)
+            yield courant
+
+    courant = None
+    for ligne in analyser(ids, verifier(), 5400):
+        indices = par_reseau.get(ligne["reseau"])
+        recent = confirme = contraste = ""
+        if indices:
+            recent = sum(courant["moins_une_heure"][i] == "1" for i in indices)
+            prises = [
+                courant["prises"][i] for i in indices if courant["etats"][i] == "H"
+            ]
+            confirme = prises.count("H")
+            contraste = sum(k in "FM" for k in prises)
+        yield dict(
+            **ligne,
+            messages_moins_une_heure=recent,
+            hors_service_avec_prises_hors_service=confirme,
+            hors_service_avec_prise_fonctionnelle=contraste,
+        )
+
+
 if __name__ == "__main__":
     ids = parc(Path("demande/etats22.csv"))
     writer = None
-    for row in analyser(
-        ids, lire_heures(Path(sys.argv[1]), datetime.now(timezone.utc)), 5400
+    for row in indicateurs(
+        ids, lire_heures(Path(sys.argv[1]), datetime.now(timezone.utc))
     ):
         if writer is None:
             writer = csv.DictWriter(sys.stdout, fieldnames=row.keys(), delimiter=";")
