@@ -6,6 +6,7 @@ function valeurInformation(base, projets, marge, calculer) {
   const couts = [[-1,(1-centre)/2],[0,centre],[1,(1-centre)/2]];
   const dimensions = [couts,couts,couts,couts,[[0,1-stress],[1,stress]]];
   const totaux = [0,0,0], groupes = dimensions.map(()=>new Map());
+  const scenarios=[];
   let masse = 0, apres = 0;
   function combiner(etats, poids) {
     if (!poids) return;
@@ -22,6 +23,7 @@ function valeurInformation(base, projets, marge, calculer) {
       risque:Math.min(100,x.risque+etats[4]*marge.risque)}));
     const montants=[r[0].ref,r[0].cout,r[1].cout];
     if (!montants.every(Number.isFinite)) throw new Error("Coût invalide");
+    scenarios.push({etats,poids,montants});
     masse+=poids;
     apres+=poids*Math.min(...montants);
     montants.forEach((v,i)=>{totaux[i]+=poids*v});
@@ -36,7 +38,7 @@ function valeurInformation(base, projets, marge, calculer) {
   const avant=Math.min(...totaux);
   const plafond=Math.max(0,avant-apres);
   const partiels=groupes.map(g=>Math.max(0,avant-Array.from(g.values()).reduce((s,c)=>s+Math.min(...c),0)));
-  return {avant,apres,plafond,partiels,totaux,groupes,dimensions};
+  return {avant,apres,plafond,partiels,totaux,groupes,dimensions,scenarios};
 }
 if (typeof module!=="undefined") module.exports=valeurInformation;
 if (typeof document!=="undefined") {
@@ -58,7 +60,7 @@ if (typeof document!=="undefined") {
       const options = ["contrat externe", "reprise interne", "solution mixte"];
       const classement = resultats.map((x,i)=>({...x,i})).sort((a,b)=>b.net-a.net);
       const premier = classement[0];
-      ligne("h2","Quelle étude financer ?");
+      ligne("h2","Études isolées au tarif commun");
       ligne("strong",premier.net > 0.5
         ? "Priorité à " + classement.filter(x=>premier.net-x.net<0.005).map(x=>noms[x.i]).join(" ou ") + " · gain net attendu de " + euro(premier.net)
         : "Aucune étude isolée ne dégage un gain net supérieur à 0,50 €.");

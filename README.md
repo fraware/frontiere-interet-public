@@ -2,6 +2,8 @@
 
 Capacités scientifiques et techniques des administrations françaises
 
+[Choisir les études à financer](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/arbitrage26.html) · [Cycle 26 — Disponibilité, récurrences et prévisions 2027](demande/ETUDE_26.md) · [Reproduire](demande/REPRODUIRE_26.md)
+
 [Évaluer une étude avant de la financer](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/arbitrage25.html) · [Cycle 25 — Interruptions, marchés et valeur de l’information](demande/ETUDE_25.md) · [Reproduire](demande/REPRODUIRE_25.md)
 
 [Comparer les options et la valeur d’une étude](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/arbitrage24.html) · [Cycle 24 — Prévisions, exécution et disponibilité](demande/ETUDE_24.md) · [Reproduire les résultats](demande/REPRODUIRE_24.md)
