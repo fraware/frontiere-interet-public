@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="fr">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>Trois organisations pour un même service · Frontière</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      max-width: 980px;
+      margin: auto;
+      padding: 2rem 5%;
+      font: 15px/1.5 system-ui;
+      color: #191919;
+    }
+    nav,
+    footer {
+      border-block: 1px solid;
+      padding: 12px 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    a {
+      color: inherit;
+    }
+    h1 {
+      font-size: 21px;
+      margin: 32px 0 6px;
+    }
+    h2,
+    legend {
+      font-size: 16px;
+      font-weight: 650;
+    }
+    p {
+      max-width: 78ch;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-block: 22px;
+    }
+    fieldset {
+      min-width: 0;
+      margin: 0;
+      padding: 14px;
+      border: 1px solid #aaa;
+    }
+    label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin: 6px 0;
+    }
+    input,
+    button {
+      background: white;
+      color: inherit;
+      font: inherit;
+      border: 1px solid #aaa;
+      padding: 5px 8px;
+    }
+    input {
+      width: 9em;
+      text-align: right;
+    }
+    button {
+      cursor: pointer;
+      border-color: #333;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+    }
+    th,
+    td {
+      text-align: right;
+      border-bottom: 1px solid #ccc;
+      padding: 9px 4px;
+    }
+    th:first-child {
+      text-align: left;
+    }
+    section {
+      overflow: auto;
+    }
+    footer {
+      margin-top: 24px;
+    }
+    @media (max-width: 680px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      body {
+        font-size: 14px;
+      }
+      input {
+        width: 8em;
+      }
+      table {
+        font-size: 13px;
+      }
+    }
+    @media print {
+      body {
+        font-size: 10pt;
+        padding: 0;
+      }
+      button,
+      nav {
+        display: none;
+      }
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      fieldset,
+      section {
+        break-inside: avoid;
+      }
+      input {
+        border: none;
+      }
+    }
+  </style>
+  <nav>
+    <strong><a href="./">Frontière</a>　/　Achats publics</strong
+    ><a href="comparaison21.html">Note par destinataire</a
+    ><a href="fiches17.html">Historiques d’achat</a>
+  </nav>
+  <h1>Quel travail garder en interne ?</h1>
+  <p>
+    Comparez trois façons d’assurer le même niveau de service. Remplacez les
+    chiffres fictifs par vos devis et vos coûts complets en euros constants.
+    Toutes les opérations restent dans votre navigateur.
+  </p>
+  <form id="choix">
+    <fieldset id="base">
+      <legend>Référence externalisée et horizon commun</legend>
+    </fieldset>
+    <div class="grid">
+      <fieldset id="interne"><legend>Reprise intégrale</legend></fieldset>
+      <fieldset id="mixte">
+        <legend>Équipe interne et prestataire</legend>
+      </fieldset>
+    </div>
+    <button type="reset">Rétablir l’exemple</button>
+    <button type="button" id="papier">Imprimer la note</button>
+  </form>
+  <section aria-live="polite" id="resultats"></section>
+  <h2>Comment lire le seuil</h2>
+  <p>
+    Le seuil est le prix annuel du contrat actuel au-dessus duquel la reprise
+    devient moins coûteuse en espérance. Le prix de la prestation résiduelle
+    reste fixe. Vérifiez la réversibilité, les délais de recrutement et la
+    couverture des astreintes avant de décider.
+  </p>
+  <p>
+    Les frais engagés au départ restent acquis dans les deux issues. En cas
+    d’échec, le contrat actuel continue seul. En cas de succès, les dépenses
+    internes et résiduelles commencent après le délai indiqué. Le contrat
+    initial se poursuit aussi pendant le chevauchement. Les flux sont actualisés
+    en fin de mois, sans valeur terminale. Le scénario dégradé ajoute trois mois
+    de délai et dix points de risque, dans la limite de 100 %.
+  </p>
+  <p>
+    Les
+    <a href="https://statistiques.francetravail.org/offres/offrespub/228438"
+      >statistiques de France Travail</a
+    >
+    décrivent des offres clôturées. Pour le risque de votre projet, utilisez la
+    fréquence des campagnes comparables sans prise de poste à la date prévue.
+  </p>
+  <footer>
+    Frontière　/　Cycle 22　·　Calcul local　·　Hypothèses imprimées avec les
+    résultats
+  </footer>
+  <script src="hybride22.js"></script>
+</html>
