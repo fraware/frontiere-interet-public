@@ -14,7 +14,11 @@ def run(p):
     failed = False
     for x in t:
         nom = x["id"]
-        version = "26.12.1" if nom.startswith("agrements") else "24.24.0"
+        version = os.environ.get("REPRISE_NODE") or (
+            "26.12.1" if nom.startswith("agrements") else "24.24.0"
+        )
+        if version not in {"24.24.0", "26.12.1"}:
+            raise ValueError(version)
         root = p / nom
         root.mkdir()
         res = dict(
