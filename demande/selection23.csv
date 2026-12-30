@@ -1,0 +1,10 @@
+mode;regle;series;retours;alertes;abstentions;succes;precision;rappel
+ancien;intervalle;5768;72;33;5735;2;0.060606;0.027778
+ancien;annuelle;5768;72;1202;4566;6;0.004992;0.083333
+ancien;aucune;5768;72;0;5768;0;;0.0
+strict;intervalle;6886;101;37;6849;2;0.054054;0.019802
+strict;annuelle;6886;101;1202;5684;6;0.004992;0.059406
+strict;aucune;6886;101;0;6886;0;;0.0
+large;intervalle;7822;122;48;7774;2;0.041667;0.016393
+large;annuelle;7822;122;1202;6620;6;0.004992;0.04918
+large;aucune;7822;122;0;7822;0;;0.0

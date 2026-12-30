@@ -2,6 +2,8 @@
 
 Capacités scientifiques et techniques des administrations françaises
 
+[Comparer les options et leurs preuves](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/arbitrage23.html) · [Cycle 23 — Couverture des consultations, alertes et continuité de service](demande/ETUDE_23.md)
+
 [Comparer trois organisations](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/hybride22.html) · [Cycle 22 — Paiements, attributions, prévisions et disponibilité](demande/ETUDE_22.md)
 
 [Choisir le destinataire de la note](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison21.html) · [Prévisions, acheteurs et disponibilité des équipements](demande/ETUDE_21.md)
