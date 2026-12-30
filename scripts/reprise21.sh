@@ -33,7 +33,7 @@ else
  node --import tsx scripts/db-seed.ts ./data/dumps-sample
  node_modules/.bin/next start -H 127.0.0.1 -p 3267 >"$base/site.log" 2>&1 &
  process=$!
- curl -fsS --retry 5 --retry-connrefused --retry-delay 2 http://127.0.0.1:3267/partenaires -o "$base/partenaires.html"
+ curl -fsS --retry "${2:-5}" --retry-max-time 120 --retry-connrefused --retry-delay 2 --max-time 60 http://127.0.0.1:3267/partenaires -o "$base/partenaires.html"
  grep -qi 'partenaires' "$base/partenaires.html"
  if grep -Eq 'Failed query|Error fetching' "$base/site.log";then exit 1;fi
 fi

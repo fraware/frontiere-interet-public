@@ -11,6 +11,10 @@ node tests/hybride22.cjs
 python -m scripts.continuite23
 python -m scripts.collectivites23
 python -m scripts.emploi23
+# Contrôle supplémentaire, index d’environ 215 Mo et nombreux accès au disque
+base=$(mktemp -d)
+python -m scripts.indexer_recrutements_nationaux_sqlite construire --base "$base/csp.sqlite"
+python -m scripts.index23 "$base/csp.sqlite"
 python -m scripts.incertitude23
 python -m scripts.vauban23
 ```
@@ -62,6 +66,11 @@ p="${TRAVAIL:?chemin absolu vers les archives}"
 npm install --prefix "$p/pg" @embedded-postgres/linux-x64@18.7.0-beta.19
 npm install --prefix "$p/tool" node-linux-x64@22.16.0
 PATH="$p/tool/node_modules/node-linux-x64/bin:$PATH" python -m scripts.reprises23 "$p"
+# Nouvel essai de Suite territoriale dans un répertoire temporaire en mémoire
+q=$(mktemp -d /tmp/suite23.XXXXXX)
+ln -s "$p/pg" "$q/pg"
+cp "$p/suite.territoriale.tgz" "$q/"
+PATH="$p/tool/node_modules/node-linux-x64/bin:$PATH" python -m scripts.relance23 "$q"
 npm install --prefix "$p/tool" node-linux-x64@26.12.1
 PATH="$p/tool/node_modules/node-linux-x64/bin:$PATH" python -m scripts.reprise_agrements23 "$p"
 ```

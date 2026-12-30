@@ -55,6 +55,8 @@ La campagne horaire vise 720 créneaux à partir du 30 décembre à 18 h UTC. Un
 
 **Que donnerait un taux limité aux points renseignés ?** Parmi les 36 253 couples point-relevé exploitables au niveau du flux, 9 710 ont un état récent en service et 374 hors service. Un taux calculé sur ces seules déclarations donnerait 96,29 %, en ignorant 26 169 états indéterminés. Pour le parc entier, en tenant les déclarations récentes pour exactes, la proportion compatible avec les observations va de 26,78 % à 98,97 % selon l’état attribué aux inconnus. Ces [bornes](bornes23.csv) décrivent sept coupes, sans pondération par la durée. La huitième tentative a échoué et sort de ce calcul.
 
+**Premier créneau de la campagne.** Le [fichier du 30 décembre à 18 h UTC](https://github.com/fraware/frontiere-interet-public/blob/da120566e6bf0df865b33a850be4e56274b2f27b/mesures/irve/2026-12-30/18.jsonl) a été enregistré directement puis contrôlé par la tâche horaire. Sur 5 179 points suivis, 1 390 sont déclarés en service, 57 hors service et 3 732 indéterminés selon la règle des 24 heures. Seuls 280 messages ont moins d’une heure. Parmi les 57 points hors service, 21 ont également toutes leurs prises renseignées hors service. Un créneau ne renseigne pas sur les 719 suivants.
+
 ## P0.1.22 · Montants de clôture
 
 Le [registre québécois](clotures23.csv) isole 736 dossiers de 181 organismes, avec une clôture publiée en avril 2024, une attribution rapprochée et aucun avis de modification repéré dans les [sept archives](quebec21.csv). On compte 409 montants stables, 165 hausses et 162 baisses en dollars canadiens. Parmi les 501 fins datées de 2024, 274 montants sont stables. Cette sélection fournit des dossiers à examiner. Ni le règlement bancaire ni l’absence de contentieux ne sont prouvés. Ne pas agréger ces montants aux paiements français.
@@ -73,6 +75,8 @@ Les [onze fiches](collectivites23.csv) rapprochent le rapport de la chambre rég
 
 Dans les seize partitions de Choisir le service public, 2 192 références concernent six métiers et trois versants. On écarte les références répétées dans tout le corpus. Sur 2 167 [références uniques](offres23.csv), 2 123 ont deux dates ordonnées. Les [quartiles](emploi23.csv) sont publiés à partir de vingt observations, dans neuf des dix-huit groupes. Pour le développement dans l’État, la durée médiane de publication est de 30 jours sur 319 fenêtres, avec une moitié centrale entre 30 et 33,5 jours. Les dates de prise de poste et les échecs restent inconnus. La probabilité du simulateur reste une hypothèse.
 
+Une seconde lecture par l’index SQLite des 268 102 enregistrements (266 139 références) retrouve les 2 167 clés et métiers, les 2 123 durées et les 44 cas sans durée exploitable. Ce contrôle partage le corpus initial et ne garantit pas sa couverture nationale.
+
 ### Une mesure au stade des admissions
 
 Les [rapports des jurys du ministère de l’Intérieur](concours23.csv) distinguent les concours de technicien des systèmes d’information et de communication de classe normale. Chaque numérateur correspond aux admis sur liste principale. Les candidats en liste complémentaire sont comptés séparément.
@@ -90,6 +94,10 @@ Les affectations locales changent. La série nationale seule donne respectivemen
 [Essais à cache vide](reprises23.csv) · [Nouvel essai Agréments](agrements23.csv). Node 22.16.0 est refusé par Agréments, qui déclare ^26.12.1. Avec Node 26.12.1 et PostgreSQL 18.7, les 44 tests passent en 158,33 secondes installation comprise. Les répertoires, caches et bases sont isolés sur un même hôte. Ces essais ne mesurent ni la reprise par une autre équipe ni la reproductibilité sur une machine indépendante.
 
 Estime compile en mode production sous Node 22.16.0 et réussit les dix contrôles ciblés des fonctions numériques et des codes de département. Le temps mesuré est de 1 202,87 secondes, dont 977,91 de construction. Les essais concurrents sur l’hôte empêchent une comparaison de vitesse avec le cycle précédent.
+
+Suite territoriale a compilé et importé les données d’essai, dont quatre organisations et trente opérateurs. Lors du premier essai, les six connexions à la page locale ont échoué (code 7). Le journal du serveur signale un démarrage en sept secondes, sans réponse HTTP vérifiée. Le chronomètre historique ne séparait pas la construction du contrôle en cas d’échec. On conserve leur somme de 912,11 secondes et un temps total de 1 331,53 secondes.
+
+Au [second essai](relance23.csv), la même archive a passé la vérification de la page /partenaires en local après une première connexion refusée. Le total est de 339,82 secondes avec cache npm vierge. Le plafond de relances est passé de 5 à 45 et le répertoire temporaire a été déplacé sur un système de fichiers en mémoire. La charge de la machine a également changé. On ne peut attribuer le succès à un facteur isolé. Le module matomo-next a averti que Node 22 était en dehors de sa plage déclarée. Le résultat ne valide pas cette configuration pour la production.
 
 ## P1.3.11 · Contrôles publics
 

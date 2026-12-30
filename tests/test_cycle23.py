@@ -256,3 +256,34 @@ def test_panne_ou_flux():
     assert y["hors_service_avec_prise_fonctionnelle"] == 1
     with pytest.raises(ValueError):
         list(indicateurs(ids, [dict(x, prises="x")]))
+
+
+def test_phases_echec():
+    from scripts.reprises23 import phases
+
+    r = phases(
+        dict(id="suite.territoriale", code=7, controle_s=92, construction_et_base_s=0.0)
+    )
+    assert r["construction_et_controle_cumules_s"] == 92
+    assert not r["controle_s"] and not r["construction_et_base_s"]
+
+
+def test_relance_suite():
+    (premier,) = [x for x in lire("reprises23.csv") if x["id"] == "suite.territoriale"]
+    (second,) = lire("relance23.csv")
+    assert premier["code"] == "7" and second["code"] == "0"
+    assert all(
+        premier[k] == second[k] for k in ("node", "postgres", "npm", "archive", "id")
+    )
+    assert abs(
+        sum(
+            Decimal(second[k])
+            for k in (
+                "preparation_s",
+                "installation_s",
+                "construction_et_base_s",
+                "controle_s",
+            )
+        )
+        - Decimal(second["total_s"])
+    ) <= Decimal("0.03")

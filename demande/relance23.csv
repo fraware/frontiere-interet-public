@@ -1,0 +1,2 @@
+node;npm;postgres;relances_http_max;id;archive;preparation_s;installation_s;construction_et_base_s;controle_s;total_s;code;installation_sha256;controle_sha256
+v22.16.0;11.21.3;postgres (PostgreSQL) 18.7;45;suite.territoriale;b135d7f15d658116f3b9622ddaff0160d94a58b25e3bb6bf40ea849a4d5ff231;1.88;177.48;146.85;13.62;339.82;0;80dd13c5dffc37febeb8c4fad597533a9eaf3d14ef52a0ba3c9cc14882f107b9;68d4b2b093a323eebbe272d2453a0494f73cd279bf42348d8cdb914729b24702

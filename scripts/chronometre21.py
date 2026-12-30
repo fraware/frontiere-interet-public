@@ -5,7 +5,9 @@ from pathlib import Path
 from scripts.echantillons import lire, ecrire
 
 
-def mesurer(cache, r):
+def mesurer(cache, r, *, essais_http=5):
+    if type(essais_http) is not int or not 0 <= essais_http <= 60:
+        raise ValueError("Nombre de relances HTTP hors limites")
     nom = r["id"]
     archive = cache / (nom + ".tgz")
     if hashlib.sha256(archive.read_bytes()).hexdigest() != r["sha256"]:
@@ -93,6 +95,7 @@ def mesurer(cache, r):
                     "bash",
                     str(Path("scripts/reprise21.sh").resolve()),
                     "54551" if nom.startswith("agrements") else "54552",
+                    str(essais_http),
                 ],
                 "controle",
             )
