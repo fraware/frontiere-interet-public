@@ -1,0 +1,119 @@
+origine;rang;acheteur;fonction;date_analyse;notification;mois;reserve
+20-67600;2323;CA Nîmes Métropole;assainissement;2020-11-24;2020-12-02;48;chronologie
+21-53139;6365;COMMUNE DE GONESSE;assainissement;2021-10-17;2021-09-01;12;
+20-110402;24836;COM D AGGLO REG NAZAIRIENNE ESTUAIRE;eau potable;2021-03-07;2021-01-28;10;chronologie | durée
+20-31017;30447;COMMUNE DE GENNEVILLIERS;autres réseaux;2020-08-26;2020-06-18;48;chronologie
+21-52298;45144;Ville de Châtellerault;eclairage;2021-10-16;2021-06-16;48;chronologie
+21-20407;45197;Ville de Dunkerque;eclairage;2021-08-11;2021-10-05;48;acheteur | chronologie
+20-83195;45862;Ville de Gap;eclairage;2020-12-26;2020-11-12;48;acheteur
+21-63652;49411;Ville d'Avignon;assainissement;2021-11-13;2021-10-05;48;
+21-37724;53898;COMMUNE DE SAINT MAXIMIN LA STE BAUME;assainissement;2021-09-18;2021-07-12;12;acheteur | chronologie
+20-85013;54910;Communauté Agglomération Grand Sénonai;assainissement;2020-12-30;2020-12-17;40;chronologie
+20-140847;59060;COMMUNE DE CARCASSONNE;autres réseaux;2021-05-16;2021-02-12;23;
+20-83195;61882;Ville de Gap;eclairage;2020-12-26;2020-11-12;48;
+20-101594;83189;SDEA ALSACE MOSELLE;assainissement;2021-02-08;2020-12-24;47;chronologie
+21-14992;133475;METROPOLE D AIX MARSEILLE PROVENCE;autres réseaux;2021-08-01;2022-02-02;34;chronologie
+20-110402;140638;COM D AGGLO REG NAZAIRIENNE ESTUAIRE;eau potable;2021-03-07;2021-01-28;10;chronologie | durée
+20-140847;142868;COMMUNE DE CARCASSONNE;autres réseaux;2021-05-16;2021-02-12;23;
+21-29292;172959;CA DE GRAND CHATELLERAULT;assainissement;2021-08-31;2021-05-05;48;
+19-156845;185676;Perpignan Méditerranée Communauté;assainissement;2020-04-13;2020-03-10;24;acheteur | chronologie
+21-80246;186227;COM D AGGLO REG NAZAIRIENNE ESTUAIRE;eclairage;2021-12-08;2021-08-31;48;chronologie
+20-74688;186641;COM D AGGLO REG NAZAIRIENNE ESTUAIRE;assainissement;2020-12-07;2020-10-26;48;
+20-88456;189507;COMMUNE DE GAGNY;eclairage;2021-01-05;2021-02-26;48;acheteur | chronologie
+20-150220;194297;Conseil général de l'Essonne;autres réseaux;2021-06-07;2021-02-18;48;
+20-83582;212849;SDIS 37;autres réseaux;2020-12-27;2020-09-04;2;durée
+20-88026;219095;COMMUNE DE ROCHEFORT;autres réseaux;2021-01-05;2020-10-08;12;
+20-46979;219536;Commune d'Aime-la-Plagne;eclairage;2020-09-27;2020-05-26;48;
+20-32446;220356;Conseil général de l'Essonne;autres réseaux;2020-08-30;2020-06-16;12;chronologie
+19-156845;221723;Perpignan Méditerranée Communauté;assainissement;2020-04-13;2020-06-19;18;acheteur | chronologie
+20-111446;223625;COMM D AGGLOMERATION DU PAYS DE L OR;eclairage;2021-03-09;2020-11-19;48;
+21-20407;225501;Ville de Dunkerque;eclairage;2021-08-11;2020-11-13;5;acheteur | chronologie | durée
+20-31020;227547;Ville de Pithiviers;assainissement;2020-08-26;2020-06-15;36;
+21-120278;229933;Mairie de Canet en Roussillon;eclairage;2022-03-06;2021-11-24;12;
+19-170885;231457;Saint Etienne Métropole;autres réseaux;2020-05-11;2020-02-28;36;
+20-42571;231688;Saint Etienne Métropole;assainissement;2020-09-15;2020-08-11;24;
+20-3185;232004;COMMUNE DE LAMBERSART;assainissement;2020-07-07;2020-04-08;48;
+20-105159;236611;Commune de Megève;assainissement;2021-02-21;2020-11-05;12;
+21-169214;238390;SYANE;eclairage;2022-06-21;2021-10-22;12;chronologie
+20-145901;246247;COMMUNE DE LAMBERSART;eclairage;2021-05-29;2021-03-10;12;chronologie
+21-149238;248709;COMMUNE DE PALAVAS LES FLOTS;eclairage;2022-05-08;2021-12-30;12;
+21-73947;252225;APHM pour le compte du CH Martigues;autres réseaux;2021-11-28;2021-09-03;48;
+20-88456;254554;COMMUNE DE GAGNY;eclairage;2021-01-05;2020-10-07;48;
+20-23758;255474;Ville d'Elbeuf sur Seine;assainissement;2020-08-12;2020-07-29;12;chronologie
+21-140691;256301;SAINT-LOUIS Agglomération;assainissement;2022-04-18;2021-12-17;48;
+20-9805;261980;PARCUB;assainissement;2020-07-19;2020-03-13;48;acheteur
+21-151132;262457;SYANE;eclairage;2022-05-14;2021-11-08;12;chronologie
+21-91523;267974;Communauté de Communes du Genevois;autres réseaux;2021-12-29;2021-10-18;48;
+20-2749;269901;COMMUNE DE YERRES;eclairage;2020-07-06;2020-05-15;12;chronologie
+21-116194;270892;COMMUNE DE GENNEVILLIERS;autres réseaux;2022-02-23;2022-02-24;36;chronologie
+21-151132;271981;SYANE;eclairage;2022-05-14;2021-10-26;12;chronologie
+22-46635;276366;Communauté de Communes du Genevois;assainissement;2022-09-26;2022-06-22;12;
+21-121983;278426;SIARE;assainissement;2022-03-09;2021-12-10;12;chronologie
+21-20407;286090;Ville de Dunkerque;eclairage;2021-08-11;2021-10-05;48;acheteur | chronologie
+21-148840;286758;SYNDICAT MIXTE LOT NUMERIQUE;autres réseaux;2022-05-07;2021-12-23;48;
+20-26092;300321;COM D AGL MONTARGOISE ET RIVES LOING;assainissement;2020-08-17;2020-08-06;48;
+21-169214;300726;SYANE;eclairage;2022-06-21;2021-08-31;12;chronologie
+19-170246;301184;Communauté de Communes du Genevois;assainissement;2020-05-10;2020-02-13;36;
+20-62769;301603;Ville de Commercy;eclairage;2020-11-08;2020-07-01;36;
+20-31017;308460;COMMUNE DE GENNEVILLIERS;autres réseaux;2020-08-26;2020-06-18;12;chronologie
+19-168715;309131;Commune de Saint-Raphaël;assainissement;2020-05-05;2020-01-23;12;
+20-105105;323932;Saint Etienne Métropole;eau potable;2021-02-20;2020-11-17;12;
+20-120100;324022;ComCom des Vallées du Haut-Anjou;assainissement;2021-03-30;2021-01-12;36;chronologie
+21-169214;329308;SYANE;eclairage;2022-06-21;2022-07-25;12;chronologie
+19-167946;332474;Commune de Saint-Raphaël;eclairage;2020-05-04;2020-02-12;12;
+21-46195;352293;COMMUNE DE SAINT MAXIMIN LA STE BAUME;autres réseaux;2021-10-04;2021-03-25;12;acheteur | chronologie
+21-46195;383101;COMMUNE DE SAINT MAXIMIN LA STE BAUME;autres réseaux;2021-10-04;2021-03-25;12;acheteur | chronologie
+20-38100;429780;Ville de Saint-Claude;assainissement;2020-09-08;2020-06-03;48;
+20-117907;432912;Métropole de Lyon;autres réseaux;2021-04-07;2020-11-30;48;
+20-32147;446543;Communauté de Communes Pays de Lunel;electricite;2020-08-30;2020-06-25;48;acheteur
+20-52539;447314;Communauté de Communes du Genevois;assainissement;2020-10-12;2020-07-16;12;
+19-187754;449614;SPM - DSAF - BCP;assainissement;2020-06-14;2020-08-06;48;chronologie
+20-91051;455700;Cté de communes Vallée de l'Hérault;assainissement;2021-01-12;2020-09-24;2;durée
+20-71223;455715;Cté de communes Vallée de l'Hérault;assainissement;2020-11-30;2020-09-24;3;durée
+20-133310;513192;SYTRAL;autres réseaux;2021-04-27;2022-09-02;24;chronologie
+20-151346;518218;COMMUNE D AJACCIO;electricite;2021-06-09;2021-02-25;40;
+20-145988;531873;Saint Etienne Métropole;assainissement;2021-05-29;2021-02-01;12;
+20-99614;532417;DRSID Lyon;autres réseaux;2021-02-02;2021-02-01;48;acheteur | chronologie
+20-127692;532529;CA ROCHEFORT OCEAN;assainissement;2021-04-14;2021-02-02;12;
+21-110959;537944;Métropole de Lyon;assainissement;2022-02-07;2022-03-23;17;chronologie
+21-117567;542674;Ville du Lavandou;eclairage;2022-02-28;2022-01-21;12;
+21-141112;546231;COMMUNAUTE D AGGL BEZIERS MEDITERRANEE;eau potable;2022-04-19;2022-02-14;24;
+21-169214;549155;SYANE;eclairage;2022-06-21;2022-02-09;12;
+20-137591;565453;REGIE T2C;assainissement;2021-05-08;2021-01-27;12;
+20-139119;565462;Ville de Chassieu;eclairage;2021-05-12;2021-01-27;48;
+21-58707;571202;Métropole de Lyon;assainissement;2021-10-27;2021-11-25;48;chronologie
+20-110221;573702;CARCASSONNE AGGLO;assainissement;2021-03-07;2021-03-25;48;acheteur | chronologie
+20-110221;573718;CARCASSONNE AGGLO;assainissement;2021-03-07;2021-03-25;48;acheteur | chronologie
+20-110221;573727;CARCASSONNE AGGLO;assainissement;2021-03-07;2021-03-25;48;acheteur | chronologie
+20-110221;573728;CARCASSONNE AGGLO;assainissement;2021-03-07;2021-03-25;48;acheteur | chronologie
+21-32590;595187;DEPARTEMENT DE LA CORREZE;assainissement;2021-09-07;2021-05-25;48;
+21-25099;596523;DIJON METROPOLE;eau potable;2021-08-22;2021-04-14;12;
+21-25099;596524;DIJON METROPOLE;eau potable;2021-08-22;2021-04-14;12;
+21-16989;596735;CC DE GRANVILLE TERRE ET MER;assainissement;2021-08-04;2021-04-15;36;
+20-115757;600548;Métropole de Lyon;eau potable;2021-03-21;2021-05-17;20;chronologie
+21-84307;605066;Ville d'Emerainville;eclairage;2021-12-15;2021-09-15;48;
+19-175989;614099;Lorient Agglomération;eau potable;2020-05-20;2020-02-20;24;
+19-184279;614367;Lorient Agglomération;eau potable;2020-06-07;2020-04-23;24;chronologie
+20-55766;615753;Lorient Agglomération;eau potable;2020-10-19;2020-08-03;24;
+20-1235;617101;Lorient Agglomération;eau potable;2020-07-04;2020-05-18;24;chronologie
+21-70458;618439;Lorient Agglomération;autres réseaux;2021-11-22;2021-08-31;24;
+21-72152;618456;Lorient Agglomération;autres réseaux;2021-11-24;2021-08-30;24;
+20-116038;626222;Lorient Agglomération;eau potable;2021-03-21;2020-12-21;24;
+20-114422;626224;Lorient Agglomération;eau potable;2021-03-17;2020-12-29;24;
+21-166415;633072;Lorient Agglomération;eau potable;2022-06-15;2022-03-10;24;
+21-10034;641095;Lorient Agglomération;eau potable;2021-07-21;2021-05-04;12;
+21-6745;641494;Lorient Agglomération;eau potable;2021-07-14;2021-05-20;24;
+20-110402;666305;COM D AGGLO REG NAZAIRIENNE ESTUAIRE;eau potable;2021-03-07;2021-01-28;10;chronologie | durée
+19-156845;679271;Perpignan Méditerranée Communauté;assainissement;2020-04-13;2020-03-10;24;acheteur | chronologie
+20-83195;685757;Ville de Gap;eclairage;2020-12-26;2020-11-12;48;
+21-14992;687857;METROPOLE D AIX MARSEILLE PROVENCE;autres réseaux;2021-08-01;2022-02-02;34;chronologie
+20-110402;689711;COM D AGGLO REG NAZAIRIENNE ESTUAIRE;eau potable;2021-03-07;2021-01-28;10;chronologie | durée
+20-110402;705143;COM D AGGLO REG NAZAIRIENNE ESTUAIRE;eau potable;2021-03-07;2021-01-28;10;chronologie | durée
+20-83195;715368;Ville de Gap;eclairage;2020-12-26;2020-11-12;48;acheteur
+20-83195;727964;Ville de Gap;eclairage;2020-12-26;2020-11-12;48;acheteur
+21-20407;731454;Ville de Dunkerque;eclairage;2021-08-11;2021-10-05;48;acheteur | chronologie
+19-156845;752090;Perpignan Méditerranée Communauté;assainissement;2020-04-13;2020-11-23;23;acheteur | chronologie
+20-52539;756988;Communauté de Communes du Genevois;assainissement;2020-10-12;2020-07-16;12;
+19-156845;768825;Perpignan Méditerranée Communauté;assainissement;2020-04-13;2020-11-23;23;acheteur | chronologie
+21-14992;790265;METROPOLE D AIX MARSEILLE PROVENCE;autres réseaux;2021-08-01;2022-02-02;34;chronologie
+19-156845;795273;Perpignan Méditerranée Communauté;assainissement;2020-04-13;2020-03-10;24;acheteur | chronologie

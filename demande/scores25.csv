@@ -1,0 +1,16 @@
+periode;regle;alertes;retours;justes_30j;justes_90j;justes_180j
+ensemble;fin;47;5;0;0;2
+ensemble;anticipee;47;5;2;2;2
+ensemble;options;47;5;2;2;3
+ensemble;reference;47;5;0;2;3
+ensemble;fixe;47;5;0;1;2
+2019-2020;fin;28;4;0;0;1
+2019-2020;anticipee;28;4;1;1;1
+2019-2020;options;28;4;1;1;2
+2019-2020;reference;28;4;0;1;2
+2019-2020;fixe;28;4;0;1;2
+2021-2022;fin;19;1;0;0;1
+2021-2022;anticipee;19;1;1;1;1
+2021-2022;options;19;1;1;1;1
+2021-2022;reference;19;1;0;1;1
+2021-2022;fixe;19;1;0;0;0

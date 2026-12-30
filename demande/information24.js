@@ -36,7 +36,7 @@ function valeurInformation(base, projets, marge, calculer) {
   const avant=Math.min(...totaux);
   const plafond=Math.max(0,avant-apres);
   const partiels=groupes.map(g=>Math.max(0,avant-Array.from(g.values()).reduce((s,c)=>s+Math.min(...c),0)));
-  return {avant,apres,plafond,partiels,totaux};
+  return {avant,apres,plafond,partiels,totaux,groupes,dimensions};
 }
 if (typeof module!=="undefined") module.exports=valeurInformation;
 if (typeof document!=="undefined") {
@@ -53,6 +53,27 @@ if (typeof document!=="undefined") {
     ligne("h2","Combien consacrer à une meilleure information ?");
     ligne("p","Coût moyen avec un choix fixé aujourd’hui : "+euro(r.avant)+". Avec connaissance parfaite des cinq facteurs avant le choix : "+euro(r.apres)+".");
     ligne("strong","Valeur maximale de l’information complète : "+euro(r.plafond));
+    if (typeof evaluerEtudes === "function" && "fidelite" in m) {
+      const resultats = evaluerEtudes(r.groupes, r.dimensions, r.totaux, m);
+      const options = ["contrat externe", "reprise interne", "solution mixte"];
+      const classement = resultats.map((x,i)=>({...x,i})).sort((a,b)=>b.net-a.net);
+      const premier = classement[0];
+      ligne("h2","Quelle étude financer ?");
+      ligne("strong",premier.net > 0.5
+        ? "Priorité à " + classement.filter(x=>premier.net-x.net<0.005).map(x=>noms[x.i]).join(" ou ") + " · gain net attendu de " + euro(premier.net)
+        : "Aucune étude isolée ne dégage un gain net supérieur à 0,50 €.");
+      ligne("p","Sans étude, choix de coût moyen minimal · "+options[r.totaux.indexOf(r.avant)]+". Frais et attente par étude · "+euro(m.etude+m.attente)+".");
+      for (const x of classement) {
+        ligne("h3",noms[x.i]);
+        ligne("p","Gain attendu avant frais "+euro(x.gain)+" · net "+euro(x.net)+" · plafond avec information parfaite "+euro(r.partiels[x.i]));
+        ligne("p",x.choix.map(c=>{
+          const etat=x.i===4?(c.etat?"Retard":"Sans retard"):["Bas","Central","Haut"][c.etat+1];
+          return etat+" → "+c.options.map(j=>options[j]).join(" ou ");
+        }).join(" · "));
+      }
+      ligne("p","Les choix s’appliquent si le résultat arrive à temps. Les gains sont non cumulables. Une valeur négative indique que les frais dépassent le bénéfice attendu.");
+      return;
+    }
     const ordre=noms.map((nom,i)=>({nom,v:r.partiels[i]})).sort((a,b)=>b.v-a.v);
     for(const x of ordre)ligne("p",x.nom+" · "+euro(x.v)+" au maximum"+(m.etude>x.v+1e-6?" · étude trop coûteuse à elle seule":""));
     ligne("p",ordre[0].v<0.5?"Aucun facteur isolé ne vaut un euro après arrondi.": "À documenter en premier si les coûts d’enquête sont égaux : "+ordre[0].nom.toLowerCase()+".");

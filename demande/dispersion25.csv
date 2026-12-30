@@ -1,0 +1,13 @@
+application;os;node;essais;reussites;minimum;mediane;maximum
+agrements-assistants-maternels-et-familiaux;ubuntu-22.04;24.24.0;4;0;;;
+agrements-assistants-maternels-et-familiaux;ubuntu-22.04;26.12.1;4;4;8.59;9.25;10.31
+agrements-assistants-maternels-et-familiaux;ubuntu-24.04;24.24.0;4;0;;;
+agrements-assistants-maternels-et-familiaux;ubuntu-24.04;26.12.1;4;4;6.38;6.55;6.73
+estime;ubuntu-22.04;24.24.0;4;4;38.64;40.785;44.7
+estime;ubuntu-22.04;26.12.1;4;4;51.93;54.12;66.85
+estime;ubuntu-24.04;24.24.0;4;4;43.19;57.445;66.07
+estime;ubuntu-24.04;26.12.1;4;4;39.47;41.485;44.02
+suite.territoriale;ubuntu-22.04;24.24.0;4;4;30.0;31.915;34.53
+suite.territoriale;ubuntu-22.04;26.12.1;4;4;40.12;41.625;51.39
+suite.territoriale;ubuntu-24.04;24.24.0;4;4;31.65;44.89;50.49
+suite.territoriale;ubuntu-24.04;26.12.1;4;4;31.45;32.23;32.98

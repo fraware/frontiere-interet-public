@@ -1,0 +1,37 @@
+{
+  "base": {
+    "prix": 240000,
+    "ans": 5,
+    "taux": 3
+  },
+  "interne": {
+    "equipe": 165000,
+    "maintien": 20000,
+    "depart": 65000,
+    "delai": 8,
+    "double": 2,
+    "risque": 20
+  },
+  "mixte": {
+    "equipe": 90000,
+    "maintien": 12000,
+    "reste": 95000,
+    "depart": 32000,
+    "delai": 4,
+    "double": 1,
+    "risque": 10
+  },
+  "plage": {
+    "ecart": 15,
+    "retard": 3,
+    "risque": 10
+  },
+  "information": {
+    "centre": 50,
+    "stress": 25,
+    "etude": 5000,
+    "fidelite": 75,
+    "exploitation": 90,
+    "attente": 500
+  }
+}
