@@ -96,10 +96,10 @@ def test_selection():
 
 def test_comptes():
     t = lire("clotures23.csv")
-    assert len(set(x["seao"] for x in t)) == 642
+    assert len(set(x["seao"] for x in t)) == 736
     assert (
         sum(x["fin"].startswith("2024") and x["variation"] == "stable" for x in t)
-        == 235
+        == 274
     )
     for r in t:
         assert Decimal(r["final_cad"]) - Decimal(r["initial_cad"]) == Decimal(
@@ -138,3 +138,88 @@ def test_navigation():
     t = lire("parcours23.csv")
     assert len(t) == 27 and sum(bool(x["cible"]) for x in t) == 7
     assert sum(x["etat"] == "navigation vérifiée" for x in t) == 6
+
+
+def test_bornes():
+    lignes = list(
+        map(json.loads, Path("demande/releves23.jsonl").read_text().splitlines())
+    )
+    etats = "".join(x.get("etats", "") for x in lignes)
+    total = next(x for x in lire("bornes23.csv") if x["reseau"] == "ensemble")
+    assert len(etats) == int(total["points_fois_coupes"]) == 36253
+    assert etats.count("S") == int(total["service"]) == 9710
+    assert etats.count("H") == int(total["hors_service"]) == 374
+    assert round(etats.count("S") / len(etats), 6) == float(total["borne_basse"])
+    assert round(1 - etats.count("H") / len(etats), 6) == float(total["borne_haute"])
+
+
+def test_memes_series():
+    t = [r for r in lire("calendrier23.csv") if r["commun"] == "1"]
+    assert len(t) == 20
+    assert sorted(int(x["erreur_intervalle"]) for x in t if x["retour"]) == [-34, 31]
+    assert sorted(int(x["erreur_annuelle"]) for x in t if x["retour"]) == [349, 375]
+
+
+def test_fin_diffusion():
+    t = lire("diffusion23.csv")
+    assert sum(int(x["inconnue"]) for x in t) == 2145
+    assert sum(int(x["conflit"]) for x in t) == 10
+    assert sum(int(x["connue"]) for x in t) == 3897
+    assert all(int(x["accord"]) <= int(x["controle"]) <= int(x["connue"]) for x in t)
+    assert sum(
+        int(x["connue"]) - int(x["accord"]) + int(x["inconnue"]) + int(x["conflit"])
+        for x in t
+    ) == len(lire("indices23.csv"))
+
+
+def test_vauban():
+    from scripts.vauban23 import produire
+
+    a, b = list(produire())
+    assert a["simulation_centimes"] - b["simulation_centimes"] == 612200
+    assert a["reste_centimes"] == 564
+    assert all(
+        x["plafond_par_etp_centimes"] * 5 == x["simulation_centimes"] for x in (a, b)
+    )
+
+
+def test_jurys():
+    t = lire("concours23.csv")
+    assert len(t) == 14
+    for an, voie, n, lp in [
+        (2023, "interne", 81, 29),
+        (2023, "externe", 122, 95),
+        (2025, "interne", 28, 13),
+        (2025, "externe", 43, 43),
+        (2026, "interne", 46, 8),
+        (2026, "externe", 68, 68),
+    ]:
+        g = [x for x in t if int(x["session"]) == an and x["voie"] == voie]
+        assert sum(int(x["postes"]) for x in g) == n
+        assert sum(int(x["liste_principale"]) for x in g) == lp
+        assert sum(int(x["deficit_liste"]) for x in g) == n - lp
+        assert all(not x["prises_de_poste"] for x in g)
+
+
+def test_depenses():
+    t = {x["seao"]: x for x in lire("clotures23.csv")}
+    assert "1773297" not in t
+    assert sum(x["archive"] == "decembre-2023.zip" for x in t.values()) == 95
+    u = lire("depenses23.csv")
+    assert set(t) == {x["seao"] for x in u}
+    assert sum(int(x["lignes"]) for x in u) == 48
+    for x in u:
+        c = t[x["seao"]]
+        assert c["reference"] == x["reference"]
+        if x["total_cad"]:
+            exact = Decimal(c["initial_cad"]) + Decimal(x["total_cad"]) == Decimal(
+                c["final_cad"]
+            )
+            ordre = all(
+                c["adjudication"] <= d <= c["fin"] for d in x["dates"].split(" | ")
+            )
+            assert int(x["rapprochement"]) == (ordre and exact)
+    assert sum(int(x["rapprochement"]) for x in u) == 29
+    assert (
+        sum(int(x["rapprochement"]) for x in u if x["meme_exercice_2024"] == "1") == 7
+    )

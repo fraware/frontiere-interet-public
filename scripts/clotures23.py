@@ -13,7 +13,7 @@ def produire(p):
             subprocess.run(
                 ["curl", "-fsSL", "--retry", "2", r["url"], "-o", str(f)], check=True
             )
-    t = list(contrats(p / "avril.zip"))
+    t = list(contrats(p / "avril.zip", inclure_sous_dossiers=True))
     return [
         dict(
             **x,

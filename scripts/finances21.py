@@ -9,7 +9,7 @@ from collections import Counter
 URL = "https://donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/d892843d-f809-4e7e-9304-409aa33365bf/download/avril-2024.zip"
 
 
-def contrats(p):
+def contrats(p, *, inclure_sous_dossiers=True):
     for source in lire("quebec21.csv"):
         archive = p.parent / source["fichier"]
         if hashlib.sha256(archive.read_bytes()).hexdigest() != source["sha256"]:
@@ -40,11 +40,12 @@ def contrats(p):
         ]:
             with zipfile.ZipFile(path) as old:
                 for nom in old.namelist():
-                    if nom.startswith("Avis_"):
+                    fichier = Path(nom).name if inclure_sous_dossiers else nom
+                    if fichier.startswith("Avis_"):
                         for x in ET.fromstring(old.read(nom)):
                             a.append(x)
                             provenances[cle(x)] = path.name
-                    if nom.startswith(
+                    if fichier.startswith(
                         ("AvisRevisions_", "ContratsRevisions_", "DepensesRevisions_")
                     ):
                         rejets.update(map(cle, ET.fromstring(old.read(nom))))
@@ -125,7 +126,8 @@ def repas():
 
 
 if __name__ == "__main__":
-    t = list(contrats(Path(sys.argv[1])))
+    # Reproduire strictement la sélection historique du cycle 21.
+    t = list(contrats(Path(sys.argv[1]), inclure_sous_dossiers=False))
     print("éligibles", len(t))
     u = [
         r
