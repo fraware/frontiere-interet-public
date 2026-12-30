@@ -56,6 +56,12 @@ def mesurer(cache, r, *, essais_http=5):
                     stderr=subprocess.STDOUT,
                 )
 
+        controle = os.environ.get("REPRISE_26") == "1"
+        if controle:
+            from scripts.dependances26 import verifier
+
+            froid, chaud = verifier(lancer, root, nom, cache)
+            vide = froid()
         pret = time.monotonic()
         installation = lancer(
             [
@@ -75,6 +81,8 @@ def mesurer(cache, r, *, essais_http=5):
         inst = time.monotonic()
         if installation:
             raise RuntimeError(nom)
+        if controle:
+            chaud(vide)
         compile_fin = inst
         if nom == "estime":
             code = lancer(
