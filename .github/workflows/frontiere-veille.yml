@@ -19,9 +19,17 @@ jobs:
           BASE: ${{ github.event.before }}
         run: |
           set -eu
-          git fetch --no-tags --depth=1 origin "$BASE"
-          git show "${BASE}:demande/avis_annuels.csv" > "$RUNNER_TEMP/avant.csv"
-          python3 -m scripts.veille11 "$RUNNER_TEMP/avant.csv" demande/profil.json flux
+          # Distinguer une première édition d'une erreur de lecture de Git.
+          precedent=--initialiser
+          if [[ "$BASE" != 0000000000000000000000000000000000000000 ]]; then
+            git fetch --no-tags --depth=1 origin "$BASE"
+            fichier=$(git ls-tree -r --name-only "$BASE" -- demande/avis_annuels.csv)
+            if [[ "$fichier" == demande/avis_annuels.csv ]]; then
+              precedent="$RUNNER_TEMP/avant.csv"
+              git show "${BASE}:demande/avis_annuels.csv" > "$precedent"
+            fi
+          fi
+          python3 -m scripts.veille11 "$precedent" demande/profil.json flux
       - uses: actions/upload-artifact@v4
         with:
           name: veille-avis
