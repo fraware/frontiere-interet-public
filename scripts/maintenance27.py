@@ -25,4 +25,4 @@ def diagnostic():
 
 
 if __name__ == "__main__":
-    ecrire("maintenance27.csv", list(diagnostic()))
+    ecrire("conditions_heritees.csv", list(diagnostic()))

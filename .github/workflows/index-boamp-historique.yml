@@ -52,7 +52,7 @@ concurrency:
 
 jobs:
   construire:
-    if: github.repository == 'fraware/frontiere-institut-interet-public'
+    if: github.repository == 'fraware/frontiere-interet-public'
     name: Vérifier et indexer les avis officiels archivés
     runs-on: ubuntu-latest
     timeout-minutes: 15

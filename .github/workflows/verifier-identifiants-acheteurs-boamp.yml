@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   verifier:
-    if: github.repository == 'fraware/frontiere-institut-interet-public'
+    if: github.repository == 'fraware/frontiere-interet-public' && github.event_name == 'workflow_dispatch'
     name: Contrôler les identifiants sans déduire les contrats
     runs-on: ubuntu-latest
     timeout-minutes: 20

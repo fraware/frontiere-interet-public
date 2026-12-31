@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   sept-mois:
-    if: github.repository == 'fraware/frontiere-institut-interet-public'
+    if: github.repository == 'fraware/frontiere-interet-public' && github.event_name == 'workflow_dispatch'
     name: Reconstituer sept mois et dédoublonner les marchés
     runs-on: ubuntu-latest
     timeout-minutes: 35

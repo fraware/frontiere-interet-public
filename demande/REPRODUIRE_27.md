@@ -11,7 +11,7 @@ set -e
 python -m scripts.controle26
 python -m scripts.campagne27
 python -m scripts.postes27
-python -m scripts.maintenance27
+# Le recensement historique est figé. Pour le diagnostic courant, utiliser scripts.maintenance28.
 python -m scripts.archives21 > /tmp/reseaux27
 python -m scripts.rares27 /tmp/reseaux27
 python -m pytest -o addopts='' -q tests
