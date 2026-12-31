@@ -56,6 +56,11 @@ def mesurer(cache, r, *, essais_http=5):
                     stderr=subprocess.STDOUT,
                 )
 
+        # En phase isolée, ne jamais consulter le cache du compte de travail.
+        phase27 = os.environ.get("ARCHIVE_27")
+        if phase27 == "rejouer":
+            (cache / "dependances").rename(root / "npm-vierge")
+            env["npm_config_offline"] = "true"
         controle = os.environ.get("REPRISE_26") == "1"
         if controle:
             from scripts.dependances26 import verifier
@@ -81,6 +86,8 @@ def mesurer(cache, r, *, essais_http=5):
         inst = time.monotonic()
         if installation:
             raise RuntimeError(nom)
+        if phase27 == "preparer":
+            (root / "npm-vierge").rename(cache / "dependances")
         if controle:
             chaud(vide)
         compile_fin = inst
