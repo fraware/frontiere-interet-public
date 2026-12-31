@@ -1,0 +1,136 @@
+"use strict";
+// À deux études, mélanger deux lois de fiabilité qui ont les mêmes marginales.
+// Les erreurs de tirage et les livraisons restent indépendantes.
+function sequences(r, etudes, budget, partage) {
+  if (!Number.isFinite(budget) || budget<0 || !Number.isFinite(partage) ||
+      partage<0 || partage>1 || etudes.length!==5 || etudes.some(e=>
+        [e.p,e.q,e.prix,e.attente].some(x=>!Number.isFinite(x)||x<0)||e.p>1||e.q>1))
+    throw new RangeError("Paramètres invalides");
+  const signaux=r.dimensions.map(d=>[...d.filter(x=>x[1]>0),[null,1]]);
+  function canal(i,[z,m],vrai){
+    const {p,q}=etudes[i];
+    if(z===null)return [1-p,0];
+    const variation=p*(Number(z===vrai)-m);
+    return [p*m+q*variation,variation];
+  }
+  // Pour chaque signal, conserver les coûts joints aux deux extrêmes.
+  // Une stratégie fixée a alors un coût affine dans le poids de mélange.
+  function cellules(i,a,j,b){
+    const debut=[0,0,0], fin=[0,0,0];
+    const qi=etudes[i].q,qj=j<0?0:etudes[j].q;
+    const cov=Math.min(qi,qj)-qi*qj;
+    let masse=0;
+    for(const s of r.scenarios){
+      const [u,du]=canal(i,a,s.etats[i]);
+      const [v,dv]=j<0?[1,0]:canal(j,b,s.etats[j]);
+      const p=u*v, q=p+cov*du*dv;
+      if(q< -1e-12)throw Error("Probabilité négative");
+      masse+=s.poids*p;
+      for(let k=0;k<3;k++){
+        const c=s.poids*s.montants[k];
+        debut[k]+=c*p;fin[k]+=c*q;
+      }
+    }
+    return {debut,fin,masse};
+  }
+  const interpolation=(x,y,t)=>x+(y-x)*t;
+  function decision(c,t){
+    const couts=c.debut.map((v,k)=>interpolation(v,c.fin[k],t));
+    const k=couts.indexOf(Math.min(...couts));
+    return {u:c.debut[k],v:c.fin[k],k};
+  }
+  const plans=[];
+  for(let i=0;i<5;i++){
+    const e=etudes[i];
+    if(e.prix>budget)continue;
+    const branches=[];
+    for(const a of signaux[i]){
+      const seul=cellules(i,a,-1,null);
+      if(!seul.masse)continue;
+      const suites=[{j:-1,issues:[seul]}];
+      for(let j=0;j<5;j++){
+        if(j===i || e.prix+etudes[j].prix>budget)continue;
+        suites.push({j,issues:signaux[j].map(b=>cellules(i,a,j,b))});
+      }
+      branches.push({signal:a[0],masse:seul.masse,suites});
+    }
+    plans.push({i,branches});
+  }
+  function optimiser(t){
+    const actions=[{i:-1,j:-1,mode:"aucune",net:0,bas:0,haut:0,prix:0,regles:[]}];
+    for(const {i,branches} of plans){
+      const e=etudes[i];
+      // -2 choisit le second devis après observation. -1 s'arrête au premier.
+      for(const j of [-2,...branches[0].suites.map(s=>s.j).filter(k=>k===-1||k>i)]){
+        let bas=r.avant-e.prix-e.attente,haut=bas,prix=e.prix;
+        const regles=[];
+        for(const branche of branches){
+          let choix;
+          for(const suite of branche.suites){
+            if(j!==-2 && j!==suite.j)continue;
+            const f=etudes[suite.j];
+            const cout=f?f.prix+(j===-2?f.attente:Math.max(0,f.attente-e.attente)):0;
+            let u=cout*branche.masse,v=u;
+            const decisions=[];
+            for(const issue of suite.issues){
+              const d=decision(issue,t);
+              u+=d.u;v+=d.v;decisions.push(d.k);
+            }
+            const total=interpolation(u,v,t);
+            if(!choix || total<choix.total)
+              choix={u,v,total,suivante:suite.j,decisions};
+          }
+          bas-=choix.u;haut-=choix.v;
+          prix+=branche.masse*(etudes[choix.suivante]?.prix||0);
+          regles.push({signal:branche.signal,probabilite:branche.masse,
+            suivante:choix.suivante,decisions:choix.decisions});
+        }
+        actions.push({i,j,mode:j===-2?"successif":j===-1?"isolé":"parallèle",
+          bas,haut,net:interpolation(bas,haut,t),prix,regles});
+      }
+    }
+    return actions.sort((a,b)=>b.net-a.net||
+      a.prix-b.prix||a.regles.length-b.regles.length||Number(a.j===-2)-Number(b.j===-2));
+  }
+  const classement=optimiser(partage);
+  const a=optimiser(0)[0],b=optimiser(1)[0],p=classement[0];
+  return {classement,independant:a,commun:b,plancher:Math.min(p.bas,p.haut),
+    regret:Math.max(0,a.net-p.bas,b.net-p.haut),signaux};
+}
+if(typeof module!=="undefined")module.exports=sequences;
+if(typeof document!=="undefined"){
+  const f=document.getElementById("choix"),zone=document.getElementById("sequence");
+  const noms=["Prix du contrat","Équipe et maintien","Transition","Prestation résiduelle","Retard et risque"];
+  const euros=x=>x.toLocaleString("fr-FR",{style:"currency",currency:"EUR"});
+  const titre=x=>x.i<0?"Aucune étude":noms[x.i]+(x.j===-2?" en premier":x.j<0?" seule":" et "+noms[x.j]+" en parallèle");
+  const ligne=(tag,s)=>{const a=document.createElement(tag);a.textContent=s;zone.append(a)};
+  const valeur=(z,i)=>z===null?"Non livrée":i===4?["Normal","Dégradé"][z]:["Bas","Central","Haut"][z+1];
+  const options=["contrat","équipe interne","solution mixte"];
+  function afficher(){
+    zone.replaceChildren();
+    if(!f.checkValidity())return;
+    const lire=id=>Object.fromEntries(Array.from(document.getElementById(id).elements,x=>[x.name,x.valueAsNumber]));
+    const r=valeurInformation(lire("base"),[lire("interne"),lire("mixte")],{...lire("plage"),...lire("information")},calcul);
+    const p=lire("budget26"),t=f.elements.partage.valueAsNumber/100;
+    const e=noms.map((_,i)=>({prix:p["prix"+i],attente:p["attente"+i],p:p["livraison"+i]/100,q:p["qualite"+i]/100}));
+    const s=sequences(r,e,p.budget,t),a=s.classement[0];
+    ligne("h2","Décider en deux étapes au maximum");
+    ligne("strong",titre(a)+" · gain net attendu "+euros(a.net));
+    ligne("p","Commandes moyennes "+euros(a.prix)+". Le budget de "+euros(p.budget)+" est respecté pour chaque suite possible.");
+    ligne("p","En conservant toutes les décisions de ce plan, son gain attendu minimal vaut "+euros(s.plancher)+". Écart maximal au meilleur choix adapté au degré de dépendance "+euros(s.regret)+".");
+    if(s.plancher<-.005)ligne("strong","Ce plan risque de coûter plus cher que la décision sans étude.");
+    for(const [nom,x] of [["Fiabilités indépendantes",s.independant],["Fiabilité liée à un facteur commun",s.commun]])
+      ligne("p",nom+" · "+titre(x)+" · "+euros(x.net));
+    if(a.i<0)return;
+    ligne("h3",a.j>=0?"Décision selon les deux résultats":"Après le premier résultat");
+    for(const b of a.regles){
+      const j=b.suivante;
+      const debut=valeur(b.signal,a.i)+" ("+(100*b.probabilite).toFixed(1)+" %) — ";
+      ligne("p",debut+(j<0?"arrêter les études et retenir "+options[b.decisions[0]]:
+        (a.j===-2?"commander ":"consulter ")+noms[j]+". "+s.signaux[j].flatMap(([z],k)=>
+        (z===null?e[j].p===1:e[j].p===0)?[]:[valeur(z,j)+" → "+options[b.decisions[k]]]).join(" · ")));
+    }
+  }
+  f.addEventListener("input",afficher);f.addEventListener("change",afficher);
+  f.addEventListener("reset",()=>setTimeout(afficher,0));afficher();
+}

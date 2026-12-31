@@ -103,3 +103,31 @@ jobs:
             ${{ runner.temp }}/revisions-qualifications.md
           if-no-files-found: warn
           retention-days: 30
+
+  irve27:
+    if: github.repository == 'fraware/frontiere-interet-public'
+    name: Vérifier les six dernières heures de la campagne
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Vérifier la période de campagne
+        id: periode
+        run: |
+          if [ "$(date -u +%s)" -lt "$(date -ud '2027-01-30 01:00' +%s)" ]; then echo "active=oui" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        if: steps.periode.outputs.active == 'oui'
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            demande
+      - uses: actions/checkout@v4
+        if: steps.periode.outputs.active == 'oui'
+        with:
+          ref: observatoire/irve-30j-20261230
+          path: donnees-horaires
+          persist-credentials: false
+          sparse-checkout: mesures/irve
+      - name: Signaler une absence, une erreur ou une incohérence
+        if: steps.periode.outputs.active == 'oui'
+        run: python3 -m scripts.campagne27 donnees-horaires/mesures/irve

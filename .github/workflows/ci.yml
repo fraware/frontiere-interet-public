@@ -64,6 +64,13 @@ jobs:
       - name: Exécuter les tests
         run: pytest
 
+      - name: Vérifier le registre et les décisions économiques
+        run: |
+          python -m scripts.controle26
+          for controle in hybride22 preuves23 information24 etudes25 portefeuille26 sequence27; do
+            node "tests/$controle.cjs"
+          done
+
 
 
   recrutements_integraux:
