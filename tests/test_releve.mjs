@@ -55,7 +55,16 @@ test("Lecture commune sur les six pages, au clavier et sur petit écran", async 
   const p = await b.newPage({ offline: true });
   for (const nom of ["index", "releve", "suivi", "trajectoires", "atlas", "recherche-etendue"]) {
     await p.goto(pathToFileURL("site_frontiere/" + nom + ".html").href);
-    assert.equal(await p.locator(".sommaire a").count(), 6);
+    const origine = "https://frontiere-observatoire-public.onrender.com/";
+    const liens = await p.locator(".sommaire a").evaluateAll(
+      items => items.map(a => a.getAttribute("href"))
+    );
+    const attendus = ["./", "./releve.html", "./suivi.html", "./trajectoires.html",
+      "./atlas.html", "./recherche-etendue.html"];
+    if (nom === "index") {
+      attendus.splice(5, 0, "https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/");
+    }
+    assert.deepEqual(liens.map(lien => lien.replace(origine, "./")), attendus, nom);
     assert.equal(await p.locator('.sommaire [aria-current="page"]').count(), 1);
     for (const width of [360, 1280]) {
       await p.setViewportSize({ width, height: 800 });

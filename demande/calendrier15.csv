@@ -1,0 +1,102 @@
+id;lot;acheteur;secteur;classe;borne_initiale;calcul;revue;resultats;evenements;titulaires;controle
+25-35363;LOT-0001;SDEC Energie;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;25-86345;;STURNO | TEIM;contrôler notification et reconductions
+25-35363;LOT-0002;SDEC Energie;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;25-86345;;STURNO | TEIM;contrôler notification et reconductions
+25-35363;LOT-0003;SDEC Energie;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;25-86345;;GARCZYNSKI TRAPLOIR FORLUX;contrôler notification et reconductions
+25-35363;LOT-0004;SDEC Energie;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;25-86345;;GARCZYNSKI TRAPLOIR FORLUX;contrôler notification et reconductions
+25-35363;LOT-0005;SDEC Energie;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;25-86345;;GARCZYNSKI TRAPLOIR FORLUX;contrôler notification et reconductions
+25-35363;LOT-0006;SDEC Energie;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;25-86345;;RESEAUX ENVIRONNEMENT | SPIE CITYNETWORKS;contrôler notification et reconductions
+25-35363;LOT-0007;SDEC Energie;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;25-86345;;RESEAUX ENVIRONNEMENT | SPIE CITYNETWORKS;contrôler notification et reconductions
+25-35363;LOT-0008;SDEC Energie;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;25-86345;;RESEAUX ENVIRONNEMENT | SPIE CITYNETWORKS;contrôler notification et reconductions
+25-35363;LOT-0009;SDEC Energie;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;25-86345;;STURNO | TEIM;contrôler notification et reconductions
+25-35363;LOT-0010;SDEC Energie;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;25-86345;;GARCZYNSKI TRAPLOIR FORLUX;contrôler notification et reconductions
+25-35363;LOT-0011;SDEC Energie;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;25-86345;;SATO | SORAPEL;contrôler notification et reconductions
+25-35363;LOT-0012;SDEC Energie;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;25-86345;;STURNO | TEIM;contrôler notification et reconductions
+25-77546;LOT-0000;DEPARTEMENT DU GERS;Recharge;mixte;2027-01-01;début prévu + durée;2026-07-01;26-7645;;TOTAL MARKETING FRANCE;vérifier le périmètre
+25-89922;LOT-0001;MAIRIE DE MONTEREAU-FAULT-YONNE;Recharge;signal;2027-01-01;début prévu + durée;2026-07-01;;;;vérifier le résultat
+26-41340;LOT-0002;ADVIVO;Télérelève;signal;2027-01-04;fin publiée;2026-07-04;26-78877;;OCEA SMART BUILDING;contrôler notification et reconductions
+26-66032;LOT-0001;Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE);Recharge;signal;2027-01-19;début prévu + durée;2026-07-19;26-104456;;;sans attribution, rechercher une relance
+26-66032;LOT-0002;Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE);Recharge;signal;2027-01-19;début prévu + durée;2026-07-19;26-104456;;IMING SERVICES;contrôler notification et reconductions
+26-66032;LOT-0003;Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE);Recharge;signal;2027-01-19;début prévu + durée;2026-07-19;26-104456;;IMING SERVICES;contrôler notification et reconductions
+26-66032;LOT-0004;Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE);Recharge;signal;2027-01-19;début prévu + durée;2026-07-19;26-104456;;LAWATT;contrôler notification et reconductions
+26-66032;LOT-0005;Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE);Recharge;signal;2027-01-19;début prévu + durée;2026-07-19;26-104456;;IMING SERVICES;contrôler notification et reconductions
+26-66032;LOT-0006;Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE);Recharge;signal;2027-01-19;début prévu + durée;2026-07-19;26-104456;;LAWATT;contrôler notification et reconductions
+26-66032;LOT-0007;Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE);Recharge;signal;2027-01-19;début prévu + durée;2026-07-19;26-104456;;LAWATT;contrôler notification et reconductions
+26-66032;LOT-0008;Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE);Recharge;signal;2027-01-19;début prévu + durée;2026-07-19;26-104456;;SCE;contrôler notification et reconductions
+26-66032;LOT-0009;Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE);Recharge;signal;2027-01-19;début prévu + durée;2026-07-19;26-104456;;SCE;contrôler notification et reconductions
+26-66032;LOT-0010;Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE);Recharge;signal;2027-01-19;début prévu + durée;2026-07-19;26-104456;;IMING SERVICES;contrôler notification et reconductions
+26-66032;LOT-0011;Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE);Recharge;signal;2027-01-19;début prévu + durée;2026-07-19;26-104456;;IMING SERVICES;contrôler notification et reconductions
+24-134141;LOT-0000;Département des Hauts-de-Seine;Recharge;signal;2027-01-31;fin publiée;2026-07-31;;;;vérifier le résultat
+25-124204;LOT-0001;SDEC Energie;Recharge;signal;2027-02-09;début prévu + durée;2026-08-09;26-19514;;SGA INDUSTRIES;contrôler notification et reconductions
+25-124204;LOT-0002;SDEC Energie;Recharge;signal;2027-02-09;début prévu + durée;2026-08-09;26-19514;;SGA INDUSTRIES;contrôler notification et reconductions
+25-124204;LOT-0003;SDEC Energie;Recharge;signal;2027-02-09;début prévu + durée;2026-08-09;26-19514;;SGA INDUSTRIES;contrôler notification et reconductions
+25-118641;LOT-0000;Orléans Métropole;Recharge;signal;2027-03-17;début prévu + durée;2026-09-17;26-11431;;GPT CENTRE ELECTRIQUE ENTREPRISE/COGELUM IDF;contrôler notification et reconductions
+25-103644;LOT-0001;Conseil Départemental de la Meuse;Recharge;mixte;2027-03-31;fin publiée;2026-09-30;26-32767;;DKV EURO SERVICE GmbH + Co. KG | GREENWAY | GROUPEMENT FLEET PRO / LA COMPAGNIE DES CARTES CARBURANT | TOTAL ENERGIES MARKETING FRANCE;vérifier le périmètre
+26-15668;LOT-0000;CENTRE HOSPITALIER MONTPERRIN;Santé;signal;2027-04-01;début prévu + durée;2026-10-01;;26-26205;;relire les rectificatifs ou annulations
+25-133712;LOT-0000;Mairie de Cannes;Recharge;signal;2027-04-13;début prévu + durée;2026-10-13;26-47864;;reev;contrôler notification et reconductions
+26-5794;LOT-0000;Bordeaux Métropole;Recharge;signal;2027-04-13;fin publiée;2026-10-13;26-33157;;CEPECA;contrôler notification et reconductions
+26-13982;LOT-0001;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-13982;LOT-0002;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-13982;LOT-0003;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-13982;LOT-0004;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-13982;LOT-0005;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-13982;LOT-0006;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-21928;LOT-0001;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-21928;LOT-0002;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-21928;LOT-0003;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-21928;LOT-0004;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-21928;LOT-0005;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-21928;LOT-0006;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-30148;LOT-0001;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-30148;LOT-0002;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-30148;LOT-0003;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-30148;LOT-0004;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-30148;LOT-0005;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+26-30148;LOT-0006;GIP RESAH;IA;signal;2027-05-01;fin publiée;2026-11-01;;;;vérifier le résultat
+25-140666;LOT-0001;Conseil départemental du Gard;Recharge;mixte;2027-06-08;fin publiée;2026-12-08;26-51933;;LA COMPAGNIE DES CARTES CARBURANT S.A.S | TOTAL ENERGIES MARKETING FRANCE S.A.S;vérifier le périmètre
+25-140666;LOT-0002;Conseil départemental du Gard;Recharge;mixte;2027-06-08;fin publiée;2026-12-08;26-51933;;GREENWAY S.A.S | Groupement : FLEET PRO S.A.S./LA COMPAGNIE DES CARTES DE CARBURANT S.A.S | TOTAL ENERGIES MARKETING FRANCE S.A.S;vérifier le périmètre
+25-140666;LOT-0003;Conseil départemental du Gard;Recharge;mixte;2027-06-08;fin publiée;2026-12-08;26-51933;;GREENWAY S.A.S | Groupement FLEET PRO S.A.S./LA COMPAGNIE DES CARTES DE CARBURANT S.A.S | TOTAL ENERGIES MARKETING FRANCE S.A.S;vérifier le périmètre
+26-36495;LOT-0000;CNFPT - Direction de l'achat public;IA;signal;2027-07-24;début prévu + durée;2027-01-24;;;;vérifier le résultat
+25-123685;LOT-0001;GIP ATLANPOLE (44);IA;signal;2027-07-30;fin publiée;2027-01-30;;;;vérifier le résultat
+26-26375;LOT-0001;Département de l'Isère;Recharge;mixte;2027-07-31;début prévu + durée;2027-01-31;26-107084;;;vérifier le périmètre
+26-26375;LOT-0002;Département de l'Isère;Recharge;mixte;2027-07-31;début prévu + durée;2027-01-31;26-107084;;IMPACT;vérifier le périmètre
+26-26375;LOT-0003;Département de l'Isère;Recharge;mixte;2027-07-31;début prévu + durée;2027-01-31;26-107084;;TOTAL MARKETING FRANCE;vérifier le périmètre
+26-44072;LOT-0000;Centre Hospitalier Intercommunal de Toulon la Seyne sur Mer;Santé;signal;2027-09-15;début prévu + durée;2027-03-15;26-108606;;AVENIR BATIMENT MODULAIRE;contrôler notification et reconductions
+24-145493;LOT-0000;SYTRAL Mobilités - TRANSPORT;Géomatique;signal;2027-09-20;début prévu + durée;2027-03-20;;;;vérifier le résultat
+26-53745;LOT-0001;Syndicat intercommunal des technologies de l'information pour les villes;IA;signal;2027-10-01;début prévu + durée;2027-04-01;26-109580;;;sans attribution, rechercher une relance
+26-53745;LOT-0002;Syndicat intercommunal des technologies de l'information pour les villes;IA;signal;2027-10-01;début prévu + durée;2027-04-01;26-109580;;HIMYDATA;contrôler notification et reconductions
+26-72088;LOT-0001;Commune de Miramas;Recharge;mixte;2027-10-01;début prévu + durée;2027-04-01;;;;vérifier le périmètre
+26-72088;LOT-0002;Commune de Miramas;Recharge;mixte;2027-10-01;début prévu + durée;2027-04-01;;;;vérifier le périmètre
+26-72088;LOT-0003;Commune de Miramas;Recharge;mixte;2027-10-01;début prévu + durée;2027-04-01;;;;vérifier le périmètre
+26-72088;LOT-0004;Commune de Miramas;Recharge;mixte;2027-10-01;début prévu + durée;2027-04-01;;;;vérifier le périmètre
+26-80362;LOT-0000;Commune Les Belleville;Recharge;signal;2027-10-19;début prévu + durée;2027-04-19;26-120518;;ENTREPRISE BRONNAZ;contrôler notification et reconductions
+24-88988;LOT-0001;Ville d'Hazebrouck (59);Recharge;signal;2027-11-30;fin publiée;2027-05-30;;;;vérifier le résultat
+24-88988;LOT-0002;Ville d'Hazebrouck (59);Recharge;signal;2027-11-30;fin publiée;2027-05-30;;;;vérifier le résultat
+26-64694;LOT-0001;CNFPT - Direction de l'achat public;IA;connexe;2027-12-01;début prévu + durée;2027-06-01;;;;vérifier le périmètre
+26-64694;LOT-0002;CNFPT - Direction de l'achat public;IA;connexe;2027-12-01;début prévu + durée;2027-06-01;;;;vérifier le périmètre
+26-64694;LOT-0003;CNFPT - Direction de l'achat public;IA;connexe;2027-12-01;début prévu + durée;2027-06-01;;;;vérifier le périmètre
+25-94375;LOT-0001;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0002;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0003;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0004;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0005;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0006;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0007;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0008;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0009;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0010;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0011;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0012;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0013;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0014;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0015;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0016;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0017;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0018;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0019;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0020;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0021;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0022;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0023;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0024;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0025;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat
+25-94375;LOT-0026;CHD VENDEE - Etablissement support du GHT Vendée;Santé;signal;2027-12-31;fin publiée;2027-06-30;;;;vérifier le résultat

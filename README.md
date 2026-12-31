@@ -2,7 +2,47 @@
 
 Capacités scientifiques et techniques des administrations françaises
 
-[Observatoire](https://frontiere-observatoire-public.onrender.com/) · [Atlas hors ligne](atlas/README.md) · [Guide de lecture](docs/README.md) · [Reproduire les résultats](docs/REPRODUCTIBILITE.md) · [Contribuer](CONTRIBUTING.md)
+[Décider quelles études commander](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/arbitrage27.html) · [Étude du cycle 27](demande/ETUDE_27.md) · [Sources et reproduction](demande/REPRODUIRE_27.md)
+
+Une collectivité envisage de reprendre une activité confiée à un prestataire. Quelle information mérite d’être achetée avant de choisir ? Le comparateur permet de commander une première étude, puis de décider selon son résultat si une seconde vaut son prix.
+
+| Besoin | Point d’entrée |
+|---|---|
+| Comparer deux marchés | [Examiner les cinq critères de continuité](demande/convergences27.csv) |
+| Préparer une veille commerciale | [Consulter les 113 fenêtres de 2027 et leurs limites](demande/PROTOCOLE_26.md) |
+| Vérifier un paiement public | [Consulter les rapprochements d’Austin](demande/austin27.csv) et de [Chicago](demande/chicago27.csv) |
+| Examiner les résultats de recherche | [Comparer huit méthodes de prévision](demande/scores27.csv) et [reproduire les calculs](demande/REPRODUIRE_27.md) |
+
+<details>
+<summary>Instruments et études des cycles 16 à 26</summary>
+
+[Choisir les études à financer](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/arbitrage26.html) · [Cycle 26 — Disponibilité, récurrences et prévisions 2027](demande/ETUDE_26.md) · [Reproduire](demande/REPRODUIRE_26.md)
+
+[Évaluer une étude avant de la financer](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/arbitrage25.html) · [Cycle 25 — Interruptions, marchés et valeur de l’information](demande/ETUDE_25.md) · [Reproduire](demande/REPRODUIRE_25.md)
+
+[Comparer les options et la valeur d’une étude](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/arbitrage24.html) · [Cycle 24 — Prévisions, exécution et disponibilité](demande/ETUDE_24.md) · [Reproduire les résultats](demande/REPRODUIRE_24.md)
+
+[Comparer les options et leurs preuves](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/arbitrage23.html) · [Cycle 23 — Couverture des consultations, alertes et continuité de service](demande/ETUDE_23.md)
+
+[Comparer trois organisations](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/hybride22.html) · [Cycle 22 — Paiements, attributions, prévisions et disponibilité](demande/ETUDE_22.md)
+
+[Choisir le destinataire de la note](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison21.html) · [Prévisions, acheteurs et disponibilité des équipements](demande/ETUDE_21.md)
+
+[Générer une note d’arbitrage](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison20.html) · [Paiements, reprise et coût du risque](demande/ETUDE_20.md)
+
+[Comparer et exporter un dossier de décision](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison19.html) · [Reconductions, coûts et continuité technique](demande/ETUDE_19.md)
+
+[Simulateur du cycle 18](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/comparaison18.html) · [Paiements, comparaisons et limites des prévisions](demande/ETUDE_18.md)
+
+[Historiques par acheteur et titulaire](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/fiches17.html) · [Simuler les coûts](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/couts.html) · [Résultats du cycle 17](demande/ETUDE_17.md)
+
+[Explorer les lots](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/lots16.html) · [Continuité des titulaires, prix et échéances](demande/ETUDE_16.md)
+
+</details>
+
+[Observatoire](https://frontiere-observatoire-public.onrender.com/) · [Achats et échéances](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/) · [API v2](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v2/index.json) · [Atlas hors ligne](atlas/README.md) · [Guide de lecture](docs/README.md) · [Reproduire les résultats](docs/REPRODUCTIBILITE.md) · [Contribuer](CONTRIBUTING.md)
+
+[Ma veille](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/veille.html) · [Titulaire et suites par lot](demande/ETUDE_15.md) · [Vérifier les prix de vingt paires](demande/ETUDE_14.md) · [Base SQLite](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v4/frontiere.sqlite) · [Catalogue v4](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v4/index.json) · [Données v3](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/v3/index.json) · [Méthode](demande/ETUDE_13.md)
 
 ## Qui sait encore faire ?
 

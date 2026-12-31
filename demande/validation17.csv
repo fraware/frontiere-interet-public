@@ -1,0 +1,7 @@
+seuil;modele;effectif;observes;attendus;brier
+0.4;reference;226;5;9.08;0.0219604
+0.4;probabilite;226;5;7.575;0.0231006
+0.6;reference;226;3;6.054;0.0132807
+0.6;probabilite;226;3;5.403;0.0133654
+0.8;reference;226;2;4.036;0.0088524
+0.8;probabilite;226;2;3.787;0.0095854

@@ -1,0 +1,29 @@
+id;date;piece;initial;portee;repere;constat
+FAC-A;2011-03;P02;FAC02;meme;Calendrier p. 43;Début des formations à UNIDIS.
+FAC-B;2011-07-01;P02;FAC03;meme;Calendrier p. 43, note sur le périmètre;Mise en service rive gauche du système incluant la facturation.
+TEL-A;2010-01-01;P04;TEL01;partiel;§ 4.1 et 4.1.2;Reprise de la distribution. Le contrôle décrit la dépendance des équipements hérités, sans dater un essai.
+TEL-B;2024-12-20;R02;-;autre;§ 6.1.2, marché 2023a0225;Conclusion du marché de connectivité avec SUEZ Smart Solutions. La réalisation de la réversibilité reste inconnue.
+PAY-A;2021;R01;-;autre;Tableau 3, données de la régie;Délai moyen de paiement des fournisseurs de 25 jours.
+PAY-B;2022;R01;-;autre;Tableau 3 et paragraphe précédent;Délai de 36 jours, année de transfert de la validation aux directions métiers.
+MPE-A;2014-05-07;R03;MPE01;meme;Magazine de juin, décision du 7 mai;Vote du principe de retour en régie pour la distribution.
+MPE-B;2016-01-01;R04;MPE03;partiel;Informations générales, mode de gestion;Gestion en régie sur treize communes. Aucune mesure du transfert des personnels.
+MAS-A;2021-12;R05;MAS01;meme;Rappel de la délibération M2021-612 du 14 décembre;Modification des statuts pour étendre les missions de la régie.
+MAS-B;2023-01-01;R06;MAS03;partiel;Introduction sur les 31 communes;Extension métropolitaine à l’assainissement. Date et périmètre à rapprocher du champ SISPEA R21.
+MUS-A;2022;R07;MUS02;meme;Rendre le service de l’eau plus proche des usagers;Satisfaction générale déclarée de 94 %.
+MUS-B;2024;R08;MUS03;meme;§ 6-3, enquête LATITUDE;Satisfaction déclarée de 96 %, sur 522 abonnés interrogés. Le traitement des demandes écrites reste à isoler.
+CAS-A;2009-02;R09;-;autre;Implantation à Bordeaux;Implantation de Cassiopée au tribunal de Bordeaux.
+CAS-B;2012-05;R10;-;autre;Réponse ministérielle, implantation en mai;Implantation dans 158 tribunaux de grande instance. Périmètre national différent du premier site.
+LOU-A;2011-10;R11;-;autre;Bascule de l’armée de terre;Mise en fonction après neuf mois de paie en double.
+LOU-B;2021-02-08;P54;LOU03;meme;Actu Défense, déplacement à Rambouillet;Annonce ministérielle de la fin de Louvois et de la mise en œuvre de Source Solde.
+ONP-A;2009-10;R12;-;autre;Construction du SI Paye;Début de construction du logiciel, distinct de la création de l’opérateur.
+ONP-B;2014-03-10;P53;ONP02;meme;PDF 26, précédent de l’ONP;Arrêt du volet SI-Paye. R12 confirme le mois, non le jour.
+PAS-A;2018-09;R13;-;autre;Bilan au 3 septembre, phase de tests;Tests en cours et procédures de correction élaborées. Date du bilan, non du début des tests.
+PAS-B;2019-01-01;R14;PAS02;meme;Rapport annuel, PDF 29;Entrée en vigueur du prélèvement à la source.
+PNJ-A;2016;R15;PNJ02;partiel;Réponse, maintenance du 4 au 5 mars;Interruption de l’accès utilisateur pendant une maintenance. Selon le ministère les interceptions en cours ont continué.
+PNJ-B;2024;P70;PNJ04;meme;Bilan de la PNIJ;Plus de 3,5 millions de prestations déclarées. Ce chiffre ne renseigne pas sur la disponibilité.
+SRH-A;2007;R16;SRH01;meme;§ 8, abandon du projet SIRHEN;Lancement du programme.
+SRH-B;2018-07;R17;SRH02;partiel;Programme 214, décision du ministre;Arrêt sous sa forme d’alors. La rotation des dirigeants reste à vérifier séparément.
+AVI-A;2006;R18;AVI01;meme;III.4.1, ligne Météo France;Délivrance du certificat pour les services météorologiques à la navigation aérienne.
+AVI-B;2016;R18;AVI02;meme;III.4.1, ligne Météo France;Renouvellement du certificat.
+CAL-A;2019;R19;CAL01;meme;Programme 159, dotation complémentaire 2019–2022;Début de la période budgétaire de financement dédié. Les décaissements ne sont pas établis.
+CAL-B;2021-02;R20;CAL02;meme;Chronologie de février et section sur la puissance de calcul;Bascule opérationnelle vers Belenos et Taranis.

@@ -1,0 +1,55 @@
+id;type;url;instant;code;destination;titre;empreinte;constat
+estime.formation;site;https://candidat.francetravail.fr/portail-simulateurs/accueil-formation;2026-12-30T17:16:57.585748+00:00;200;https://candidat.francetravail.fr/portail-simulateurs/accueil-formation;Simulation chômage et aide formation | Guide des simulateurs | France Travail;6baa4d0d7c9ae146484acc28eae5580961de4a2e1be0c4784def3b2bdaa29731;réponse 200 avec titre
+estime.formation;stats;https://candidat.francetravail.fr/simulation-ressources-formation/stats;2026-12-30T17:16:57.479119+00:00;200;https://candidat.francetravail.fr/simulation-ressources-formation/stats;Simulateur formation;d30d9543beff038ec900fe7d0291d8d91dc6cc3f2eb7acc38b03f8cf6f323c1b;réponse 200 avec titre
+oilhi;site;https://www.oilhi.beta.gouv.fr/;2026-12-30T17:17:04.627368+00:00;200;https://oilhi.beta.gouv.fr/;Agissez efficacement face au mal logement dans votre commune — OILHI;c3e7bfc9315acf69066d14f327375dfc9c81ff8d6de3d7cfc5c282f9d6076f36;réponse 200 avec titre
+oilhi;stats;https://statsoilhi.glide.page/;2026-12-30T17:16:57.755138+00:00;404;https://statsoilhi.glide.page/;;0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5;réponse hors succès
+plateforme.rome.4-0;site;;;;;;;adresse absente
+plateforme.rome.4-0;stats;;;;;;;adresse absente
+eimis;site;;;;;;;adresse absente
+eimis;stats;;;;;;;adresse absente
+gpl-connect;site;;;;;;;adresse absente
+gpl-connect;stats;;;;;;;adresse absente
+economes.de.flux.a.disposition;site;https://depannemarenov.beta.gouv.fr;2026-12-30T17:17:00.907919+00:00;503;https://depannemarenov.beta.gouv.fr/;;33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909;réponse hors succès
+economes.de.flux.a.disposition;stats;;;;;;;adresse absente
+reglementations.en.foret;site;https://foreg.beta.gouv.fr/;2026-12-30T17:17:02.325534+00:00;200;https://foreg.beta.gouv.fr/;Foreg;34be057dca9c2740fb20b00034fb8754812ab51ba782c82fc17da514f9533d59;réponse 200 avec titre
+reglementations.en.foret;stats;;;;;;;adresse absente
+investigation.d.un.pole.de.competences.numerique;site;;;;;;;adresse absente
+investigation.d.un.pole.de.competences.numerique;stats;;;;;;;adresse absente
+données-et-territoires;site;https://donnees.incubateur.anct.gouv.fr;2026-12-30T17:17:02.413115+00:00;200;https://donnees.incubateur.anct.gouv.fr/;Données et Territoires;06e9b278705e05a48650944f5ca7b9c9d2124e449d51c231b1eb5384fbbdce9b;réponse 200 avec titre
+données-et-territoires;stats;https://donnees.incubateur.anct.gouv.fr/stats;2026-12-30T17:17:02.720719+00:00;200;https://donnees.incubateur.anct.gouv.fr/stats/;Données et Territoires;1e9dfc0a376adddf225fee3192f8f55e8d35ec7fb619e4bdc923a501b25f3ec5;réponse 200 avec titre
+services-web-anct;site;https://anct.gouv.fr/;2026-12-30T17:17:06.206308+00:00;200;https://anct.gouv.fr/;ANCT - Agence Nationale de la Cohésion des Territoires;2d92a1c4fede5a2bfb9fe4d348821662149ea6dc9437690df0d32b184b681dea;réponse 200 avec titre
+services-web-anct;stats;https://anct.gouv.fr/statistiques;2026-12-30T17:17:06.161810+00:00;200;https://anct.gouv.fr/statistiques;Statistiques du site | ANCT - Agence Nationale de la Cohésion des Territoires;c8cb3cd49b55022cb24e4b7bb3d864d4b4f1a55b701630e5fd3c49a98b3e6a93;réponse 200 avec titre
+nata;site;https://nata.fabrique.social.gouv.fr/;2026-12-30T17:17:07.305126+00:00;503;https://nata.fabrique.social.gouv.fr/;;33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909;réponse hors succès
+nata;stats;;;;;;;adresse absente
+generateur.de.contrat.d.apprentissage;site;https://contrat.apprentissage.beta.gouv.fr/;2026-12-30T17:17:12.358073+00:00;200;https://www.service-public.gouv.fr/particuliers/vosdroits/R1319;Établir un contrat d'apprentissage | Service Public;9214b604be5f61664a5c580866618d74fa560bbb7ccd67029736300870b12c6e;réponse 200 avec titre
+generateur.de.contrat.d.apprentissage;stats;https://contrat.apprentissage.beta.gouv.fr/stats;2026-12-30T17:17:12.467215+00:00;200;https://www.service-public.gouv.fr/particuliers/vosdroits/R1319;Établir un contrat d'apprentissage | Service Public;6a35b22c4788e4ce9d0ebaaf293cebf8ecaa000e310800fd39b034ea05ad9d6f;réponse 200 avec titre
+vues-immersives-libres;site;https://panoramax.fr/;2026-12-30T17:17:10.177556+00:00;200;https://panoramax.fr/;Panoramax - L’alternative libre pour photo-cartographier les territoires;daa21ff1b5cba55e03c7b5bbaf7738efae13ff59bfe7376dbab77e1ccb6972c5;réponse 200 avec titre
+vues-immersives-libres;stats;https://panoramax.fr/stats;2026-12-30T17:17:10.230429+00:00;200;https://panoramax.fr/stats;Panoramax - L’alternative libre pour photo-cartographier les territoires;daa21ff1b5cba55e03c7b5bbaf7738efae13ff59bfe7376dbab77e1ccb6972c5;réponse 200 avec titre
+emile;site;https://www.programme-emile.org/;2026-12-30T17:17:14.815148+00:00;200;https://www.programme-emile.org/;Accueil - Programme EMILE;e1562648eaf194965077258a67828ae7bc0cec846b21cdf092f2bdcd2a6e7dec;réponse 200 avec titre
+emile;stats;;;;;;;adresse absente
+boite.aux.lettres;site;;;;;;;adresse absente
+boite.aux.lettres;stats;;;;;;;adresse absente
+compte.ressources;site;;;;;;;adresse absente
+compte.ressources;stats;;;;;;;adresse absente
+data.etat;site;https://www.dataregion.interieur.gouv.fr/;2026-12-30T17:17:13.714673+00:00;200;https://www.dataregion.interieur.gouv.fr/;Data-État — Data-État;bf4f6b1e5bf5424eed5659796ae1f920d84dc8f9962854a489e9c9a67c63452b;réponse 200 avec titre
+data.etat;stats;https://superset.dataregion.fr/superset/dashboard/3d080144-845a-4a34-a072-cb470db23fe7/;2026-12-30T17:17:20.542612+00:00;503;https://superset.dataregion.fr/superset/dashboard/3d080144-845a-4a34-a072-cb470db23fe7/;;2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6;réponse hors succès
+promotion-de-profil-acceleree;site;;;;;;;adresse absente
+promotion-de-profil-acceleree;stats;;;;;;;adresse absente
+opi-cloud;site;;;;;;;adresse absente
+opi-cloud;stats;;;;;;;adresse absente
+re-ac-t;site;https://react.beta.gouv.fr;2026-12-30T17:17:16.320287+00:00;503;https://react.beta.gouv.fr/;;33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909;réponse hors succès
+re-ac-t;stats;;;;;;;adresse absente
+suite-numerique;site;https://lasuite.numerique.gouv.fr/;2026-12-30T17:17:17.965551+00:00;200;https://lasuite.numerique.gouv.fr/;LaSuite;2358ccc81752238bdd66fca7c3d8353e278f26a64b3de20ce0330936386e7fdc;réponse 200 avec titre
+suite-numerique;stats;https://superset.beta.numerique.gouv.fr/superset/dashboard/lasuite/;2026-12-30T17:17:19.600288+00:00;404;https://superset.beta.numerique.gouv.fr/superset/dashboard/lasuite/;;e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855;réponse hors succès
+cas.par.4;site;;;;;;;adresse absente
+cas.par.4;stats;;;;;;;adresse absente
+bpco;site;https://bpcomieux.fabrique.social.gouv.fr/;2026-12-30T17:17:19.544517+00:00;503;https://bpcomieux.fabrique.social.gouv.fr/;;33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909;réponse hors succès
+bpco;stats;;;;;;;adresse absente
+faritas;site;https://faritas.beta.gouv.fr/;2026-12-30T17:17:21.961517+00:00;200;https://faritas.beta.gouv.fr/;FARITAS — FARITAS;4138310a0efae26faf16fefc2ba0918b84e9a5588f45591920a06be1b96099e2;réponse 200 avec titre
+faritas;stats;https://beta.gouv.fr/startups/faritas.html;2026-12-30T17:17:23.438006+00:00;200;https://beta.gouv.fr/startups/faritas.html;FARITAS — beta.gouv.fr;6f80d25d450faced239b27a1fa970fcdfb734a3ad3142d7d1024fbae108e5989;réponse 200 avec titre
+m-ir-ai;site;https://mirai.interieur.gouv.fr;2026-12-30T17:17:24.952510+00:00;503;https://mirai.interieur.gouv.fr/;;33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909;réponse hors succès
+m-ir-ai;stats;;;;;;;adresse absente
+mentorat;site;;;;;;;adresse absente
+mentorat;stats;;;;;;;adresse absente
+deveco;site;https://deveco.incubateur.anct.gouv.fr;2026-12-30T17:17:24.285910+00:00;200;https://deveco.incubateur.anct.gouv.fr/;Accueil - Deveco;77c09fd04cfc97b572d7b2edb4850b56b4706048074bdbd075431b96dad6e387;réponse 200 avec titre
+deveco;stats;https://deveco.incubateur.anct.gouv.fr/stats;2026-12-30T17:17:24.287215+00:00;200;https://deveco.incubateur.anct.gouv.fr/stats;Deveco - Outil pour développeur économique;b9557eae29861a306109c50c40008e5a3ffcfc6eea2205db9e67a15f0acf1d91;réponse 200 avec titre

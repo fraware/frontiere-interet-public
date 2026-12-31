@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparer deux acheteurs · Frontière</title>
+<style>
+*{box-sizing:border-box}body{max-width:1120px;padding:24px 4%;font:15px/1.55 system-ui;margin:auto;color:#181818}
+nav,.ligne{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+nav{border-block:1px solid;padding-block:12px}nav b{margin-right:auto}a{color:inherit;text-underline-offset:3px}
+h1,h2{font-size:21px;font-weight:600;letter-spacing:-.4px;margin:26px 0 8px}p{margin:8px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 36px}
+article{border-top:1px solid #bbb;padding:13px 0;overflow-wrap:anywhere}
+label,small,nav{font-size:14px}input,select,button{font:inherit;color:inherit;background:white;border:1px solid #888;padding:9px;min-width:0}
+input,select{display:block;width:100%;margin-top:5px;text-overflow:ellipsis}button{cursor:pointer}button:hover{background:#eee}
+output{display:block;border-block:1px solid;padding:16px 0;margin:20px auto;font-variant-numeric:tabular-nums;font-weight:600}
+details{border-block:1px solid;padding:14px 0;margin:22px 0}summary{cursor:pointer;font-weight:600}
+section{min-width:0}article div{margin-top:6px}small{display:block;margin-top:6px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}h1{font-size:19px}}
+@media print{button,nav{display:none}article{break-inside:avoid}}
+</style>
+<nav><b><a href="./">Frontière</a>　/　Achats publics</b><a href="fiches17.html">Historiques</a><a href="couts.html">Coûts</a><a href="v4/index.json">Données</a></nav>
+<main><h1>Comparer deux trajectoires d’achat</h1>
+<p>Choisissez deux acheteurs pour examiner les avis dans l’ordre de publication. Les noms sont regroupés par libellé normalisé. Vérifiez les homonymes, les lots et le périmètre avant de conclure à un changement de titulaire.</p>
+<div class="ligne"><label>Sélection commune<select id="stage"><option value="">Tous les avis</option><option value="1">Titulaires nommés</option><option value="2">Signaux à vérifier</option></select></label><button id="print">Imprimer le dossier</button><button id="export" disabled>Exporter le dossier JSON</button><span id="status" role="status">Lecture des avis…</span></div>
+<details><summary>À partir de quel prix annuel internaliser une activité ?</summary>
+<p>Exemple indépendant des montants des avis, modifiable à service constant. Saisissez des euros de même année et de même périmètre fiscal. Les paiements annuels interviennent en fin d’année et la transition au départ. Les paramètres restent dans votre navigateur.</p>
+<form id="eco" class="grid">
+<label>Référence annuelle par poste<select id="ref"><option value="">Coût libre</option></select></label>
+<label>Coût annuel par poste (€)<input type="number" id="cost" required min="0" step="any" value="73296"></label>
+<label>Équivalents temps plein<input id="staff" type="number" min="0.01" value="1" step="any" required></label>
+<label>Délai avant reprise (mois)<input id="delay" type="number" min="0" max="360" required value="6"></label>
+<label>Recrutement initial hors transition (€)<input id="hire" type="number" min="0" step="any" required value="5000"></label>
+<label>Transition initiale (€)<input id="start" type="number" min="0" step="any" required value="50000"></label>
+<label>Maintien annuel hors personnel (€)<input id="keep" type="number" min="0" step="any" required value="20000"></label>
+<label>Prix externe annuel évitable (€)<input id="price" type="number" min="0" step="any" required value="110000"></label>
+<label>Horizon en années<input id="years" type="number" min="1" max="30" required value="5"></label>
+<label>Taux réel annuel (%)<input id="rate" type="number" min="0" max="100" step="any" required value="3"></label></form>
+<output id="result" aria-live="polite"></output>
+<p id="spread"></p><p>Le délai varie de six mois dans chaque sens, sans descendre sous zéro. Le coût du poste varie de 10 % et la transition de 25 %. Le prestataire reste en place pendant le délai. Les économies et charges internes démarrent à la reprise, au prorata. Les frais initiaux restent engagés.</p><p id="source"></p>Inclure dans la transition les frais de sortie et le fonctionnement en parallèle. Ajouter au maintien les coûts récurrents absents du coût par poste. Aucune valeur résiduelle.</details>
+<div class="grid">
+<section><label>Premier acheteur<select id="a"></select></label><p id="aCount"></p><div id="aRows"></div></section>
+<section><label>Second acheteur<select id="b"></select></label><p id="bCount"></p><div id="bRows"></div></section></div></main>
+<script src="decision19.js"></script><script>
+'use strict';
+const $=id=>document.getElementById(id);
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const euro=x=>x.toLocaleString('fr-FR',{style:'currency',currency:'EUR'});
+function add(p,tag,s,url){
+ const el=document.createElement(tag);el.textContent=s;
+ if(url && url.startsWith('https://'))el.href=url;
+ p.append(el);return el
+}
+const champs={poste:'cost',effectif:'staff',maintien:'keep',transition:'start',ans:'years',taux:'rate',prix:'price',delai:'delay',recrutement:'hire'};
+function analyse(){
+ if(!$('eco').checkValidity())throw Error('Complétez les champs avec des valeurs valides.');
+ const parametres=Object.fromEntries(Object.entries(champs).map(([k,id])=>[k,$(id).valueAsNumber]));
+ const options=variations(parametres);
+ return {parametres,reference:$('source').querySelector('a')?.href||'saisie libre',central:scenario(parametres),options};
+}
+function calcul(){
+ try{
+  const {central,options}=analyse(),gains=options.map(x=>x.gain);
+  const lecture=central.seuil===null?'Aucune reprise avant la fin de la période':
+    'Seuil annuel de '+euro(central.seuil)+' · '+(central.retour?'Équilibre en année '+central.retour:'Équilibre hors horizon');
+  $('result').textContent=lecture+' · Gain actualisé de '+euro(central.gain);
+  $('spread').textContent='Sur '+options.length+' scénarios, le gain va de '+euro(Math.min(...gains))+' à '+euro(Math.max(...gains))+'. '+gains.filter(x=>x>0).length+' scénarios donnent un gain positif. Cette proportion ne mesure pas une probabilité.';
+ }catch(e){$('result').textContent=e.message;$('spread').textContent=''}
+}
+const selection={};
+function exporter(){
+ let economie;
+ try{economie=analyse()}catch(e){document.querySelector('details').open=true;$('eco').reportValidity();return}
+ const dossier={version:19,cree_le:new Date().toISOString(),filtre:$('stage').selectedOptions[0].text,
+  unite:'Euros constants. Taux en %, délai en mois, horizon en années.',
+  hypotheses:'Transition et recrutement immédiats. Coûts annuels au prorata après reprise, flux en fin d’année. Aucune valeur résiduelle. Les échéances sont indicatives. Les montants sont des hypothèses saisies indépendamment des avis.',
+  economie,trajectoires:selection};
+ const lien=document.createElement('a');
+ lien.href=URL.createObjectURL(new Blob([JSON.stringify(dossier,null,2)],{type:'application/json'}));
+ lien.download='frontiere-decision-19.json';lien.click();setTimeout(()=>URL.revokeObjectURL(lien.href),30000);
+}
+function init([avis,eu,fr,cal,extra,temps]){
+ const groups=new Map(),lots=new Map(),signaux=new Map(extra.signaux.map(r=>[r.id,r]));
+ for(const r of [...eu,...fr]){
+  if(!lots.has(r.avis))lots.set(r.avis,[]);
+  lots.get(r.avis).push(r)
+ }
+ for(const r of avis){
+  const k=norm(r.acheteur||'');if(!k)continue;
+  if(!groups.has(k))groups.set(k,[]);
+  groups.get(k).push(r)
+ }
+ function render(side){
+  const key=$(side).value,rows=$(side+'Rows'),filter=$('stage').value;
+  rows.replaceChildren();
+  const data=groups.get(key).filter(x=>!filter||(filter==='1'?lots.get(x.id)?.some(y=>y.titulaires):signaux.has(x.id))).sort((a,b)=>a.date.localeCompare(b.date)||a.id.localeCompare(b.id));
+  $(side+'Count').textContent=data.length?data.length+' avis · '+data[0].date+' au '+data.at(-1).date:'Aucun avis dans cette sélection.';
+  selection[side]={acheteur:groups.get(key)[0].acheteur,avis:data.map(x=>({...x,lots:lots.get(x.id)||[],signal:signaux.get(x.id)||null,calendrier_conditionnel:temps.filter(t=>t.id===x.id),echeances:cal.filter(t=>t.resultats===x.id||t.id===x.id)}))};
+  for(const x of data){
+   const el=add(rows,'article','');
+   add(el,'a',x.date+' · '+x.id,x.source);
+   add(el,'div',x.objet);const signal=signaux.get(x.id);
+   if(signal)add(el,'small',signal.signal+(signal.precedent?' · précédent '+signal.precedent:''));
+   const dates=new Set(temps.filter(t=>t.id===x.id&&t.options).map(t=>t.options));
+   for(const d of dates)add(el,'small','Échéances possibles selon les lots si les options sont exercées · '+d);
+   for(const l of lots.get(x.id)||[]){
+    const date=cal.find(t=>t.resultats===x.id&&t.lot===l.lot)?.borne_initiale;
+    add(el,'small',[l.lot,l.titulaires||'Titulaire non indiqué',date?'Échéance indicative '+date:''].filter(Boolean).join(' · '))
+   }
+  }
+ }
+ const keys=[...groups.keys()].sort();
+ for(const side of ['a','b']){
+  for(const k of keys)$(side).add(new Option(groups.get(k)[0].acheteur,k));
+  const key=side==='a'?'sdec energie':'bordeaux metropole';
+  $(side).value=groups.has(key)?key:keys[side==='a'?0:1];
+  $(side).onchange=()=>render(side);render(side)
+ }
+ $('stage').onchange=()=>{render('a');render('b')};
+ $('export').disabled=false;$('export').onclick=exporter;
+ $('status').textContent=groups.size+' libellés d’acheteurs';
+ for(const r of extra.couts)$('ref').add(new Option(r.annee+' · Programme '+r.programme+' · '+r.categorie,r.global_eur));
+ $('ref').onchange=()=>{
+  const r=extra.couts[$('ref').selectedIndex-1];$('source').replaceChildren();
+  if(r){$('cost').value=r.global_eur;add($('source'),'a','Budget · '+r.champ,r.source)}
+  calcul()
+ };
+ $('cost').oninput=()=>{$('ref').selectedIndex=0;$('source').replaceChildren()};
+ $('ref').value='73296';$('ref').onchange()
+}
+$('eco').onsubmit=e=>e.preventDefault();$('eco').oninput=calcul;$('print').onclick=()=>{document.querySelector('details').open=true;if($('eco').reportValidity())window.print()};
+Promise.all(['v4/avis','v4/attributions15','v4/formulaires15','v4/calendrier15','annexe18','temps19'].map(async s=>{
+ const r=await fetch(s+'.json');if(!r.ok)throw Error(s);return r.json()
+})).then(init).catch(()=>{$('status').textContent='Lecture impossible. Rechargez la page.'});
+</script></html>

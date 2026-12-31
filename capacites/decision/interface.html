@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frontière · Épreuve de la relève</title>
+<style>
+*{box-sizing:border-box}body{max-width:1080px;padding:22px 4%;margin:auto;font:15px/1.5 system-ui;color:#191919}
+header,footer,.ligne{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{border-block:1px solid;padding:12px 0;font-size:13px}h1{font-size:clamp(23px,4vw,36px);font-weight:550;letter-spacing:-.03em;margin:28px 0 8px}h2{font-size:18px;margin:22px 0 8px}
+p{max-width:79ch}input,select,button{background:white;color:inherit;font:inherit;border:1px solid #888;padding:8px;min-width:0;border-radius:3px}
+button{cursor:pointer}button:disabled{opacity:.45;cursor:default}#calculer{background:#161616;color:white}
+label{display:grid;gap:4px;font-size:14px}label:has([type=checkbox]){display:flex;align-items:center;font-size:16px;font-weight:600}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0}
+article{border-top:1px solid #bbb;padding:14px 0}article p,header span,small{color:#555;font-size:13px}
+#cadre{border-left:3px solid;margin:22px 0;padding-left:17px}#cadre p{margin:5px 0}
+#decision{background:#f4f4f4;padding:20px;margin:16px 0}#decision h2{margin:0 0 10px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:9px 5px;text-align:left;border-bottom:1px solid #aaa;overflow-wrap:anywhere}
+[hidden]{display:none!important}input[type=checkbox]{width:18px;height:18px}button:hover{border-color:black;text-decoration:underline}
+@media(max-width:600px){table{font-size:12px;table-layout:fixed}#decision{padding:9px}.grille{grid-template-columns:1fr}}
+@media print{button,footer,#essais,header span{display:none}body{padding:0;font-size:12px}#decision{padding:0}tr{break-inside:avoid}}
+</style>
+<header><strong>Frontière / Capacités publiques</strong><span>Session locale · Aucune sauvegarde automatique</span></header>
+<main><h1>Une autre équipe sait-elle reprendre la tâche ?</h1>
+<p>Reporter uniquement des essais déjà arbitrés. Utiliser des codes anonymes. Garder les pièces et les noms dans le service.</p>
+<label>Tâche étudiée<select id="tache"></select></label>
+<section id="cadre"></section>
+<div class="grille"><label>Référence du plan signé<input id="protocole" placeholder="PLAN01" maxlength="60"></label>
+<label>Premier jour<input id="debut" type="date"></label><label>Observation arrêtée au<input id="arret" type="date"></label></div>
+<section id="essais"><h2>Épreuves conduites</h2>
+<p>Cocher seulement les épreuves réalisées. Les lots et pièces sont distincts. La relève mobilise un autre pilote. Une intervention indispensable constitue un échec du critère d’absence d’appui.</p>
+<div id="etapes"></div></section>
+<div class="ligne"><button id="calculer">Examiner la décision</button><button id="export" disabled>Exporter le relevé JSON</button><button id="imprimer" disabled>Imprimer la décision</button></div>
+<div role="status" id="decision">Aucun calcul effectué.</div></main>
+<footer>Les justificatifs et le respect du protocole restent sous la responsabilité du service. Aucun retrait automatique.</footer>
+<script>
+"use strict";
+const modele=__MODELE__, el=id=>document.getElementById(id);
+const noms={routine:"Routine",incident:"Incident en milieu isolé",releve:"Relève",maintien:"Maintien"};
+const criteres={execution:"Exécution complète",qualite:"Qualité conforme",delai:"Délai respecté",sans_appui:"Absence d’appui établie",controle:"Arbitrage recevable",temoin:"Témoin comparable réussi",usage_reel:"Usage réel attesté"};
+const creer=(type,texte,parent)=>{const n=document.createElement(type);n.textContent=texte;parent.append(n);return n};
+let valide=null, version=0;
+for(const t of Object.values(modele.taches))el("tache").add(new Option(t.id+" · "+t.unite+" · "+t.nom,t.id));
+el("debut").value=el("arret").value=modele.date;
+function cadre(){
+ const t=modele.taches[el("tache").value];el("cadre").replaceChildren();
+ for(const [k,v] of Object.entries({perimetre:"Tâche",appui:"Appui retiré",epreuve:"Cas proposé",critere:"Critère",limite:"Limite"}))
+  creer("p",v+" · "+t[k],el("cadre"));
+}
+function champ(parent,id,texte,type){
+ const label=creer("label",texte,parent), n=creer(type==="select"?"select":"input","",label);
+ n.id=id;
+ if(type==="select"){for(const v of ["Inconnu","Oui","Non"])n.add(new Option(v,v))}
+ else{n.type=type;if(type==="text"){n.placeholder="Code A–Z, 0–9, _ ou -";n.maxLength=60}}
+ return n;
+}
+for(const [e,fen] of Object.entries(modele.etapes)){
+ const bloc=creer("article","",el("etapes")), ligne=creer("div","",bloc);ligne.className="ligne";
+ const caseEssai=champ(ligne,e,noms[e],"checkbox");creer("small","J"+fen[0]+(fen[1]===fen[0]?"":" à J"+fen[1]),ligne);
+ const details=creer("div","",bloc);details.hidden=true;
+ caseEssai.onchange=()=>{details.hidden=!caseEssai.checked};
+ const codes=creer("div","",details);codes.className="grille";
+ for(const [k,v] of Object.entries({date:"Date",lot:"Lot",pilote:"Pilote",piece:"Pièce"}))champ(codes,e+k,v,k==="date"?"date":"text");
+ const notes=creer("div","",details);notes.className="grille";
+ for(const [k,v] of Object.entries(criteres))champ(notes,e+k,v,"select");
+}
+function annuler(){
+ version++;valide=null;el("export").disabled=el("imprimer").disabled=true;
+ el("decision").textContent="Recalculer après toute modification.";
+}
+document.addEventListener("input",annuler);
+el("tache").onchange=()=>{
+ for(const n of el("etapes").querySelectorAll("input,select")){
+  if(n.type==="checkbox"){n.checked=false;n.onchange()}else if(n.tagName==="SELECT")n.selectedIndex=0;else n.value="";
+ }
+ el("protocole").value="";cadre();annuler();
+};
+function donnees(){
+ const d={essais:[]};
+ for(const k of ["tache","debut","arret","protocole"])d[k]=el(k).value.trim();
+ for(const e of Object.keys(noms)){
+  if(!el(e).checked)continue;
+  const r={etape:e};
+  for(const k of ["date","lot","pilote","piece"])r[k]=el(e+k).value.trim();
+  for(const k of Object.keys(criteres))r[k]=[null,true,false][el(e+k).selectedIndex];
+  d.essais.push(r);
+ }
+ return d;
+}
+el("calculer").onclick=async()=>{
+ annuler();const v=version,d=donnees(),zone=el("decision");
+ try{
+  const rep=await fetch(location.href,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)});
+  const texte=await rep.text();if(v!==version)return;
+  if(!rep.ok){zone.textContent=texte||"Session indisponible.";return}
+  zone.replaceChildren();let table;
+  for(const l of texte.split("\n")){
+   if(!l||l.startsWith("|---"))continue;
+   if(l.startsWith("|")){
+    if(!table)table=creer("table","",zone);
+    const row=creer("tr","",table);
+    for(const c of l.split("|").slice(1,-1))creer(table.rows.length===1?"th":"td",c.trim().replaceAll("_"," "),row);
+   }else creer(l.startsWith("#")?"h2":"p",l.replace(/^# /,"").replaceAll("_"," "),zone);
+  }
+  valide=d;el("export").disabled=el("imprimer").disabled=false;
+ }catch{if(v===version)zone.textContent="Relancer le serveur local."}
+};
+el("export").onclick=()=>{
+ if(!valide)return;
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(valide,null,2)],{type:"application/json"}));
+ a.download=valide.tache+"-"+valide.arret+".json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+el("imprimer").onclick=()=>{if(valide)window.print()};
+cadre();
+</script></html>

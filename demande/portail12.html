@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontière · Observatoire de la demande technologique publique</title>
+<style>
+*{box-sizing:border-box}body{max-width:1120px;padding:24px 5%;margin:auto;font:16px/1.5 system-ui;color:#191919}
+nav,form,footer,.ligne{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}nav,footer{font-size:14px;padding-block:12px;border-block:1px solid}
+nav b{margin-right:auto}a{color:inherit;text-underline-offset:3px}h1{font-size:23px;font-weight:550;letter-spacing:-.02em;margin:28px 0 8px}p{max-width:81ch;margin:6px 0 16px}
+form{padding-block:14px}label{flex:1 1 190px;font-size:14px}label:first-child{flex-grow:1.55}input,select,button{width:100%;font:inherit;background:white;border:1px solid #777;padding:9px;color:inherit;margin-top:5px;border-radius:0}
+select{appearance:none;padding-right:25px;background:linear-gradient(45deg,transparent 50%,#333 50%) right 14px center/5px 5px no-repeat,linear-gradient(135deg,#333 50%,transparent 50%) right 9px center/5px 5px no-repeat}
+details{border-top:1px solid #ccc;padding:12px 0;overflow-wrap:anywhere}button,summary{cursor:pointer}summary{font-weight:500}summary span,dt,.ligne,aside{font-size:14px;color:#444}summary span{display:block;margin-left:17px;font-weight:400}
+dl{display:grid;grid-template-columns: minmax(100px,24%) 1fr;gap:6px 10px;font-size:14px}dd{margin:0}aside{max-width:84ch}footer{margin-top:24px}.ligne{margin:18px 0;justify-content:space-between}button:hover{background:#eee}code{overflow-wrap:anywhere}button[hidden]{display:none}
+</style>
+<nav><b><a href="https://frontiere-observatoire-public.onrender.com/">Frontière</a>　/　Achats publics</b><a href="repertoire.html">Compétences</a><a href="diagnostic.html">Diagnostic</a><a href="couts.html">Coûts</a><a href="#api">API</a></nav>
+<main><h1>Quels besoins reviennent chez un même acheteur ?</h1>
+<p>La veille repère les avis récents du BOAMP. Les archives permettent de retrouver les consultations antérieures d’un acheteur, leur résultat et les dates auxquelles vérifier une éventuelle reconduction.</p>
+<div class="ligne" id="raccourcis"><a href="#veille">Avis récents</a><a href="#retours">Achats répétés</a><a href="#calendrier">Échéances</a><a href="#ecarts">Comparer les prix</a><a href="#destinations">Transferts</a></div>
+<form onsubmit="return false"><label>Collection<select id="type"></select></label><label>Recherche<input type="search" id="q" placeholder="Acheteur, objet ou référence"></label><label>Filtrer par valeur<select id="val"></select></label></form>
+<aside id="note"></aside><div class="ligne"><output id="total" aria-live="polite">Chargement…</output><a id="json">Collection complète en JSON</a></div>
+<div id="items"></div><button hidden id="plus">Afficher les 25 suivants</button>
+</main><footer id="api"><b>Interface de programmation · v2</b><a href="v2/index.json">Catalogue et empreintes v2</a><a href="v1/index.json">Archives v1</a>
+<p>Lecture publique par requête GET. Résoudre chaque champ fichier depuis le dossier v2. Par exemple, <a href="v2/notices.json">v2/notices.json</a> renvoie un tableau JSON en UTF-8. Les valeurs sont des chaînes, une chaîne vide indique une donnée absente. Dates au format AAAA-MM-JJ. Pour filtrer dans la console de cette page, exécuter <code>fetch('v2/notices.json').then(r=&gt;r.json()).then(a=&gt;console.table(a.filter(x=&gt;x.secteur==='IA')))</code>.</p>
+<p>Étude arrêtée au 28 décembre 2026. La veille indique sa propre date de collecte. Vérifier les échéances sur les avis originaux. <a href="https://github.com/fraware/frontiere-interet-public/tree/programme/registres-et-decisions-2027/demande">Sources et méthode</a></p></footer>
+<script>
+const el=id=>document.getElementById(id), type=el('type'), val=el('val'), q=el('q');
+const norm=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const info={
+veille:'Tri automatique par titre. Vérifier la nature de l’avis et la date limite sur le BOAMP avant de répondre.',
+changements:'Écarts depuis la dernière publication. La première édition enregistre toutes les entrées.',
+notices:'1 198 titres de 2023 à 2026, y compris les exclusions. Un groupe peut comporter plusieurs avis.',
+retours:'Première consultation observée par groupe documentaire. Une même dénomination ne garantit pas la même entité juridique.',
+calendrier:'Une ligne par lot. La borne provient des dates prévisionnelles du marché initial. La revue six mois avant cette borne est une suggestion. Vérifier les reconductions et les rectificatifs.',
+ecarts:'Deux marchés par paire. Un accord sur les quatre champs ne suffit pas à comparer les prix unitaires.',
+perimetres:'Déclarations mensuelles, avec leurs éventuelles répétitions. Une option absente du titre peut exister dans le contrat.',
+transmissions:'Montants déclarés d’accords-cadres. Aucun coût de remise en autonomie établi.',
+destinations:'Contre-vérifications des fiches de services. Le constat distingue une page accessible d’une reprise effective.',
+restaurations:'Les essais portent sur la restauration d’un fichier de données par produit. Les applications n’ont pas été déployées.',
+signaux:'Seul le dernier exercice a fait l’objet d’une lecture systématique. Les titres antérieurs sont des pistes à vérifier.',
+recurrence:'Exercices désignés par leur année de début. Le nom normalisé ne garantit pas l’identité juridique.',
+repetition:'Treize couples acheteur et secteur. Comparer les identifiants de procédure avant de compter les besoins. Une empreinte absente signale une pièce non récupérée.',
+appariements:'Deux lignes par paire. Montant déclaré en euros, hors comparaison de prix unitaires. Les sources indiquent le mois DECP et le rang à partir de 1.',
+apres365:'Premier et dernier jalons connus après le 365ᵉ jour. Une phase ne renseigne pas sur l’autonomie de l’équipe.',
+horizons:'Dernier jalon publié à chaque échéance. Aucune épreuve directe de maintien de compétence.',
+reprises:'Repérage de mentions dans les guides. 1 signifie une mention trouvée, 0 une recherche infructueuse. Aucun essai de reprise.',
+volumes:'Tous les avis archivés par mois avant sélection.',avis_annuels:'La colonne classement distingue les avis retenus et écartés.',cohorte:'Calendriers déclarés sur beta.gouv.fr.',trajectoires:'Les états successifs d’un marché ne doivent pas être additionnés.'};
+let rows=[],limit=25,seq=0,key='',idx;
+async function get(path){let r=await fetch('v2/'+path);if(!r.ok)throw Error();return r.json()}
+function error(){el('total').textContent='Chargement impossible. Actualiser la page.'}
+async function load(){
+ const n=++seq,t=type.value;rows=[];q.value='';val.replaceChildren(new Option('Toutes',''));el('note').textContent=(idx[t].fin?'Données jusqu’au '+idx[t].fin+' inclus. ':'')+info[t];el('json').href='v2/'+idx[t].fichier;draw();
+ try{const a=await get(idx[t].fichier);if(n!==seq)return;
+ rows=a;key=['secteur','fonction','phase_declaree','technique','operation'].find(k=>k in (a[0]||{}));
+ if(key)for(const v of [...new Set(a.map(r=>r[key]))].sort())val.add(new Option(v,v));
+ val.disabled=!key;draw()}catch{if(n===seq)error()}}
+function draw(){
+ const words=norm(q.value).trim().split(/\s+/);
+ const data=rows.filter(r=>{const s=norm(Object.values(r).join(' '));return (!val.value||r[key]===val.value)&&words.every(w=>s.includes(w))});
+ el('total').textContent=data.length+' ligne'+(data.length===1?'':'s')+' sur '+rows.length;
+ el('items').replaceChildren();el('plus').hidden=data.length<=limit;
+ for(const r of data.slice(0,limit)){
+ const d=document.createElement('details'),s=document.createElement('summary'),m=document.createElement('span'),l=document.createElement('dl');
+ s.textContent=(r.paire?'Paire '+r.paire+' · ':'')+(r.objet||r.libelle||r.service||r.acheteur||r.id||r.fonction||r.mois||Object.values(r)[0]);
+ m.textContent=[r.borne||r.date||r.notification||r.echeance||r.date_declaree,r.objet?r.acheteur||r.id:'',r.secteur||r.fonction||r.operation||r.phase_declaree,r.nature||r.stade||r.lot||r.exercices,r.lecture].filter(Boolean).join('　·　');s.append(m);
+ for(const [k,v] of Object.entries(r)){if(!v)continue;let a=document.createElement('dt'),b=document.createElement('dd');a.textContent=k.replaceAll('_',' ');if(/^https:\/\/\S+$/.test(v)){let link=document.createElement('a');link.href=v;link.textContent=v;b.append(link)}else b.textContent=v==='True'?'oui':v==='False'?'non':v;l.append(a,b)}
+ d.append(s,l);el('items').append(d)}}
+type.onchange=()=>{limit=25;history.replaceState(null,'','#'+type.value);load()};q.oninput=val.onchange=()=>{limit=25;draw()};el('plus').onclick=()=>{limit+=25;draw()};
+get('index.json').then(x=>{idx=x;for(let [k,v] of Object.entries(x))type.add(new Option(v.titre,k));
+ function ouvrir(){const k=location.hash.slice(1);if(Object.hasOwn(idx,k)){type.value=k;limit=25;load()}}
+ window.addEventListener('hashchange',ouvrir);
+ el('raccourcis').onclick=e=>{if(e.target.hash===location.hash)ouvrir()};
+ type.value='veille';if(Object.hasOwn(idx,location.hash.slice(1)))return ouvrir();return load()}).catch(error)
+</script></html>

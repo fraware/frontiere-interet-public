@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparer les coûts · Frontière</title>
+<style>
+*{box-sizing:border-box}body{max-width:880px;margin:auto;padding:28px 5%;font:15px/1.5 system-ui;color:#191919}
+nav,section,footer{border-block-start:1px solid;padding-block:14px}nav,footer,small{font-size:13px}
+h1{font-size:24px;letter-spacing:-.03em;font-weight:550;margin:12px 0}h2{font-size:17px}
+p{max-width:74ch}a{color:inherit}input,select,button{padding:7px;border:1px solid #888;background:white;font:inherit;width:100%;min-width:0;color:inherit}
+button{cursor:pointer;width:auto;margin:5px 5px 5px 0}button:first-of-type{background:#191919;color:white}
+label{display:grid;gap:6px;min-width:0;font-size:14px;align-content:end}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
+#bilan{background:#f4f4f4;padding:18px;white-space:pre-line;font-variant-numeric:tabular-nums;margin:16px 0}
+#repere{border-left:2px solid;padding-left:14px}footer{margin-top:24px}
+@media print{button,nav{display:none}section{break-inside:avoid}body{font-size:12px}}
+</style>
+<nav><a href="index.html">Frontière / Répertoire</a> · <a href="diagnostic.html">Diagnostic local</a></nav>
+<main><h1>À quel coût changer de dispositif ?</h1>
+<p>Comparer le maintien de la situation et une alternative à service rendu égal. Choisir la même base de prix pour les deux options. Les repères documentaires restent séparés de votre chiffrage.</p>
+<label>Décision<select id="cas"></select></label>
+<p id="repere"></p>
+<details id="travail"><summary>Chiffrer le temps de travail interne · comptes 2025</summary>
+<p>Le coût global annuel chargé exclut le CAS Pensions et les prestations sociales. La durée et la quotité relèvent de votre hypothèse. Contrôlez les montants déjà inclus avant de reporter ce poste.</p>
+<div class="grille">
+<label>Programme et catégorie<select id="cat"></select></label>
+<label>Mois de mobilisation<input class="calibre" id="duree" type="number" min="0.01" max="480" step="0.01" required></label>
+<label>Quotité en %<input class="calibre" id="part" type="number" min="0.01" max="100" step="0.01" required></label>
+<label>Poste à renseigner<select id="poste"><option value="A3">A · Transition</option><option value="B3">B · Transition</option><option value="A6">A · Reconstitution</option><option value="B6">B · Reconstitution</option></select></label></div>
+<p id="mesure" aria-live="polite"></p><a id="source">Rapport annuel de performances · Économie</a>
+<button id="report" disabled>Reporter le montant</button>
+<p>Le report remplace le montant du poste sélectionné. Les autres frais sont à intégrer séparément.</p></details>
+<p id="memo"></p>
+<div class="grille">
+<label>Horizon en années<input id="n" type="number" min="1" max="40" step="1"></label>
+<label>Actualisation réelle en % par an<input id="t" type="number" min="0" max="100" step="any"></label>
+<label>Variation des coûts annuels de B en ± %<input id="s" type="number" min="0" max="100" step="any"></label>
+</div>
+<p>Renseigner chaque poste. Inscrire zéro si son absence est établie. Inclure le travail interne. Chiffrer séparément les coûts déjà inclus dans les devis pour éviter de les compter deux fois.</p>
+<div id="options"></div>
+<button id="calcul">Comparer</button><button id="exemple">Essai fictif</button><button id="reset">Effacer</button><button id="papier" disabled>Imprimer</button>
+<div role="status" id="bilan">En attente du chiffrage local.</div>
+<details><summary>Hypothèses et calcul</summary>
+<p>Euros constants. Investissement immédiat, charges constantes en fin de chaque année, sortie à la fin de la dernière année. Chaque flux de l’année k est divisé par (1 + taux / 100) à la puissance k. L’écart mesure B moins A. Le seuil annuel de B égalise les coûts actualisés en gardant fixes son investissement et sa sortie. Calcul avant arrondi au centime. La sensibilité porte sur le total annuel de B, y compris l’appui et la perte attendue. La transition est imputée au départ. Le coût annuel de dépendance couvre l’appui contractuel nécessaire au fonctionnement. Pour la perte de compétence, multiplier la probabilité annuelle par le coût d’un incident, formation et indisponibilité comprises. Hypothèse de retour à la normale avant chaque nouvelle année et au plus un incident par an. Ce calcul en espérance ne mesure pas un risque extrême. Si la probabilité est inconnue, comparer plusieurs hypothèses documentées. Ne pas remplacer une inconnue par zéro.</p>
+<p>Documenter la source de chaque devis, la date et les coûts partagés. Examiner séparément qualité, calendrier, continuité et faisabilité. Aucun bénéfice non chiffré ni probabilité de succès imputé.</p></details></main>
+<footer>Calcul expérimental dans cette page. Aucun enregistrement automatique. <a href="https://github.com/fraware/frontiere-interet-public/blob/afc11299d2d20ad8f1b9d10cb9906c48548de53a/docs/ARBITRAGES_VERIFIES.md">Sources des cinq notes</a></footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const cas=[
+ ["Eau de Paris · reprise séparée ou conjointe","Connectivité seule, 4 M€ déclarés sur 48 mois. Vérifier les bons et isoler la facturation. Comparer les périodes de double exploitation."],
+ ["France compétences · second exécutant","Charges 2024 de 8 820 391 € pour 88,95 ETPT. Chiffrer avec les ressources humaines le temps de doublure et les exercices de maintien."],
+ ["Évaluation de l’IA · équipe permanente","Estimation SEPIA de 60 000 à 110 000 € HT sur douze mois. Comparer mobilisation ponctuelle et capacité permanente. Aucun revenu garanti."],
+ ["Paiements · résorption des retards","En 2012, 846 583 € d’intérêts payés. Inclure dans chaque option les intérêts résiduels estimés sur le stock actuel."],
+ ["Météo-France · coexistence des équipements","Enveloppe de 404 M€ incluant plusieurs postes. Inscrire les mois de chevauchement au poste de transition."]];
+cas.forEach(([nom],i)=>$("cas").add(new Option(nom,i)));
+for(const code of ["A","B"]){
+ const bloc=document.createElement("section");
+ const h=document.createElement("h2");
+ h.textContent=code==="A"?"A · Maintien":"B · Alternative";
+ const g=document.createElement("div");g.className="grille";
+ ["Engagement initial hors transition (€)","Charges courantes par an (€)","Sortie hors réapprentissage (€)","Transition et double exploitation au départ (€)","Appui externe indispensable par an (€)","Risque annuel de perte de compétence (%)","Coût de reconstitution par incident (€)"].forEach((nom,i)=>{
+  const label=document.createElement("label"),n=document.createElement("input");
+  label.textContent=nom;n.type="number";n.min="0";n.max=i===5?"100":"100000000000";n.step="0.01";n.id=code+i;
+  n.setAttribute("aria-label",code+" · "+nom);label.append(n);g.append(label);
+ });
+ bloc.append(h,g);$("options").append(bloc);
+}
+function invalider(){
+ $("papier").disabled=true;
+ $("bilan").textContent="En attente du chiffrage local.";
+}
+function effacer(){
+ notes.clear();memo();$("duree").value="";$("part").value="";estimer();
+ document.querySelectorAll("input:not(.calibre)").forEach(n=>n.value="");
+ $("repere").textContent=cas[$("cas").selectedIndex][1];
+ invalider();
+}
+function simuler(n,t,s,a,b){
+ const fin=(1+t/100)**(-n);
+ let facteur=0;
+ for(let k=1;k<=n;k++)facteur+=(1+t/100)**(-k);
+ const cout=([initial,annuel,sortie])=>initial+annuel*facteur+sortie*fin;
+ const A=cout(a), B=cout(b), seuil=(A-b[0]-b[2]*fin)/facteur;
+ const amplitude=b[1]*facteur*s/100;
+ return {A,B,seuil,bas:B-A-amplitude,haut:B-A+amplitude};
+}
+// Espérance par année sur un scénario comportant au plus un incident annuel.
+function complet(v) {
+ const [initial,courant,sortie,transition,appui,risque,reprise]=v;
+ return [initial+transition,courant+appui+risque*reprise/100,sortie];
+}
+function comparer(){
+ const champs=[...document.querySelectorAll("input:not(.calibre)")];
+ if(champs.some(n=>!Number.isFinite(n.valueAsNumber)||!n.validity.valid)){
+  invalider();$("bilan").textContent="Compléter les champs. Horizon entier de 1 à 40 ans, taux et variation de 0 à 100 %, montants de 0 à 100 milliards au centime.";return;
+ }
+ const [n,t,s,...v]=champs.map(x=>x.valueAsNumber);
+ const a=v.slice(0,7), b=v.slice(7);
+ const {A,B,seuil,bas,haut}=simuler(n,t,s,complet(a),complet(b));
+ const direct=simuler(n,t,s,a,b);
+ const sansIncident=simuler(n,t,s,complet([...a.slice(0,5),0,a[6]]),complet([...b.slice(0,5),0,b[6]]));
+ const facteur=simuler(n,t,0,[0,1,0],[0,0,0]).A;
+ const seuilCourant=seuil-b[4]-b[5]*b[6]/100;
+ const eur=x=>(Math.abs(x)<0.005?0:x).toLocaleString("fr-FR",{style:"currency",currency:"EUR"});
+ $("bilan").textContent=[
+  "Maintien actualisé    "+eur(A),"Alternative actualisée    "+eur(B),
+  "Écart complet B − A    "+eur(B-A),
+  "Dont écart direct    "+eur(direct.B-direct.A),
+  "Dont transition    "+eur(b[3]-a[3]),
+  "Dont dépendance    "+eur((b[4]-a[4])*facteur),
+  "Dont perte de compétence attendue    "+eur((b[5]*b[6]-a[5]*a[6])*facteur/100),
+  "Écart sans incident    "+eur(sansIncident.B-sansIncident.A),
+  seuilCourant<0?"Aucune charge courante positive ne permet l’équilibre.":"Plafond des seules charges courantes de B    "+eur(seuilCourant),
+  seuil<0?"Les seuls coûts fixes de B dépassent A.":"Seuil annuel complet de B    "+eur(seuil),
+  "Écart après variation    "+eur(bas)+" à "+eur(haut),
+  bas<=0&&haut>=0?"L’égalité est dans la plage étudiée.":haut<0?"B reste moins coûteuse sur cette plage.":"A reste moins coûteuse sur cette plage."
+ ].join("\n");
+ $("papier").disabled=false;
+}
+document.addEventListener("input",invalider);
+$("cas").onchange=effacer;
+$("reset").onclick=effacer;
+$("calcul").onclick=comparer;
+$("papier").onclick=()=>window.print();
+$("exemple").onclick=()=>{
+ document.querySelectorAll("input:not(.calibre)").forEach((n,i)=>n.value=[3,0,20,0,45000,0,0,3000,10,20000,20000,36000,3000,10000,1000,5,20000][i]);
+ comparer();$("bilan").prepend("Exemple fictif, indépendant du dossier choisi.\n");
+};
+const references=[{"annee": "2025", "programme": "134", "categorie": "A+", "entree_eur": "99052", "global_eur": "111433", "sortie_eur": "102521", "champ": "chargé hors CAS Pensions et prestations sociales", "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=53"}, {"annee": "2025", "programme": "134", "categorie": "A", "entree_eur": "59216", "global_eur": "73296", "sortie_eur": "66355", "champ": "chargé hors CAS Pensions et prestations sociales", "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=53"}, {"annee": "2025", "programme": "134", "categorie": "B", "entree_eur": "44918", "global_eur": "49311", "sortie_eur": "51325", "champ": "chargé hors CAS Pensions et prestations sociales", "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=53"}, {"annee": "2025", "programme": "134", "categorie": "C", "entree_eur": "40069", "global_eur": "42825", "sortie_eur": "47854", "champ": "chargé hors CAS Pensions et prestations sociales", "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=53"}, {"annee": "2025", "programme": "220", "categorie": "A+", "entree_eur": "118542", "global_eur": "120448", "sortie_eur": "111917", "champ": "chargé hors CAS Pensions et prestations sociales", "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=133"}, {"annee": "2025", "programme": "220", "categorie": "A", "entree_eur": "70322", "global_eur": "73938", "sortie_eur": "73658", "champ": "chargé hors CAS Pensions et prestations sociales", "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=133"}, {"annee": "2025", "programme": "220", "categorie": "B", "entree_eur": "45421", "global_eur": "47669", "sortie_eur": "51540", "champ": "chargé hors CAS Pensions et prestations sociales", "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=133"}, {"annee": "2025", "programme": "220", "categorie": "C", "entree_eur": "37931", "global_eur": "40587", "sortie_eur": "38707", "champ": "chargé hors CAS Pensions et prestations sociales", "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=133"}, {"annee": "2025", "programme": "305", "categorie": "A+", "entree_eur": "116422", "global_eur": "125023", "sortie_eur": "120438", "champ": "chargé hors CAS Pensions et prestations sociales", "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=170"}, {"annee": "2025", "programme": "305", "categorie": "A", "entree_eur": "93400", "global_eur": "98882", "sortie_eur": "104265", "champ": "chargé hors CAS Pensions et prestations sociales", "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=170"}, {"annee": "2025", "programme": "305", "categorie": "B", "entree_eur": "51309", "global_eur": "57240", "sortie_eur": "58555", "champ": "chargé hors CAS Pensions et prestations sociales", "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=170"}, {"annee": "2025", "programme": "305", "categorie": "C", "entree_eur": "36698", "global_eur": "54052", "sortie_eur": "37787", "champ": "chargé hors CAS Pensions et prestations sociales", "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=170"}];
+const notes=new Map();
+function memo(){$("memo").textContent=[...notes.values()].join(" · ")}
+function estimerVide(){$("report").disabled=true;$("mesure").textContent=""}
+for(const r of references)$("cat").add(new Option(r.programme+" · "+r.categorie));
+function estimer(){
+ const r=references[$("cat").selectedIndex],m=$("duree"),q=$("part");
+ $("source").href=r.source;
+ estimerVide();
+ const base=Number(r.global_eur).toLocaleString("fr-FR")+" € par an";
+ $("mesure").textContent=base;
+ if(!m.validity.valid||!q.validity.valid)return;
+ const cents=Math.round(Number(r.global_eur)*Math.round(m.valueAsNumber*100)*Math.round(q.valueAsNumber*100)/120000);
+ const value=(cents/100).toFixed(2);
+ $("mesure").textContent=base+" · "+value.replace(".",",")+" € de travail interne";
+ $("report").disabled=false;
+ return value
+}
+$("travail").addEventListener("input",estimer);
+$("report").onclick=()=>{
+ const v=estimer(),key=$("poste").value;
+ if(!v)return;
+ if($(key).value!==""&&!confirm("Remplacer le montant existant de "+$(key).value+" € ?"))return;
+ $(key).value=v;invalider();
+ notes.set(key,$("poste").selectedOptions[0].text+" — "+$("cat").selectedOptions[0].text+" · "+$("duree").value+" mois à "+$("part").value+" % = "+v+" €");
+ memo()
+};
+$("options").addEventListener("input",e=>{notes.delete(e.target.id);memo()});
+$("exemple").addEventListener("click",()=>{notes.clear();memo()});
+window.addEventListener("pagehide",effacer);
+effacer();estimer();
+</script></html>

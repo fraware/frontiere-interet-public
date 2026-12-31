@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparer deux acheteurs · Frontière</title>
+<style>
+*{box-sizing:border-box}body{max-width:1120px;padding:24px 4%;font:15px/1.55 system-ui;margin:auto;color:#181818}
+nav,.ligne{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+nav{border-block:1px solid;padding-block:12px}nav b{margin-right:auto}a{color:inherit;text-underline-offset:3px}
+h1,h2{font-size:21px;font-weight:600;letter-spacing:-.4px;margin:26px 0 8px}p{margin:8px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 36px}
+article{border-top:1px solid #bbb;padding:13px 0;overflow-wrap:anywhere}
+label,small,nav{font-size:14px}input,select,button{font:inherit;color:inherit;background:white;border:1px solid #888;padding:9px;min-width:0}
+input,select{display:block;width:100%;margin-top:5px;text-overflow:ellipsis}button{cursor:pointer}button:hover{background:#eee}
+output{display:block;border-block:1px solid;padding:16px 0;margin:20px auto;font-variant-numeric:tabular-nums;font-weight:600}
+details{border-block:1px solid;padding:14px 0;margin:22px 0}summary{cursor:pointer;font-weight:600}
+section{min-width:0}article div{margin-top:6px}small{display:block;margin-top:6px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}h1{font-size:19px}}
+@media print{button,nav{display:none}article{break-inside:avoid}}
+</style>
+<nav><b><a href="./">Frontière</a>　/　Achats publics</b><a href="fiches17.html">Historiques</a><a href="couts.html">Coûts</a><a href="v4/index.json">Données</a></nav>
+<main><h1>Comparer deux trajectoires d’achat</h1>
+<p>Choisissez deux acheteurs pour examiner les avis dans l’ordre de publication. Les noms sont regroupés par libellé normalisé. Vérifiez les homonymes, les lots et le périmètre avant de conclure à un changement de titulaire.</p>
+<div class="ligne"><label>Sélection commune<select id="stage"><option value="">Tous les avis</option><option value="1">Titulaires nommés</option><option value="2">Signaux à vérifier</option></select></label><button id="print">Imprimer la comparaison</button><span id="status" role="status">Lecture des avis…</span></div>
+<details><summary>À partir de quel prix annuel internaliser une activité ?</summary>
+<p>Exemple modifiable à service constant. Saisissez des euros de même année et de même périmètre fiscal. Les paiements annuels interviennent en fin d’année et la transition au départ. Les paramètres restent dans votre navigateur.</p>
+<form id="eco" class="grid">
+<label>Référence annuelle par poste<select id="ref"><option value="">Coût libre</option></select></label>
+<label>Coût annuel par poste (€)<input type="number" id="cost" required min="0" step="any" value="73296"></label>
+<label>Équivalents temps plein<input id="staff" type="number" min="0.01" value="1" step="any" required></label>
+<label>Transition initiale (€)<input id="start" type="number" min="0" step="any" required value="50000"></label>
+<label>Maintien annuel hors personnel (€)<input id="keep" type="number" min="0" step="any" required value="20000"></label>
+<label>Prix externe annuel évitable (€)<input id="price" type="number" min="0" step="any" required value="110000"></label>
+<label>Horizon en années<input id="years" type="number" min="1" max="30" required value="5"></label>
+<label>Taux réel annuel (%)<input id="rate" type="number" min="0" max="100" step="any" required value="3"></label></form>
+<output id="result" aria-live="polite"></output>
+<p id="source"></p>Inclure dans la transition les frais de sortie, le recrutement et le fonctionnement en parallèle. Ajouter au maintien les coûts récurrents absents du coût par poste. Aucune valeur résiduelle.</details>
+<div class="grid">
+<section><label>Premier acheteur<select id="a"></select></label><p id="aCount"></p><div id="aRows"></div></section>
+<section><label>Second acheteur<select id="b"></select></label><p id="bCount"></p><div id="bRows"></div></section></div></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const euro=x=>x.toLocaleString('fr-FR',{style:'currency',currency:'EUR'});
+function add(p,tag,s,url){
+ const el=document.createElement(tag);el.textContent=s;
+ if(url && url.startsWith('https://'))el.href=url;
+ p.append(el);return el
+}
+function seuil(c,m,t,n,r,p){
+ let flux=0,an=0;
+ for(let i=1;i<=n;i++){flux+=1/(1+r)**i;if(!an && (p-c-m)*flux>=t)an=i}
+ return [c+m+t/flux,(p-c-m)*flux-t,an]
+}
+function calcul(){
+ if(!$('eco').checkValidity()){$('result').textContent='Complétez tous les champs avec des valeurs valides.';return}
+ const [c,q,m,t,n,r,p]=['cost','staff','keep','start','years','rate','price'].map(x=>$(x).valueAsNumber);
+ const [limite,gain,an]=seuil(c*q,m,t,n,r/100,p);
+ $('result').textContent=Number.isFinite(gain)&&Number.isFinite(limite)?
+ 'Seuil annuel de '+euro(limite)+' · Économie actualisée sur '+n+' an(s) de '+euro(gain)+' · '+(an?'Équilibre atteint en année '+an:'Équilibre hors horizon'):'Montants trop élevés.'
+}
+function init([avis,eu,fr,cal,extra]){
+ const groups=new Map(),lots=new Map(),signaux=new Map(extra.signaux.map(r=>[r.id,r]));
+ for(const r of [...eu,...fr]){
+  if(!lots.has(r.avis))lots.set(r.avis,[]);
+  lots.get(r.avis).push(r)
+ }
+ for(const r of avis){
+  const k=norm(r.acheteur||'');if(!k)continue;
+  if(!groups.has(k))groups.set(k,[]);
+  groups.get(k).push(r)
+ }
+ function render(side){
+  const key=$(side).value,rows=$(side+'Rows'),filter=$('stage').value;
+  rows.replaceChildren();
+  const data=groups.get(key).filter(x=>!filter||(filter==='1'?lots.get(x.id)?.some(y=>y.titulaires):signaux.has(x.id))).sort((a,b)=>a.date.localeCompare(b.date)||a.id.localeCompare(b.id));
+  $(side+'Count').textContent=data.length?data.length+' avis · '+data[0].date+' au '+data.at(-1).date:'Aucun avis dans cette sélection.';
+  for(const x of data){
+   const el=add(rows,'article','');
+   add(el,'a',x.date+' · '+x.id,x.source);
+   add(el,'div',x.objet);const signal=signaux.get(x.id);
+   if(signal)add(el,'small',signal.signal+(signal.precedent?' · précédent '+signal.precedent:''));
+   for(const l of lots.get(x.id)||[]){
+    const date=cal.find(t=>t.resultats===x.id&&t.lot===l.lot)?.borne_initiale;
+    add(el,'small',[l.lot,l.titulaires||'Titulaire non indiqué',date?'Échéance indicative '+date:''].filter(Boolean).join(' · '))
+   }
+  }
+ }
+ const keys=[...groups.keys()].sort();
+ for(const side of ['a','b']){
+  for(const k of keys)$(side).add(new Option(groups.get(k)[0].acheteur,k));
+  const key=side==='a'?'sdec energie':'bordeaux metropole';
+  $(side).value=groups.has(key)?key:keys[side==='a'?0:1];
+  $(side).onchange=()=>render(side);render(side)
+ }
+ $('stage').onchange=()=>{render('a');render('b')};
+ $('status').textContent=groups.size+' libellés d’acheteurs';
+ for(const r of extra.couts)$('ref').add(new Option(r.annee+' · Programme '+r.programme+' · '+r.categorie,r.global_eur));
+ $('ref').onchange=()=>{
+  const r=extra.couts[$('ref').selectedIndex-1];$('source').replaceChildren();
+  if(r){$('cost').value=r.global_eur;add($('source'),'a','Budget · '+r.champ,r.source)}
+  calcul()
+ };
+ $('cost').oninput=()=>{$('ref').selectedIndex=0;$('source').replaceChildren()};
+ $('ref').value='73296';$('ref').onchange()
+}
+$('eco').onsubmit=e=>e.preventDefault();$('eco').oninput=calcul;$('print').onclick=()=>window.print();
+Promise.all(['v4/avis','v4/attributions15','v4/formulaires15','v4/calendrier15','annexe18'].map(async s=>{
+ const r=await fetch(s+'.json');if(!r.ok)throw Error(s);return r.json()
+})).then(init).catch(()=>{$('status').textContent='Lecture impossible. Rechargez la page.'});
+</script></html>

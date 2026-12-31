@@ -1,0 +1,534 @@
+{
+ "couts": [
+  {
+   "annee": "2025",
+   "programme": "134",
+   "categorie": "A+",
+   "entree_eur": "99052",
+   "global_eur": "111433",
+   "sortie_eur": "102521",
+   "champ": "chargé hors CAS Pensions et prestations sociales",
+   "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=53"
+  },
+  {
+   "annee": "2025",
+   "programme": "134",
+   "categorie": "A",
+   "entree_eur": "59216",
+   "global_eur": "73296",
+   "sortie_eur": "66355",
+   "champ": "chargé hors CAS Pensions et prestations sociales",
+   "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=53"
+  },
+  {
+   "annee": "2025",
+   "programme": "134",
+   "categorie": "B",
+   "entree_eur": "44918",
+   "global_eur": "49311",
+   "sortie_eur": "51325",
+   "champ": "chargé hors CAS Pensions et prestations sociales",
+   "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=53"
+  },
+  {
+   "annee": "2025",
+   "programme": "134",
+   "categorie": "C",
+   "entree_eur": "40069",
+   "global_eur": "42825",
+   "sortie_eur": "47854",
+   "champ": "chargé hors CAS Pensions et prestations sociales",
+   "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=53"
+  },
+  {
+   "annee": "2025",
+   "programme": "220",
+   "categorie": "A+",
+   "entree_eur": "118542",
+   "global_eur": "120448",
+   "sortie_eur": "111917",
+   "champ": "chargé hors CAS Pensions et prestations sociales",
+   "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=133"
+  },
+  {
+   "annee": "2025",
+   "programme": "220",
+   "categorie": "A",
+   "entree_eur": "70322",
+   "global_eur": "73938",
+   "sortie_eur": "73658",
+   "champ": "chargé hors CAS Pensions et prestations sociales",
+   "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=133"
+  },
+  {
+   "annee": "2025",
+   "programme": "220",
+   "categorie": "B",
+   "entree_eur": "45421",
+   "global_eur": "47669",
+   "sortie_eur": "51540",
+   "champ": "chargé hors CAS Pensions et prestations sociales",
+   "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=133"
+  },
+  {
+   "annee": "2025",
+   "programme": "220",
+   "categorie": "C",
+   "entree_eur": "37931",
+   "global_eur": "40587",
+   "sortie_eur": "38707",
+   "champ": "chargé hors CAS Pensions et prestations sociales",
+   "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=133"
+  },
+  {
+   "annee": "2025",
+   "programme": "305",
+   "categorie": "A+",
+   "entree_eur": "116422",
+   "global_eur": "125023",
+   "sortie_eur": "120438",
+   "champ": "chargé hors CAS Pensions et prestations sociales",
+   "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=170"
+  },
+  {
+   "annee": "2025",
+   "programme": "305",
+   "categorie": "A",
+   "entree_eur": "93400",
+   "global_eur": "98882",
+   "sortie_eur": "104265",
+   "champ": "chargé hors CAS Pensions et prestations sociales",
+   "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=170"
+  },
+  {
+   "annee": "2025",
+   "programme": "305",
+   "categorie": "B",
+   "entree_eur": "51309",
+   "global_eur": "57240",
+   "sortie_eur": "58555",
+   "champ": "chargé hors CAS Pensions et prestations sociales",
+   "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=170"
+  },
+  {
+   "annee": "2025",
+   "programme": "305",
+   "categorie": "C",
+   "entree_eur": "36698",
+   "global_eur": "54052",
+   "sortie_eur": "37787",
+   "champ": "chargé hors CAS Pensions et prestations sociales",
+   "source": "https://www.budget.gouv.fr/documentation/file-download/32488#page=170"
+  }
+ ],
+ "signaux": [
+  {
+   "id": "23-160098",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:23-160098"
+  },
+  {
+   "id": "24-14455",
+   "precedent": "",
+   "signal": "extension matérielle ou fonctionnelle annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-14455"
+  },
+  {
+   "id": "24-14931",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-14931"
+  },
+  {
+   "id": "24-27202",
+   "precedent": "",
+   "signal": "extension matérielle ou fonctionnelle annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-27202"
+  },
+  {
+   "id": "24-27801",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-27801"
+  },
+  {
+   "id": "24-29913",
+   "precedent": "24-1640",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-29913"
+  },
+  {
+   "id": "24-31729",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-31729"
+  },
+  {
+   "id": "24-52400",
+   "precedent": "",
+   "signal": "extension matérielle ou fonctionnelle annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-52400"
+  },
+  {
+   "id": "24-53338",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-53338"
+  },
+  {
+   "id": "24-58238",
+   "precedent": "24-58237",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-58238"
+  },
+  {
+   "id": "24-71929",
+   "precedent": "",
+   "signal": "extension matérielle ou fonctionnelle annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-71929"
+  },
+  {
+   "id": "24-75371",
+   "precedent": "",
+   "signal": "relance annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-75371"
+  },
+  {
+   "id": "24-76319",
+   "precedent": "",
+   "signal": "relance annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-76319"
+  },
+  {
+   "id": "24-76894",
+   "precedent": "",
+   "signal": "relance annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-76894"
+  },
+  {
+   "id": "24-80690",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-80690"
+  },
+  {
+   "id": "24-85186",
+   "precedent": "24-56824",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-85186"
+  },
+  {
+   "id": "24-93328",
+   "precedent": "",
+   "signal": "relance annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-93328"
+  },
+  {
+   "id": "24-96324",
+   "precedent": "24-29913",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-96324"
+  },
+  {
+   "id": "24-97015",
+   "precedent": "24-52400",
+   "signal": "extension matérielle ou fonctionnelle annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-97015"
+  },
+  {
+   "id": "24-100296",
+   "precedent": "",
+   "signal": "relance annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-100296"
+  },
+  {
+   "id": "24-102511",
+   "precedent": "",
+   "signal": "relance annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-102511"
+  },
+  {
+   "id": "24-107820",
+   "precedent": "24-89175",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-107820"
+  },
+  {
+   "id": "24-109124",
+   "precedent": "",
+   "signal": "relance annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-109124"
+  },
+  {
+   "id": "24-115254",
+   "precedent": "24-85186",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-115254"
+  },
+  {
+   "id": "24-115501",
+   "precedent": "24-100800",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-115501"
+  },
+  {
+   "id": "24-117612",
+   "precedent": "",
+   "signal": "relance annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-117612"
+  },
+  {
+   "id": "24-138708",
+   "precedent": "",
+   "signal": "extension matérielle ou fonctionnelle annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-138708"
+  },
+  {
+   "id": "24-143405",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:24-143405"
+  },
+  {
+   "id": "25-811",
+   "precedent": "",
+   "signal": "extension matérielle ou fonctionnelle annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-811"
+  },
+  {
+   "id": "25-18314",
+   "precedent": "",
+   "signal": "extension matérielle ou fonctionnelle annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-18314"
+  },
+  {
+   "id": "25-22106",
+   "precedent": "",
+   "signal": "extension matérielle ou fonctionnelle annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-22106"
+  },
+  {
+   "id": "25-22610",
+   "precedent": "23-168739",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-22610"
+  },
+  {
+   "id": "25-27520",
+   "precedent": "",
+   "signal": "relance annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-27520"
+  },
+  {
+   "id": "25-29087",
+   "precedent": "",
+   "signal": "extension matérielle ou fonctionnelle annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-29087"
+  },
+  {
+   "id": "25-48378",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-48378"
+  },
+  {
+   "id": "25-59684",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-59684"
+  },
+  {
+   "id": "25-71451",
+   "precedent": "",
+   "signal": "extension matérielle ou fonctionnelle annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-71451"
+  },
+  {
+   "id": "25-108279",
+   "precedent": "23-156017",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-108279"
+  },
+  {
+   "id": "25-109476",
+   "precedent": "",
+   "signal": "relance annoncée",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-109476"
+  },
+  {
+   "id": "25-114357",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-114357"
+  },
+  {
+   "id": "25-115799",
+   "precedent": "25-87232",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-115799"
+  },
+  {
+   "id": "25-124204",
+   "precedent": "24-13165",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-124204"
+  },
+  {
+   "id": "25-132316",
+   "precedent": "25-132116",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-132316"
+  },
+  {
+   "id": "25-133141",
+   "precedent": "24-74467",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:25-133141"
+  },
+  {
+   "id": "26-21507",
+   "precedent": "24-54893",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-21507"
+  },
+  {
+   "id": "26-26609",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-26609"
+  },
+  {
+   "id": "26-49409",
+   "precedent": "25-83291",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-49409"
+  },
+  {
+   "id": "26-61107",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-61107"
+  },
+  {
+   "id": "26-65044",
+   "precedent": "24-95281",
+   "signal": "nouvelle publication de même fonction",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-65044"
+  },
+  {
+   "id": "26-81049",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-81049"
+  },
+  {
+   "id": "26-91443",
+   "precedent": "",
+   "signal": "objet du renouvellement à contrôler",
+   "reconduction": "non démontrée",
+   "remplacement": "non démontré",
+   "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-91443"
+  }
+ ]
+}

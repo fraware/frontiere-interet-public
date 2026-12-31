@@ -1,0 +1,7 @@
+id;source;entrees;environnement;date;statut;preuve
+seves;https://api.github.com/repos/betagouv/seves/deployments?per_page=100;0;;;;
+acces-cible;https://api.github.com/repos/betagouv/acces-cible/deployments?per_page=100;0;;;;
+infomedicament;https://api.github.com/repos/betagouv/infomedicament/deployments?per_page=100;0;;;;
+suite-numerique;https://api.github.com/repos/suitenumerique/docs/deployments?per_page=100;98;github-pages;2026-12-17T06:54:44Z;success;https://api.github.com/repos/suitenumerique/docs/deployments/8624438325/statuses/25065801491
+sites-faciles;https://api.github.com/repos/numerique-gouv/sites-conformes/deployments?per_page=100;67;github-pages;2026-12-16T14:19:42Z;success;https://api.github.com/repos/numerique-gouv/sites-conformes/deployments/8602420790/statuses/24992330950
+communs-de-la-transition-ecologique-des-collectivites;https://api.github.com/repos/betagouv/communs-de-la-transition-ecologique-des-collectivites/deployments?per_page=100;1;production;2024-11-08T10:51:12Z;failure;https://api.github.com/repos/betagouv/communs-de-la-transition-ecologique-des-collectivites/deployments/1942243916/statuses/4987797746

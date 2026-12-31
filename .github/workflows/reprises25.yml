@@ -1,0 +1,30 @@
+name: Reprises indépendantes du cycle 25
+on:
+  workflow_dispatch:
+  push:
+    branches: [programme/registres-et-decisions-2027]
+    paths: [.github/workflows/reprises25.yml]
+permissions:
+  contents: read
+jobs:
+  reprise:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        essai: [1, 2]
+        os: [ubuntu-22.04, ubuntu-24.04]
+        version: [24.24.0, 26.12.1]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            demande
+      - name: Versions et temps par application
+        run: |
+          npm install --prefix "$RUNNER_TEMP/cli" --ignore-scripts --no-fund --no-audit npm@11.21.3
+          export PATH="$RUNNER_TEMP/cli/node_modules/.bin:$PATH"
+          VERIFIER_REFUS=1 REPRISE_NODE=${{ matrix.version }} python3 -m scripts.machines24 "$RUNNER_TEMP/rejeu"

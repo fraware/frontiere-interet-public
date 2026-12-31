@@ -1,0 +1,35 @@
+name: Reprise sans réseau
+on:
+  workflow_dispatch:
+  push:
+    branches: [programme/registres-et-decisions-2027]
+    paths: [.github/workflows/autonomie27.yml, scripts/autonomie27.py]
+permissions:
+  contents: read
+jobs:
+  archives:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            demande
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Préparer les ressources et vérifier la reprise avec réseau
+        run: |
+          npm install --prefix "$RUNNER_TEMP/cli" --ignore-scripts --no-fund --no-audit npm@11.21.3
+          export PATH="$RUNNER_TEMP/cli/node_modules/.bin:$PATH"
+          ARCHIVE_27=preparer python -m scripts.machines24 "$RUNNER_TEMP/initial"
+          python -m scripts.autonomie27 preparer "$RUNNER_TEMP"
+      - name: Restaurer avec la seule interface locale
+        run: |
+          sudo unshare --net bash -c 'ip link set lo up && exec runuser -u "$1" -- "$2" -m scripts.autonomie27 rejouer "$3"' _ "$(id -un)" "$(command -v python)" "$RUNNER_TEMP"

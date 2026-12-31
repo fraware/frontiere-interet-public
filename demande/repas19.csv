@@ -1,0 +1,4 @@
+annee;repas;euros;ville;familles;ecart;unitaire_publie;unitaire_calcule;source;sha256
+2017;994639;11299076.817;7065644.497;4233432.32;0.000;11.3599776572;11.35998;https://data.issy.com/api/explore/v2.1/catalog/datasets/cout-repas-ville-et-famille-2017-et-2018/exports/csv?use_labels=true;e6503c81af9bb95b5c2114feec735505c71e24219179433f6099d8488d6aeba6
+2018;994409;11392826.3075;7019079.88749;4373746.42;0.00001;11.4568817333;11.45688;https://data.issy.com/api/explore/v2.1/catalog/datasets/cout-repas-ville-et-famille-2017-et-2018/exports/csv?use_labels=true;e6503c81af9bb95b5c2114feec735505c71e24219179433f6099d8488d6aeba6
+2019;987614;11728763.0;7156693.0;4453195.0;118875.0;11.88;11.87586;https://data.issy.com/api/explore/v2.1/catalog/datasets/cout-repas-ville-et-famille-2017-et-2018/exports/csv?use_labels=true;e6503c81af9bb95b5c2114feec735505c71e24219179433f6099d8488d6aeba6

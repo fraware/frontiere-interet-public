@@ -1,0 +1,20 @@
+axe;population;mediane_2024_j;mediane_2025_j;abandon_2025_pct;observation
+qualification;AMT et cadres;61;61;6.3;catégorie agrégée
+qualification;Ouvriers qualifiés;61;61;6.7;
+qualification;Ouvriers non qualifiés;45;49;5.2;
+qualification;Employés qualifiés;46;47;4.9;
+qualification;Employés non qualifiés;35;40;3.2;
+taille;Sans salarié;45;43;6.0;
+taille;1 à 9 salariés;47;51;6.4;
+taille;10 salariés et plus;;;2.8;pas de médiane regroupée
+taille;10 à 49 salariés;45;47;;pas de taux séparé
+taille;50 à 99 salariés;44;43;;pas de taux séparé
+taille;100 salariés et plus;46;47;;pas de taux séparé
+secteur;Construction;82;75;8.7;
+secteur;Industrie;58;62;;non significatif
+secteur;Agriculture;46;46;;non significatif
+secteur;Commerce;45;49;4.8;
+secteur;Services;;;4.7;pas de médiane regroupée
+secteur;Services aux entreprises;49;57;;pas de taux séparé
+secteur;Services aux particuliers;43;44;;pas de taux séparé
+ensemble;Toutes les offres du champ;46;48;4.9;

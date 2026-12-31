@@ -1,0 +1,12 @@
+aval;amont;relation;motif
+P20;P19;reprise;Le Sénat attribue son encadré à l’audition de Stéphane Lardy.
+P56;P55;notice;La notice et le rapport concernent le même contrôle. La date de publication appartient à la notice.
+DEV02;CLA02;texte;Passages sur la maintenance et la coupure presque identiques. Origine commune possible, direction inconnue.
+ONP01;ONP02;divergence;Les pièces donnent deux années de lancement. La date de fin du volet ne résout pas la divergence.
+SCR04;SCR05;divergence;Le contrôle et la réponse ministérielle qualifient différemment l’interruption.
+SCR05;SCR06;perimetre;Le cadrage de SCRIBE et celui de XPN ne sont pas assimilés.
+ESP01;ESP02;perimetre;Les publications mentionnent chacune les deux épisodes météorologiques. Deux épisodes, même opérateur.
+ARO01;ARO02;perimetre;La mise à jour évoque un démonstrateur antérieur.
+MUS02;MUS03;perimetre;Le baromètre est global et ne mesure pas uniquement la réponse aux demandes écrites.
+RAD01;RAD04;perimetre;Deux sites distincts. La mise en chantier à Nouméa ne clôt pas la perte dans le Nord.
+PNJ03;PNJ04;perimetre;Part des interceptions et nombre de prestations ne sont pas comparables.

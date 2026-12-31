@@ -1,0 +1,506 @@
+signal_pct;facteur;gain_avant_frais;gain_net;plafond_parfait
+0;contrat;0.00;-5500.00;5151.96
+0;équipe et maintien;0.00;-5500.00;0.00
+0;transition;0.00;-5500.00;0.00
+0;prestation résiduelle;0.00;-5500.00;3604.69
+0;retard et risque;0.00;-5500.00;0.00
+1;contrat;0.00;-5500.00;5151.96
+1;équipe et maintien;0.00;-5500.00;0.00
+1;transition;0.00;-5500.00;0.00
+1;prestation résiduelle;0.00;-5500.00;3604.69
+1;retard et risque;0.00;-5500.00;0.00
+2;contrat;0.00;-5500.00;5151.96
+2;équipe et maintien;0.00;-5500.00;0.00
+2;transition;0.00;-5500.00;0.00
+2;prestation résiduelle;0.00;-5500.00;3604.69
+2;retard et risque;0.00;-5500.00;0.00
+3;contrat;0.00;-5500.00;5151.96
+3;équipe et maintien;0.00;-5500.00;0.00
+3;transition;0.00;-5500.00;0.00
+3;prestation résiduelle;0.00;-5500.00;3604.69
+3;retard et risque;0.00;-5500.00;0.00
+4;contrat;0.00;-5500.00;5151.96
+4;équipe et maintien;0.00;-5500.00;0.00
+4;transition;0.00;-5500.00;0.00
+4;prestation résiduelle;0.00;-5500.00;3604.69
+4;retard et risque;0.00;-5500.00;0.00
+5;contrat;0.00;-5500.00;5151.96
+5;équipe et maintien;0.00;-5500.00;0.00
+5;transition;0.00;-5500.00;0.00
+5;prestation résiduelle;0.00;-5500.00;3604.69
+5;retard et risque;0.00;-5500.00;0.00
+6;contrat;0.00;-5500.00;5151.96
+6;équipe et maintien;0.00;-5500.00;0.00
+6;transition;0.00;-5500.00;0.00
+6;prestation résiduelle;0.00;-5500.00;3604.69
+6;retard et risque;0.00;-5500.00;0.00
+7;contrat;0.00;-5500.00;5151.96
+7;équipe et maintien;0.00;-5500.00;0.00
+7;transition;0.00;-5500.00;0.00
+7;prestation résiduelle;0.00;-5500.00;3604.69
+7;retard et risque;0.00;-5500.00;0.00
+8;contrat;0.00;-5500.00;5151.96
+8;équipe et maintien;0.00;-5500.00;0.00
+8;transition;0.00;-5500.00;0.00
+8;prestation résiduelle;0.00;-5500.00;3604.69
+8;retard et risque;0.00;-5500.00;0.00
+9;contrat;0.00;-5500.00;5151.96
+9;équipe et maintien;0.00;-5500.00;0.00
+9;transition;0.00;-5500.00;0.00
+9;prestation résiduelle;0.00;-5500.00;3604.69
+9;retard et risque;0.00;-5500.00;0.00
+10;contrat;0.00;-5500.00;5151.96
+10;équipe et maintien;0.00;-5500.00;0.00
+10;transition;0.00;-5500.00;0.00
+10;prestation résiduelle;0.00;-5500.00;3604.69
+10;retard et risque;0.00;-5500.00;0.00
+11;contrat;0.00;-5500.00;5151.96
+11;équipe et maintien;0.00;-5500.00;0.00
+11;transition;0.00;-5500.00;0.00
+11;prestation résiduelle;0.00;-5500.00;3604.69
+11;retard et risque;0.00;-5500.00;0.00
+12;contrat;0.00;-5500.00;5151.96
+12;équipe et maintien;0.00;-5500.00;0.00
+12;transition;0.00;-5500.00;0.00
+12;prestation résiduelle;0.00;-5500.00;3604.69
+12;retard et risque;0.00;-5500.00;0.00
+13;contrat;0.00;-5500.00;5151.96
+13;équipe et maintien;0.00;-5500.00;0.00
+13;transition;0.00;-5500.00;0.00
+13;prestation résiduelle;0.00;-5500.00;3604.69
+13;retard et risque;0.00;-5500.00;0.00
+14;contrat;0.00;-5500.00;5151.96
+14;équipe et maintien;0.00;-5500.00;0.00
+14;transition;0.00;-5500.00;0.00
+14;prestation résiduelle;0.00;-5500.00;3604.69
+14;retard et risque;0.00;-5500.00;0.00
+15;contrat;0.00;-5500.00;5151.96
+15;équipe et maintien;0.00;-5500.00;0.00
+15;transition;0.00;-5500.00;0.00
+15;prestation résiduelle;0.00;-5500.00;3604.69
+15;retard et risque;0.00;-5500.00;0.00
+16;contrat;0.00;-5500.00;5151.96
+16;équipe et maintien;0.00;-5500.00;0.00
+16;transition;0.00;-5500.00;0.00
+16;prestation résiduelle;0.00;-5500.00;3604.69
+16;retard et risque;0.00;-5500.00;0.00
+17;contrat;0.00;-5500.00;5151.96
+17;équipe et maintien;0.00;-5500.00;0.00
+17;transition;0.00;-5500.00;0.00
+17;prestation résiduelle;0.00;-5500.00;3604.69
+17;retard et risque;0.00;-5500.00;0.00
+18;contrat;0.00;-5500.00;5151.96
+18;équipe et maintien;0.00;-5500.00;0.00
+18;transition;0.00;-5500.00;0.00
+18;prestation résiduelle;0.00;-5500.00;3604.69
+18;retard et risque;0.00;-5500.00;0.00
+19;contrat;0.00;-5500.00;5151.96
+19;équipe et maintien;0.00;-5500.00;0.00
+19;transition;0.00;-5500.00;0.00
+19;prestation résiduelle;0.00;-5500.00;3604.69
+19;retard et risque;0.00;-5500.00;0.00
+20;contrat;0.00;-5500.00;5151.96
+20;équipe et maintien;0.00;-5500.00;0.00
+20;transition;0.00;-5500.00;0.00
+20;prestation résiduelle;0.00;-5500.00;3604.69
+20;retard et risque;0.00;-5500.00;0.00
+21;contrat;0.00;-5500.00;5151.96
+21;équipe et maintien;0.00;-5500.00;0.00
+21;transition;0.00;-5500.00;0.00
+21;prestation résiduelle;0.00;-5500.00;3604.69
+21;retard et risque;0.00;-5500.00;0.00
+22;contrat;0.00;-5500.00;5151.96
+22;équipe et maintien;0.00;-5500.00;0.00
+22;transition;0.00;-5500.00;0.00
+22;prestation résiduelle;0.00;-5500.00;3604.69
+22;retard et risque;0.00;-5500.00;0.00
+23;contrat;0.00;-5500.00;5151.96
+23;équipe et maintien;0.00;-5500.00;0.00
+23;transition;0.00;-5500.00;0.00
+23;prestation résiduelle;0.00;-5500.00;3604.69
+23;retard et risque;0.00;-5500.00;0.00
+24;contrat;0.00;-5500.00;5151.96
+24;équipe et maintien;0.00;-5500.00;0.00
+24;transition;0.00;-5500.00;0.00
+24;prestation résiduelle;0.00;-5500.00;3604.69
+24;retard et risque;0.00;-5500.00;0.00
+25;contrat;0.00;-5500.00;5151.96
+25;équipe et maintien;0.00;-5500.00;0.00
+25;transition;0.00;-5500.00;0.00
+25;prestation résiduelle;0.00;-5500.00;3604.69
+25;retard et risque;0.00;-5500.00;0.00
+26;contrat;0.00;-5500.00;5151.96
+26;équipe et maintien;0.00;-5500.00;0.00
+26;transition;0.00;-5500.00;0.00
+26;prestation résiduelle;0.00;-5500.00;3604.69
+26;retard et risque;0.00;-5500.00;0.00
+27;contrat;0.00;-5500.00;5151.96
+27;équipe et maintien;0.00;-5500.00;0.00
+27;transition;0.00;-5500.00;0.00
+27;prestation résiduelle;0.00;-5500.00;3604.69
+27;retard et risque;0.00;-5500.00;0.00
+28;contrat;0.00;-5500.00;5151.96
+28;équipe et maintien;0.00;-5500.00;0.00
+28;transition;0.00;-5500.00;0.00
+28;prestation résiduelle;0.00;-5500.00;3604.69
+28;retard et risque;0.00;-5500.00;0.00
+29;contrat;0.00;-5500.00;5151.96
+29;équipe et maintien;0.00;-5500.00;0.00
+29;transition;0.00;-5500.00;0.00
+29;prestation résiduelle;0.00;-5500.00;3604.69
+29;retard et risque;0.00;-5500.00;0.00
+30;contrat;0.00;-5500.00;5151.96
+30;équipe et maintien;0.00;-5500.00;0.00
+30;transition;0.00;-5500.00;0.00
+30;prestation résiduelle;0.00;-5500.00;3604.69
+30;retard et risque;0.00;-5500.00;0.00
+31;contrat;0.00;-5500.00;5151.96
+31;équipe et maintien;0.00;-5500.00;0.00
+31;transition;0.00;-5500.00;0.00
+31;prestation résiduelle;0.00;-5500.00;3604.69
+31;retard et risque;0.00;-5500.00;0.00
+32;contrat;0.00;-5500.00;5151.96
+32;équipe et maintien;0.00;-5500.00;0.00
+32;transition;0.00;-5500.00;0.00
+32;prestation résiduelle;0.00;-5500.00;3604.69
+32;retard et risque;0.00;-5500.00;0.00
+33;contrat;0.00;-5500.00;5151.96
+33;équipe et maintien;0.00;-5500.00;0.00
+33;transition;0.00;-5500.00;0.00
+33;prestation résiduelle;0.00;-5500.00;3604.69
+33;retard et risque;0.00;-5500.00;0.00
+34;contrat;0.00;-5500.00;5151.96
+34;équipe et maintien;0.00;-5500.00;0.00
+34;transition;0.00;-5500.00;0.00
+34;prestation résiduelle;0.00;-5500.00;3604.69
+34;retard et risque;0.00;-5500.00;0.00
+35;contrat;0.00;-5500.00;5151.96
+35;équipe et maintien;0.00;-5500.00;0.00
+35;transition;0.00;-5500.00;0.00
+35;prestation résiduelle;0.00;-5500.00;3604.69
+35;retard et risque;0.00;-5500.00;0.00
+36;contrat;0.00;-5500.00;5151.96
+36;équipe et maintien;0.00;-5500.00;0.00
+36;transition;0.00;-5500.00;0.00
+36;prestation résiduelle;0.00;-5500.00;3604.69
+36;retard et risque;0.00;-5500.00;0.00
+37;contrat;0.00;-5500.00;5151.96
+37;équipe et maintien;0.00;-5500.00;0.00
+37;transition;0.00;-5500.00;0.00
+37;prestation résiduelle;0.00;-5500.00;3604.69
+37;retard et risque;0.00;-5500.00;0.00
+38;contrat;0.00;-5500.00;5151.96
+38;équipe et maintien;0.00;-5500.00;0.00
+38;transition;0.00;-5500.00;0.00
+38;prestation résiduelle;0.00;-5500.00;3604.69
+38;retard et risque;0.00;-5500.00;0.00
+39;contrat;0.00;-5500.00;5151.96
+39;équipe et maintien;0.00;-5500.00;0.00
+39;transition;0.00;-5500.00;0.00
+39;prestation résiduelle;0.00;-5500.00;3604.69
+39;retard et risque;0.00;-5500.00;0.00
+40;contrat;0.00;-5500.00;5151.96
+40;équipe et maintien;0.00;-5500.00;0.00
+40;transition;0.00;-5500.00;0.00
+40;prestation résiduelle;0.00;-5500.00;3604.69
+40;retard et risque;0.00;-5500.00;0.00
+41;contrat;0.00;-5500.00;5151.96
+41;équipe et maintien;0.00;-5500.00;0.00
+41;transition;0.00;-5500.00;0.00
+41;prestation résiduelle;0.00;-5500.00;3604.69
+41;retard et risque;0.00;-5500.00;0.00
+42;contrat;0.00;-5500.00;5151.96
+42;équipe et maintien;0.00;-5500.00;0.00
+42;transition;0.00;-5500.00;0.00
+42;prestation résiduelle;0.00;-5500.00;3604.69
+42;retard et risque;0.00;-5500.00;0.00
+43;contrat;0.00;-5500.00;5151.96
+43;équipe et maintien;0.00;-5500.00;0.00
+43;transition;0.00;-5500.00;0.00
+43;prestation résiduelle;0.00;-5500.00;3604.69
+43;retard et risque;0.00;-5500.00;0.00
+44;contrat;0.00;-5500.00;5151.96
+44;équipe et maintien;0.00;-5500.00;0.00
+44;transition;0.00;-5500.00;0.00
+44;prestation résiduelle;0.00;-5500.00;3604.69
+44;retard et risque;0.00;-5500.00;0.00
+45;contrat;0.00;-5500.00;5151.96
+45;équipe et maintien;0.00;-5500.00;0.00
+45;transition;0.00;-5500.00;0.00
+45;prestation résiduelle;0.00;-5500.00;3604.69
+45;retard et risque;0.00;-5500.00;0.00
+46;contrat;0.00;-5500.00;5151.96
+46;équipe et maintien;0.00;-5500.00;0.00
+46;transition;0.00;-5500.00;0.00
+46;prestation résiduelle;0.00;-5500.00;3604.69
+46;retard et risque;0.00;-5500.00;0.00
+47;contrat;0.00;-5500.00;5151.96
+47;équipe et maintien;0.00;-5500.00;0.00
+47;transition;0.00;-5500.00;0.00
+47;prestation résiduelle;0.00;-5500.00;3604.69
+47;retard et risque;0.00;-5500.00;0.00
+48;contrat;0.00;-5500.00;5151.96
+48;équipe et maintien;0.00;-5500.00;0.00
+48;transition;0.00;-5500.00;0.00
+48;prestation résiduelle;0.00;-5500.00;3604.69
+48;retard et risque;0.00;-5500.00;0.00
+49;contrat;0.00;-5500.00;5151.96
+49;équipe et maintien;0.00;-5500.00;0.00
+49;transition;0.00;-5500.00;0.00
+49;prestation résiduelle;0.00;-5500.00;3604.69
+49;retard et risque;0.00;-5500.00;0.00
+50;contrat;0.00;-5500.00;5151.96
+50;équipe et maintien;0.00;-5500.00;0.00
+50;transition;0.00;-5500.00;0.00
+50;prestation résiduelle;0.00;-5500.00;3604.69
+50;retard et risque;0.00;-5500.00;0.00
+51;contrat;0.00;-5500.00;5151.96
+51;équipe et maintien;0.00;-5500.00;0.00
+51;transition;0.00;-5500.00;0.00
+51;prestation résiduelle;0.00;-5500.00;3604.69
+51;retard et risque;0.00;-5500.00;0.00
+52;contrat;0.00;-5500.00;5151.96
+52;équipe et maintien;0.00;-5500.00;0.00
+52;transition;0.00;-5500.00;0.00
+52;prestation résiduelle;0.00;-5500.00;3604.69
+52;retard et risque;0.00;-5500.00;0.00
+53;contrat;0.00;-5500.00;5151.96
+53;équipe et maintien;0.00;-5500.00;0.00
+53;transition;0.00;-5500.00;0.00
+53;prestation résiduelle;0.00;-5500.00;3604.69
+53;retard et risque;0.00;-5500.00;0.00
+54;contrat;0.00;-5500.00;5151.96
+54;équipe et maintien;0.00;-5500.00;0.00
+54;transition;0.00;-5500.00;0.00
+54;prestation résiduelle;0.00;-5500.00;3604.69
+54;retard et risque;0.00;-5500.00;0.00
+55;contrat;0.00;-5500.00;5151.96
+55;équipe et maintien;0.00;-5500.00;0.00
+55;transition;0.00;-5500.00;0.00
+55;prestation résiduelle;0.00;-5500.00;3604.69
+55;retard et risque;0.00;-5500.00;0.00
+56;contrat;0.00;-5500.00;5151.96
+56;équipe et maintien;0.00;-5500.00;0.00
+56;transition;0.00;-5500.00;0.00
+56;prestation résiduelle;0.00;-5500.00;3604.69
+56;retard et risque;0.00;-5500.00;0.00
+57;contrat;0.00;-5500.00;5151.96
+57;équipe et maintien;0.00;-5500.00;0.00
+57;transition;0.00;-5500.00;0.00
+57;prestation résiduelle;0.00;-5500.00;3604.69
+57;retard et risque;0.00;-5500.00;0.00
+58;contrat;0.00;-5500.00;5151.96
+58;équipe et maintien;0.00;-5500.00;0.00
+58;transition;0.00;-5500.00;0.00
+58;prestation résiduelle;0.00;-5500.00;3604.69
+58;retard et risque;0.00;-5500.00;0.00
+59;contrat;0.00;-5500.00;5151.96
+59;équipe et maintien;0.00;-5500.00;0.00
+59;transition;0.00;-5500.00;0.00
+59;prestation résiduelle;0.00;-5500.00;3604.69
+59;retard et risque;0.00;-5500.00;0.00
+60;contrat;0.00;-5500.00;5151.96
+60;équipe et maintien;0.00;-5500.00;0.00
+60;transition;0.00;-5500.00;0.00
+60;prestation résiduelle;0.00;-5500.00;3604.69
+60;retard et risque;0.00;-5500.00;0.00
+61;contrat;0.00;-5500.00;5151.96
+61;équipe et maintien;0.00;-5500.00;0.00
+61;transition;0.00;-5500.00;0.00
+61;prestation résiduelle;0.00;-5500.00;3604.69
+61;retard et risque;0.00;-5500.00;0.00
+62;contrat;0.00;-5500.00;5151.96
+62;équipe et maintien;0.00;-5500.00;0.00
+62;transition;0.00;-5500.00;0.00
+62;prestation résiduelle;0.00;-5500.00;3604.69
+62;retard et risque;0.00;-5500.00;0.00
+63;contrat;0.00;-5500.00;5151.96
+63;équipe et maintien;0.00;-5500.00;0.00
+63;transition;0.00;-5500.00;0.00
+63;prestation résiduelle;0.00;-5500.00;3604.69
+63;retard et risque;0.00;-5500.00;0.00
+64;contrat;0.00;-5500.00;5151.96
+64;équipe et maintien;0.00;-5500.00;0.00
+64;transition;0.00;-5500.00;0.00
+64;prestation résiduelle;0.00;-5500.00;3604.69
+64;retard et risque;0.00;-5500.00;0.00
+65;contrat;0.00;-5500.00;5151.96
+65;équipe et maintien;0.00;-5500.00;0.00
+65;transition;0.00;-5500.00;0.00
+65;prestation résiduelle;0.00;-5500.00;3604.69
+65;retard et risque;0.00;-5500.00;0.00
+66;contrat;0.00;-5500.00;5151.96
+66;équipe et maintien;0.00;-5500.00;0.00
+66;transition;0.00;-5500.00;0.00
+66;prestation résiduelle;0.00;-5500.00;3604.69
+66;retard et risque;0.00;-5500.00;0.00
+67;contrat;0.00;-5500.00;5151.96
+67;équipe et maintien;0.00;-5500.00;0.00
+67;transition;0.00;-5500.00;0.00
+67;prestation résiduelle;0.00;-5500.00;3604.69
+67;retard et risque;0.00;-5500.00;0.00
+68;contrat;0.00;-5500.00;5151.96
+68;équipe et maintien;0.00;-5500.00;0.00
+68;transition;0.00;-5500.00;0.00
+68;prestation résiduelle;0.00;-5500.00;3604.69
+68;retard et risque;0.00;-5500.00;0.00
+69;contrat;0.00;-5500.00;5151.96
+69;équipe et maintien;0.00;-5500.00;0.00
+69;transition;0.00;-5500.00;0.00
+69;prestation résiduelle;0.00;-5500.00;3604.69
+69;retard et risque;0.00;-5500.00;0.00
+70;contrat;0.00;-5500.00;5151.96
+70;équipe et maintien;0.00;-5500.00;0.00
+70;transition;0.00;-5500.00;0.00
+70;prestation résiduelle;0.00;-5500.00;3604.69
+70;retard et risque;0.00;-5500.00;0.00
+71;contrat;0.00;-5500.00;5151.96
+71;équipe et maintien;0.00;-5500.00;0.00
+71;transition;0.00;-5500.00;0.00
+71;prestation résiduelle;0.00;-5500.00;3604.69
+71;retard et risque;0.00;-5500.00;0.00
+72;contrat;0.00;-5500.00;5151.96
+72;équipe et maintien;0.00;-5500.00;0.00
+72;transition;0.00;-5500.00;0.00
+72;prestation résiduelle;0.00;-5500.00;3604.69
+72;retard et risque;0.00;-5500.00;0.00
+73;contrat;0.00;-5500.00;5151.96
+73;équipe et maintien;0.00;-5500.00;0.00
+73;transition;0.00;-5500.00;0.00
+73;prestation résiduelle;21.34;-5478.66;3604.69
+73;retard et risque;0.00;-5500.00;0.00
+74;contrat;0.00;-5500.00;5151.96
+74;équipe et maintien;0.00;-5500.00;0.00
+74;transition;0.00;-5500.00;0.00
+74;prestation résiduelle;140.71;-5359.29;3604.69
+74;retard et risque;0.00;-5500.00;0.00
+75;contrat;0.00;-5500.00;5151.96
+75;équipe et maintien;0.00;-5500.00;0.00
+75;transition;0.00;-5500.00;0.00
+75;prestation résiduelle;260.08;-5239.92;3604.69
+75;retard et risque;0.00;-5500.00;0.00
+76;contrat;0.00;-5500.00;5151.96
+76;équipe et maintien;0.00;-5500.00;0.00
+76;transition;0.00;-5500.00;0.00
+76;prestation résiduelle;379.44;-5120.56;3604.69
+76;retard et risque;0.00;-5500.00;0.00
+77;contrat;0.00;-5500.00;5151.96
+77;équipe et maintien;0.00;-5500.00;0.00
+77;transition;0.00;-5500.00;0.00
+77;prestation résiduelle;498.81;-5001.19;3604.69
+77;retard et risque;0.00;-5500.00;0.00
+78;contrat;0.00;-5500.00;5151.96
+78;équipe et maintien;0.00;-5500.00;0.00
+78;transition;0.00;-5500.00;0.00
+78;prestation résiduelle;618.17;-4881.83;3604.69
+78;retard et risque;0.00;-5500.00;0.00
+79;contrat;0.00;-5500.00;5151.96
+79;équipe et maintien;0.00;-5500.00;0.00
+79;transition;0.00;-5500.00;0.00
+79;prestation résiduelle;737.54;-4762.46;3604.69
+79;retard et risque;0.00;-5500.00;0.00
+80;contrat;0.00;-5500.00;5151.96
+80;équipe et maintien;0.00;-5500.00;0.00
+80;transition;0.00;-5500.00;0.00
+80;prestation résiduelle;856.90;-4643.10;3604.69
+80;retard et risque;0.00;-5500.00;0.00
+81;contrat;0.00;-5500.00;5151.96
+81;équipe et maintien;0.00;-5500.00;0.00
+81;transition;0.00;-5500.00;0.00
+81;prestation résiduelle;976.27;-4523.73;3604.69
+81;retard et risque;0.00;-5500.00;0.00
+82;contrat;0.00;-5500.00;5151.96
+82;équipe et maintien;0.00;-5500.00;0.00
+82;transition;0.00;-5500.00;0.00
+82;prestation résiduelle;1095.64;-4404.36;3604.69
+82;retard et risque;0.00;-5500.00;0.00
+83;contrat;0.00;-5500.00;5151.96
+83;équipe et maintien;0.00;-5500.00;0.00
+83;transition;0.00;-5500.00;0.00
+83;prestation résiduelle;1215.00;-4285.00;3604.69
+83;retard et risque;0.00;-5500.00;0.00
+84;contrat;0.00;-5500.00;5151.96
+84;équipe et maintien;0.00;-5500.00;0.00
+84;transition;0.00;-5500.00;0.00
+84;prestation résiduelle;1334.37;-4165.63;3604.69
+84;retard et risque;0.00;-5500.00;0.00
+85;contrat;200.80;-5299.20;5151.96
+85;équipe et maintien;0.00;-5500.00;0.00
+85;transition;0.00;-5500.00;0.00
+85;prestation résiduelle;1453.73;-4046.27;3604.69
+85;retard et risque;0.00;-5500.00;0.00
+86;contrat;496.53;-5003.47;5151.96
+86;équipe et maintien;0.00;-5500.00;0.00
+86;transition;0.00;-5500.00;0.00
+86;prestation résiduelle;1573.10;-3926.90;3604.69
+86;retard et risque;0.00;-5500.00;0.00
+87;contrat;792.26;-4707.74;5151.96
+87;équipe et maintien;0.00;-5500.00;0.00
+87;transition;0.00;-5500.00;0.00
+87;prestation résiduelle;1692.46;-3807.54;3604.69
+87;retard et risque;0.00;-5500.00;0.00
+88;contrat;1087.99;-4412.01;5151.96
+88;équipe et maintien;0.00;-5500.00;0.00
+88;transition;0.00;-5500.00;0.00
+88;prestation résiduelle;1811.83;-3688.17;3604.69
+88;retard et risque;0.00;-5500.00;0.00
+89;contrat;1383.72;-4116.28;5151.96
+89;équipe et maintien;0.00;-5500.00;0.00
+89;transition;0.00;-5500.00;0.00
+89;prestation résiduelle;1931.19;-3568.81;3604.69
+89;retard et risque;0.00;-5500.00;0.00
+90;contrat;1679.46;-3820.54;5151.96
+90;équipe et maintien;0.00;-5500.00;0.00
+90;transition;0.00;-5500.00;0.00
+90;prestation résiduelle;2050.56;-3449.44;3604.69
+90;retard et risque;0.00;-5500.00;0.00
+91;contrat;1975.19;-3524.81;5151.96
+91;équipe et maintien;0.00;-5500.00;0.00
+91;transition;0.00;-5500.00;0.00
+91;prestation résiduelle;2169.93;-3330.07;3604.69
+91;retard et risque;0.00;-5500.00;0.00
+92;contrat;2270.92;-3229.08;5151.96
+92;équipe et maintien;0.00;-5500.00;0.00
+92;transition;0.00;-5500.00;0.00
+92;prestation résiduelle;2289.29;-3210.71;3604.69
+92;retard et risque;0.00;-5500.00;0.00
+93;contrat;2566.65;-2933.35;5151.96
+93;équipe et maintien;0.00;-5500.00;0.00
+93;transition;0.00;-5500.00;0.00
+93;prestation résiduelle;2408.66;-3091.34;3604.69
+93;retard et risque;0.00;-5500.00;0.00
+94;contrat;2862.38;-2637.62;5151.96
+94;équipe et maintien;0.00;-5500.00;0.00
+94;transition;0.00;-5500.00;0.00
+94;prestation résiduelle;2528.02;-2971.98;3604.69
+94;retard et risque;0.00;-5500.00;0.00
+95;contrat;3158.11;-2341.89;5151.96
+95;équipe et maintien;0.00;-5500.00;0.00
+95;transition;0.00;-5500.00;0.00
+95;prestation résiduelle;2647.39;-2852.61;3604.69
+95;retard et risque;0.00;-5500.00;0.00
+96;contrat;3453.84;-2046.16;5151.96
+96;équipe et maintien;0.00;-5500.00;0.00
+96;transition;0.00;-5500.00;0.00
+96;prestation résiduelle;2766.75;-2733.25;3604.69
+96;retard et risque;0.00;-5500.00;0.00
+97;contrat;3749.57;-1750.43;5151.96
+97;équipe et maintien;0.00;-5500.00;0.00
+97;transition;0.00;-5500.00;0.00
+97;prestation résiduelle;2886.12;-2613.88;3604.69
+97;retard et risque;0.00;-5500.00;0.00
+98;contrat;4045.31;-1454.69;5151.96
+98;équipe et maintien;0.00;-5500.00;0.00
+98;transition;0.00;-5500.00;0.00
+98;prestation résiduelle;3005.49;-2494.51;3604.69
+98;retard et risque;0.00;-5500.00;0.00
+99;contrat;4341.04;-1158.96;5151.96
+99;équipe et maintien;0.00;-5500.00;0.00
+99;transition;0.00;-5500.00;0.00
+99;prestation résiduelle;3124.85;-2375.15;3604.69
+99;retard et risque;0.00;-5500.00;0.00
+100;contrat;4636.77;-863.23;5151.96
+100;équipe et maintien;0.00;-5500.00;0.00
+100;transition;0.00;-5500.00;0.00
+100;prestation résiduelle;3244.22;-2255.78;3604.69
+100;retard et risque;0.00;-5500.00;0.00

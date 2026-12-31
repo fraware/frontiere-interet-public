@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frontière · Épreuve de la relève</title>
+<style>
+*{box-sizing:border-box}body{max-width:1080px;padding:22px 4%;margin:auto;font:15px/1.5 system-ui;color:#191919}
+header,footer,.ligne{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{border-block:1px solid;padding:12px 0;font-size:13px}h1{font-size:clamp(23px,4vw,36px);font-weight:550;letter-spacing:-.03em;margin:28px 0 8px}h2{font-size:18px;margin:22px 0 8px}
+p{max-width:79ch}input,select,button{background:white;color:inherit;font:inherit;border:1px solid #888;padding:8px;min-width:0;border-radius:3px}
+button{cursor:pointer}button:disabled{opacity:.45;cursor:default}#calculer{background:#161616;color:white}
+label{display:grid;gap:4px;font-size:14px}label:has([type=checkbox]){display:flex;align-items:center;font-size:16px;font-weight:600}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0}
+article{border-top:1px solid #bbb;padding:14px 0}article p,header span,small{color:#555;font-size:13px}
+#cadre{border-left:3px solid;margin:22px 0;padding-left:17px}#cadre p{margin:5px 0}
+#decision{background:#f4f4f4;padding:20px;margin:16px 0}#decision h2{margin:0 0 10px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:9px 5px;text-align:left;border-bottom:1px solid #aaa;overflow-wrap:anywhere}
+[hidden]{display:none!important}input[type=checkbox]{width:18px;height:18px}button:hover{border-color:black;text-decoration:underline}
+@media(max-width:600px){table{font-size:12px;table-layout:fixed}#decision{padding:9px}.grille{grid-template-columns:1fr}}
+@media print{button,footer,#essais,header span{display:none}body{padding:0;font-size:12px}#decision{padding:0}tr{break-inside:avoid}}
+</style>
+<header><strong>Frontière / Capacités publiques</strong><span>Session locale · Aucune sauvegarde automatique</span></header>
+<main><p><a href="releve.html">La relève</a> · <a href="couts.html">Comparer les coûts</a> · Version expérimentale</p><h1>Une autre équipe sait-elle reprendre la tâche ?</h1>
+<p>Reporter uniquement des essais déjà arbitrés. Utiliser des codes anonymes. Garder les pièces et les noms dans le service.</p>
+<label>Tâche étudiée<select id="tache"></select></label>
+<section id="cadre"></section>
+<div class="grille"><label>Référence du plan signé<input id="protocole" placeholder="PLAN01" maxlength="60"></label>
+<label>Premier jour<input id="debut" type="date"></label><label>Observation arrêtée au<input id="arret" type="date"></label></div>
+<section id="essais"><h2>Épreuves conduites</h2>
+<p>Cocher seulement les épreuves réalisées. Les lots et pièces sont distincts. La relève mobilise un autre pilote. Une intervention indispensable constitue un échec du critère d’absence d’appui.</p>
+<div id="etapes"></div></section>
+<div class="ligne"><button id="effacer">Effacer</button><button id="calculer">Examiner la décision</button><button id="export" disabled>Exporter le relevé JSON</button><button id="imprimer" disabled>Imprimer la décision</button></div>
+<div role="status" id="decision">Aucun calcul effectué.</div></main>
+<footer>Les justificatifs et le respect du protocole restent sous la responsabilité du service. Aucun retrait automatique.</footer>
+<script>
+"use strict";
+const modele={"taches": {"FAC": {"id": "FAC", "unite": "Eau de Paris", "nom": "Facturer les abonnés", "perimetre": "Émettre une facture à partir d’un index déjà validé", "appui": "Équipes des anciens délégataires", "epreuve": "Traiter un changement de tarif puis une régularisation sur un lot témoin", "critere": "Montants et périodes conformes au barème de référence, écarts justifiés avant émission", "limite": "La fin des marchés transitoires ne décrit ni la maintenance du logiciel ni l’autonomie de la télérelève."}, "TEL": {"id": "TEL", "unite": "Eau de Paris", "nom": "Superviser la télérelève", "perimetre": "Produire les index exploitables à partir des équipements des deux rives", "appui": "Équipes et systèmes dédiés des délégataires historiques", "epreuve": "Rejouer les flux des deux technologies et traiter une interruption en environnement isolé", "critere": "Tous les index témoins rapprochés, pertes signalées et aucun doublon après reprise", "limite": "La dépendance documentée concerne les équipements hérités. Sa durée ultérieure reste inconnue."}, "PAY": {"id": "PAY", "unite": "Eau de Paris", "nom": "Payer les fournisseurs", "perimetre": "Liquider puis payer des factures en comptabilité publique", "appui": "Assistance spécialisée au démarrage du système comptable", "epreuve": "Traiter un lot comportant un doublon et une facture incomplète", "critere": "Aucun indu, motifs de rejet exacts, factures conformes payables dans le délai fixé", "limite": "Une amélioration des délais ne permet pas de retrouver la part de l’assistance."}, "FON": {"id": "FON", "unite": "DGFiP", "nom": "Vérifier les piscines détectées", "perimetre": "Qualifier les anomalies avant relance des propriétaires", "appui": "Équipe externe chargée de la solution de détection", "epreuve": "Examiner un lot inédit de signalements anonymisés, dont des faux positifs", "critere": "Aucune relance injustifiée, décisions rapprochées des dossiers de référence", "limite": "Une vérification par un agent ne démontre ni sa capacité à réentraîner le modèle ni la réversibilité de son hébergement."}, "OCS": {"id": "OCS", "unite": "IGN", "nom": "Actualiser la carte des sols", "perimetre": "Produire puis corriger une couche OCS GE sur une zone nouvelle", "appui": "Spécialistes de la première chaîne de production", "epreuve": "Traiter une zone réservée puis corriger une erreur de classification signalée", "critere": "Conformité à la nomenclature et au seuil qualité fixé avant essai, correction traçable", "limite": "La mise à disposition de deux millésimes ne désigne pas les personnes capables de refaire la chaîne."}, "INE": {"id": "INE", "unite": "Insee · DREES · CNAF", "nom": "Simuler une réforme", "perimetre": "Produire une estimation des effets redistributifs d’une réforme avec Ines", "appui": "Auteurs de la version initiale de la règle", "epreuve": "Implémenter un barème inédit et comparer la sortie à un calcul indépendant", "critere": "Concordance des cas limites et des agrégats selon tolérances enregistrées avant calcul", "limite": "La capacité collective du partenariat ne dit rien de celle de chaque organisme pris isolément."}, "ESP": {"id": "ESP", "unite": "Météo-France", "nom": "Estimer les pluies à Mayotte", "perimetre": "Produire avec Espresso une estimation utilisable par le service de prévision", "appui": "Concepteurs du modèle Espresso", "epreuve": "Rejouer une situation réservée comportant une lacune de données satellite", "critere": "Produire à temps une estimation qualifiée et signaler la lacune selon la consigne métier", "limite": "Deux utilisations peuvent mobiliser les mêmes spécialistes. La relève reste à tester."}, "ARO": {"id": "ARO", "unite": "Météo-France · CNRM", "nom": "Prévoir à fine échelle", "perimetre": "Produire une prévision régionale exploitable avec Arome IA", "appui": "Concepteurs du démonstrateur", "epreuve": "Faire tourner une version figée sur une période inédite et diagnostiquer une sortie aberrante", "critere": "Seuils de qualité et de délai convenus avant essai, anomalie détectée avant diffusion", "limite": "Le développement et les essais ne valent pas intégration aux prévisions opérationnelles."}, "FCR": {"id": "FCR", "unite": "France compétences", "nom": "Simuler des comptes sous R", "perimetre": "Réaliser une simulation de comptabilité analytique pour les opérateurs", "appui": "Spécialistes initiaux du calcul sous R", "epreuve": "Faire reconstruire une simulation archivale puis traiter un nouveau plan de comptes", "critere": "Rapprochement des totaux et explication des écarts validés par le service destinataire", "limite": "L’incapacité déclarée concerne le langage R pour cette tâche. Une solution de remplacement reste possible."}}, "etapes": {"routine": [0, 0], "incident": [0, 30], "releve": [75, 105], "maintien": [150, 210]}, "suites": {"succes": "Conserver le constat et ses conditions.", "echec": "Maintenir le secours, instruire la cause et ouvrir un nouvel essai distinct.", "non_arbitre": "Obtenir une décision indépendante sur les pièces.", "comparaison_invalide": "Vérifier le témoin et rechercher une panne commune.", "incomplet": "Documenter les critères inconnus.", "usage_non_etabli": "Demander la trace datée d’utilisation par le destinataire.", "pilote_non_remplace": "Prévoir un autre pilote sans aide des précédents.", "pilote_initial_inconnu": "Retrouver l’identité codée du pilote initial.", "hors_fenetre": "Conserver la déviation et planifier une nouvelle série."}, "decisions": {"indetermine": "Conserver le dispositif actuel et compléter les preuves.", "critere_non_satisfait": "Suspendre la reprise sur ce périmètre et maintenir le secours.", "autonomie_demontree_sur_le_perimetre": "Soumettre la reprise limitée au périmètre testé au responsable."}}, el=id=>document.getElementById(id);
+const noms={routine:"Routine",incident:"Incident en milieu isolé",releve:"Relève",maintien:"Maintien"};
+const criteres={execution:"Exécution complète",qualite:"Qualité conforme",delai:"Délai respecté",sans_appui:"Absence d’appui établie",controle:"Arbitrage recevable",temoin:"Témoin comparable réussi",usage_reel:"Usage réel attesté"};
+const creer=(type,texte,parent)=>{const n=document.createElement(type);n.textContent=texte;parent.append(n);return n};
+let valide=null, version=0;
+for(const t of Object.values(modele.taches))el("tache").add(new Option(t.id+" · "+t.unite+" · "+t.nom,t.id));
+el("debut").value=el("arret").value="";
+function cadre(){
+ const t=modele.taches[el("tache").value];el("cadre").replaceChildren();
+ for(const [k,v] of Object.entries({perimetre:"Tâche",appui:"Appui retiré",epreuve:"Cas proposé",critere:"Critère",limite:"Limite"}))
+  creer("p",v+" · "+t[k],el("cadre"));
+}
+function champ(parent,id,texte,type){
+ const label=creer("label",texte,parent), n=creer(type==="select"?"select":"input","",label);
+ n.id=id;
+ if(type==="select"){for(const v of ["Inconnu","Oui","Non"])n.add(new Option(v,v))}
+ else{n.type=type;if(type==="text"){n.placeholder="Code A–Z, 0–9, _ ou -";n.maxLength=60}}
+ return n;
+}
+for(const [e,fen] of Object.entries(modele.etapes)){
+ const bloc=creer("article","",el("etapes")), ligne=creer("div","",bloc);ligne.className="ligne";
+ const caseEssai=champ(ligne,e,noms[e],"checkbox");creer("small","J"+fen[0]+(fen[1]===fen[0]?"":" à J"+fen[1]),ligne);
+ const details=creer("div","",bloc);details.hidden=true;
+ caseEssai.onchange=()=>{details.hidden=!caseEssai.checked};
+ const codes=creer("div","",details);codes.className="grille";
+ for(const [k,v] of Object.entries({date:"Date",lot:"Lot",pilote:"Pilote",piece:"Pièce"}))champ(codes,e+k,v,k==="date"?"date":"text");
+ const notes=creer("div","",details);notes.className="grille";
+ for(const [k,v] of Object.entries(criteres))champ(notes,e+k,v,"select");
+}
+function annuler(){
+ version++;valide=null;el("export").disabled=el("imprimer").disabled=true;
+ el("decision").textContent="Recalculer après toute modification.";
+}
+document.addEventListener("input",annuler);
+el("tache").onchange=()=>{
+ for(const n of el("etapes").querySelectorAll("input,select")){
+  if(n.type==="checkbox"){n.checked=false;n.onchange()}else if(n.tagName==="SELECT")n.selectedIndex=0;else n.value="";
+ }
+ el("protocole").value="";cadre();annuler();
+};
+function donnees(){
+ const d={essais:[]};
+ for(const k of ["tache","debut","arret","protocole"])d[k]=el(k).value.trim();
+ for(const e of Object.keys(noms)){
+  if(!el(e).checked)continue;
+  const r={etape:e};
+  for(const k of ["date","lot","pilote","piece"])r[k]=el(e+k).value.trim();
+  for(const k of Object.keys(criteres))r[k]=[null,true,false][el(e+k).selectedIndex];
+  d.essais.push(r);
+ }
+ return d;
+}
+el("calculer").onclick=async()=>{
+ annuler();const v=version,d=donnees(),zone=el("decision");
+ try{
+  const texte=rapportLocal(d);
+  zone.replaceChildren();let table;
+  for(const l of texte.split("\n")){
+   if(!l||l.startsWith("|---"))continue;
+   if(l.startsWith("|")){
+    if(!table)table=creer("table","",zone);
+    const row=creer("tr","",table);
+    for(const c of l.split("|").slice(1,-1))creer(table.rows.length===1?"th":"td",c.trim().replaceAll("_"," "),row);
+   }else creer(l.startsWith("#")?"h2":"p",l.replace(/^# /,"").replaceAll("_"," "),zone);
+  }
+  valide=d;el("export").disabled=el("imprimer").disabled=false;
+ }catch(err){zone.textContent=err.message}
+};
+el("export").onclick=()=>{
+ if(!valide)return;
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(valide,null,2)],{type:"application/json"}));
+ a.download=valide.tache+"-"+valide.arret+".json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+el("imprimer").onclick=()=>{if(valide)window.print()};
+cadre();
+// Portage de scripts.capacites.qualifier pour le seul formulaire à champs fermés.
+function jour(iso) {
+  const ms = Date.parse(iso);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso) || iso.startsWith("0000") ||
+      !Number.isFinite(ms) || new Date(ms).toISOString().slice(0,10) !== iso)
+    throw Error("Date absente ou invalide.");
+  return ms / 86400000;
+}
+
+function examiner(d) {
+  const origine = jour(d.debut), fin = jour(d.arret);
+  if (fin < origine || !d.protocole || origine + 210 > jour("9999-12-31"))
+    throw Error("Vérifier le plan et les dates.");
+  const essais = {}, lots = new Set(), pieces = new Set(), etats = {};
+  for (const e of Object.keys(modele.etapes)) etats[e] = "non_observe";
+  for (const r of d.essais) {
+    const e = r.etape, date = jour(r.date);
+    if (date < origine || date > fin || lots.has(r.lot) || pieces.has(r.piece) ||
+        [r.lot,r.piece,r.pilote].some(x => !/^[A-Z0-9_-]+$/.test(x)))
+      throw Error("Contrôler les dates, les codes et l’unicité des lots et des pièces.");
+    lots.add(r.lot);
+    pieces.add(r.piece);
+    essais[e] = r;
+    const [a,b] = modele.etapes[e], ecart = date - origine;
+    const valeurs = [r.execution,r.qualite,r.delai,r.sans_appui];
+    if (ecart < a || ecart > b) etats[e] = "hors_fenetre";
+    else if (!r.controle) etats[e] = "non_arbitre";
+    else if (!r.temoin) etats[e] = "comparaison_invalide";
+    else if (valeurs.includes(false)) etats[e] = "echec";
+    else if (valeurs.includes(null)) etats[e] = "incomplet";
+    else if (e !== "incident" && !r.usage_reel) etats[e] = "usage_non_etabli";
+    else etats[e] = "succes";
+  }
+  if (essais.releve) {
+    if (!essais.routine) etats.releve = "pilote_initial_inconnu";
+    else if ([essais.routine.pilote,essais.incident?.pilote].includes(essais.releve.pilote))
+      etats.releve = "pilote_non_remplace";
+  }
+  const valeurs = Object.values(etats);
+  const verdict = valeurs.includes("echec") ? "critere_non_satisfait" :
+    valeurs.every(v => v === "succes") ? "autonomie_demontree_sur_le_perimetre" : "indetermine";
+  return {etats,verdict,essais,origine,fin};
+}
+
+function rapportLocal(d) {
+  const {etats,verdict,essais,origine,fin} = examiner(d);
+  const iso = n => new Date((origine+n)*86400000).toISOString().slice(0,10);
+  const lignes = ["# " + modele.taches[d.tache].nom, modele.decisions[verdict],
+                  "| Épreuve | Fenêtre | Résultat | Suite |"];
+  for (const [e,[a,b]] of Object.entries(modele.etapes)) {
+    const etat = etats[e];
+    let suite = modele.suites[etat] || (origine+b < fin ? "Ouvrir une nouvelle série." :
+      origine+a > fin ? "Programmer le lot réservé." : "Documenter l’essai.");
+    if (etat === "echec") suite += " " + ["execution","qualite","delai","sans_appui"]
+      .filter(k => essais[e][k] === false).map(k => criteres[k]).join(", ");
+    lignes.push(`| ${noms[e]} | ${iso(a)} au ${iso(b)} | ${etat} | ${suite} |`);
+  }
+  return lignes.join("\n");
+}
+
+el("effacer").onclick = () => {
+  el("tache").selectedIndex = 0;
+  el("tache").onchange();
+  el("debut").value = el("arret").value = "";
+  el("decision").textContent = "Relevé effacé. Les fichiers déjà exportés restent sur votre appareil.";
+};
+window.addEventListener("pagehide", () => el("effacer").click());
+</script></html>

@@ -1,0 +1,469 @@
+avis;siren;cpv;lieux;lots;type_lots;empreinte_lots
+19-148830;;50510000 90640000;;2;décrit;33f66c55a6565960b2ae6ac985544738da66b32bf8e368d3ed510f08fd03c7f0
+19-151213;;;;1;unique;
+19-151709;;;rue des carrieres 70200 lure;1;unique;
+19-152390;;45232410;;2;décrit;bf0f03db63fc9a60388e174c9767bafa3ac73579c6a20fc881cdf146693278dc
+19-156958;;;13 rue de rigny 54201 toul;1;unique;
+19-158218;;31310000 44162500 45232410;;2;décrit;0d1544fd25a0cd8c88845aa1c27539db8e16ebc6df2486346023d18e40769d89
+19-159632;;90400000;;1;unique;
+19-160208;;45231110 45232150 45232411;territoire de la capca;4;décrit;bb6924263addcf3653aa9a48da12f61eeda11efa074e9d4e66208d5afe2ce52d
+19-160361;;45316110 50232100;;1;unique;
+19-164769;;;;;;
+19-165598;;72512000 79996100;sur le territoire de bordeaux metropole;1;unique;
+19-166530;;44162500 45232411;territoire d angers loire metropole 49000 angers loire metropole;1;unique;
+19-166892;;34928500;ville de villeneuve lez avignon 30400 villeneuve lez avignon;6;décrit;5b5a801966fa01d78efcf8da17baf092d53bafbf3405d6343cb4f8e119e72fd5
+19-166985;;45316000;;1;unique;
+19-167946;;45316110;;1;unique;
+19-168715;;90490000;sur la commune 83700 saint raphael;1;unique;
+19-169331;;45232150;territoire usesa 02400 chateau thierry;2;décrit;70da8c88484fb467ea91cf9bd44546eec23427b7c94a7901de6d869fd42f02eb
+19-169499;;;;;;
+19-171404;;90480000;;1;unique;
+19-175735;;90460000 90470000 90513600 90913000;;1;unique;
+19-177374;;41110000 44162500 45223000;riviere l or 97200 fort de france;1;unique;
+19-177569;;44162500 45231110 45232130 45232150;;3;décrit;bdb7ab2bddcf5d3483c5391b832e70b20b0508a29f1aa6a48646caf753ce086c
+19-178588;;39350000;sur le territoire communal 62800 lievin;1;unique;
+19-179733;;34993000 45316110 50232100 50232110;commune 35120 dol de bretagne;1;unique;
+19-181280;;90420000 90460000 90470000 90491000 90640000;;1;unique;
+19-182168;;41110000;;13;décrit;83a338f951b888e87b5fcda8b6ccfeb5138a0bc64a0f6ef63d985305465ba5a9
+19-183643;;45232410;;2;décrit;10d69881e538173c6d2abf1ecae34b2cdd89c200338b251ea18f2476af26c24d
+19-183998;;;;1;unique;
+19-184853;;;;;;
+19-185841;;71241000;;1;unique;
+19-186322;;45112000 45316000 45316110 50232000;territoire de la ville de firminy ou de fraisses;1;unique;
+19-187245;;45112100 45112500 45112600 45200000;;1;unique;
+19-188929;;;avenue du plan 34400 saint series;1;unique;
+19-191471;;71630000;;1;unique;
+20-105159;;90470000 90491000;;1;unique;
+20-105712;;44162500 45231110 45232130 45232150;;3;décrit;bdb7ab2bddcf5d3483c5391b832e70b20b0508a29f1aa6a48646caf753ce086c
+20-106108;;71313000 71410000 79311000 90492000 90713100;sur le perimetre geographique de la communaute de communes auray quiberon terre atlantique;1;unique;
+20-106407;;45232150 45300000 45340000;;3;décrit;7d07e8bf65d977b49b6e7b104edcbcea7ce83971017f56c90a3b599d4a272b4a
+20-107309;;50510000 90640000;;2;décrit;73a59e0e25bdf5f9622f187ef1a456ec0c7845f6bf8a80653149ddbadf5e863c
+20-108914;;45232150;territoire usesa 02400 chateau thierry;2;décrit;d2e7c3ef920ae242fc3e1ef7dba60f00d857abe898ca711e724ff3aa9031bfdd
+20-110479;;45232410;;1;unique;
+20-111365;;45316110;;1;unique;
+20-114084;;45259000 45259100;communes de combaillaux sainte croix de quintillargues et teyran;1;unique;
+20-115484;;41110000 44162500 45332200;;1;unique;
+20-11592;;90470000;terriroire de la ccpl;1;unique;
+20-118122;;71630000 90480000;;1;unique;
+20-123138;;50324100 90711500;territoire de l eurometropole erstein erstein krafft nordhouse;1;unique;
+20-124076;;;plusieurs lieux 02300 chauny;1;unique;
+20-125439;;45232100 45232150 45232410 45232411;;1;unique;
+20-125579;;90470000;place charles de gaulle 49220 le lion d angers;3;décrit;edbc6525fe3dd6c1ecb1b12a01a541366a19d13b239ce73da705e5e6bd658146
+20-126195;;;ville de pointe a pitre;1;unique;
+20-126796;;31682000;;1;unique;
+20-127235;;45316110 50232000;;1;unique;
+20-127697;;90470000;;1;unique;
+20-128475;;90480000;territoire de la ccs 68130 altkirch;1;unique;
+20-129751;;34993000;;1;unique;
+20-131112;;45315600 45316110;;1;unique;
+20-131470;;41110000 44162500 45232410;;4;décrit;045bd4d01bd3f73c789e58afc6ec09cced1865f9f10a16229abd6da8e1e56bc9
+20-131927;;45232410;;2;décrit;e8ff38c62807b87d08cda440cc6c7ebc866bbce3eff1f1e7afd07a9c88c2874c
+20-132884;;45232150;;1;unique;
+20-135687;;31682210 42961000;a lyon dans les conditions precisees dans les pieces de l accord cadre;1;unique;
+20-135748;;50232000;;1;unique;
+20-138718;;45231300 79994000;;1;unique;
+20-139687;;;;1;unique;
+20-140044;;45231300;;1;unique;
+20-140118;;41110000 44162500 45232150 65111000;entre toultreincq et le reservoir de la gare de le saint 56630 langonnet;1;unique;
+20-140337;;;services techniques du sivom de la communaute du bethunois 954 rue de noeux 62113 verquigneul;1;unique;
+20-14075;;90741000 90913100;equipements de la ville 78340 les clayes sous bois;1;unique;
+20-140847;;45232130;commune de carcassonne;1;unique;
+20-141662;;45220000 45261920;;2;décrit;ef3bf2e1495a833e2639727928934d7dda74445e0d0741c65924e20e5c65f1db
+20-142293;;41110000 90400000;territoire de la communaute de communes de blere val de cher;1;unique;
+20-143447;;71250000;siaepa de bonnetan 33370 bonnetan;1;unique;
+20-143789;;45232150;sie de grosne et guye;;;
+20-14662;;45232150;;4;décrit;eda5e55ff6680b25f9504f74916067bb1098559a222e6fc0294ecd8af60abb5f
+20-146861;;31000000;depot de l eclairage public 3 rue jean gutenberg 01000 bourg en bresse;1;unique;
+20-147619;;45316000 45316110 45316200;ville de menton 06500 menton;2;décrit;c6efe984e50e1bd96962b466f32e08ec5ba24a2e44a889126ab227434b7fa9c3
+20-148869;;71300000;;1;unique;
+20-150373;;45231110 45232150;;1;unique;
+20-150840;;45232150;;1;unique;
+20-150890;;45232150;;1;unique;
+20-153419;;45232151;;1;unique;
+20-154213;;90480000;le territoire de saint etienne metropole;1;unique;
+20-155598;;45220000;;1;unique;
+20-156977;;45316110;ensemble du territoire de la commune de rognes 13840 rognes;1;unique;
+20-17739;;45232150;territoire usesa 02400 chateau thierry;3;décrit;b368c87e571e42c97433c72e9412db5f1354d5734601f94fcc5d28ce000102e9
+20-19091;;;stations d epuration de montmorot courlaoux et gevingey 39570 39570 montmorot;4;décrit;f85f3ba17cc000434c60c2e64a8e216a5afa1e130b4a9fa544268770546bf675
+20-20470;;;station d eau potable pont peyrin 32600 l isle jourdain;1;unique;
+20-21868;;;siaepa les 3 sources cailly varenne bethune;;;
+20-22042;;;15 rue emile mathieu 54300 manonviller;1;unique;
+20-22762;;45316000 50232200;beaumont sur oise 95260 beaumont sur oise;2;décrit;792ec4a2141d8e35dba1a749ff89ac3da45a67c6fceff153b3c1dbfef7285bbf
+20-24589;;45232410;la commune 62520 le touquet paris plage;1;unique;
+20-26195;;45231110 45232150;;1;unique;
+20-26987;;45232410;territoire de l eurometropole de strasbourg;1;unique;
+20-27569;;45231110 45232150;;1;unique;
+20-30039;;24112100 44618500;usine de production d eau potable de montlucon communaute 80 rue du gour du puy 03100 montlucon;1;unique;
+20-32032;;45231110 45232150;;1;unique;
+20-32775;;;;1;unique;
+20-34574;;;;1;unique;
+20-38201;;79700000;;1;unique;
+20-4621;;45332200;;1;unique;
+20-47642;;41110000 65130000;;1;unique;
+20-4921;;45112100;territoire de provence alpes agglomeration;8;décrit;1412b692fd93354f8bb2059df6b637b73fe61323b6490c01996d674a5fa49428
+20-50965;;45316110 50232100 50232110;territoire 69812 tassin la demi lune;1;unique;
+20-51217;;24311900;;1;unique;
+20-52226;;90470000 90640000;draguignan 83300 draguignan;1;unique;
+20-56718;;71631100;;1;unique;
+20-56965;;;;1;unique;
+20-58690;;71630000;;1;unique;
+20-60896;;45231110 45232150;;1;unique;
+20-61408;;39350000;;1;unique;
+20-62913;;45232410;;2;décrit;8e7170b6c2f14542e7c6177945efe6cc8fc25c86aece9607d14cfcd265c2a174
+20-63364;;71631000;;1;unique;
+20-67334;;90420000 90440000 90450000 90460000 90470000;ville de lens 62300 lens;1;unique;
+20-67931;;45232150;rue charles monsarrat et rue du kiosque 59500 douai;2;décrit;d974b5ab8e1a2552a919d31628bca90ba9916d3e7b7e1dccf58633dd1809bfae
+20-68781;;45232130;;1;unique;
+20-68821;;90400000;;1;unique;
+20-71201;;45232151;territoire de pontivy communaute;1;unique;
+20-71223;;;;1;unique;
+20-71719;;50232100;;1;unique;
+20-73578;;45316110;;1;unique;
+20-74001;;32412100 45316110 45316200;;2;décrit;e502aaa18a55cedc460f56ecfe83ee9fe814fda886aa2e9567ebaab99a4984e7
+20-7740;;45232410;;5;décrit;405a1862a51c73008ff11d9334db9809d3c1176765ac0bfd67d046493288a4cf
+20-81086;;;rue louise michel rue louise de bettignies rue prevert rue george brassens rue des roses;1;unique;
+20-82920;;;communaute de communes du pays de nay 64800 benejacq;1;unique;
+20-84196;;;;;;
+20-88160;;45112000 45233000 45233140;;1;unique;
+20-92178;;;la liste des communes et le nombre de lieux concernes par commune sont indiques a l article 2 du cctp;1;unique;
+20-93013;;24954100 24954200;vichy et bellerive s allier;2;décrit;56fe635606eb5525b5f79a35de9cd8920ec9b5ddf121cdf60dad471b3a1d8af2
+20-95836;;45316110 45316200;;1;unique;
+20-9802;;44162500 45112000 65111000;;1;unique;
+20-98551;;45310000;;;;
+20-99110;;45232150 45232410;3 rue louis majorelle 54110;1;unique;
+21-103324;;45232410;;1;unique;
+21-104620;;;;1;unique;
+21-110959;;45232410;;1;unique;
+21-115434;;45232151;;1;unique;
+21-116005;;45316110;ville de grande synthe 59760 grande synthe;1;unique;
+21-117544;;;ville de pointe a pitre;1;unique;
+21-118369;;31520000;;1;unique;
+21-119248;;45316110;territoire de la commune de villeurbanne;1;unique;
+21-120278;;45316110;;1;unique;
+21-121636;;45232410;;1;unique;
+21-123160;;50510000 90640000;;2;décrit;73a59e0e25bdf5f9622f187ef1a456ec0c7845f6bf8a80653149ddbadf5e863c
+21-123406;;;;1;unique;
+21-127211;;;communes d assas buzignargues cazevieille murles et sauteyrargues;;;
+21-129655;;45232410;rue st jean 65800 aureilhan;1;unique;
+21-129724;;45232410;territoires des communes membres de la communaute de communes;4;décrit;b4bec7a4e7201fb49d391549f1546e37f479a2f520d5fd70b80333cb6166bc67
+21-132112;;45316110;;1;unique;
+21-136610;;90480000;;1;unique;
+21-136672;;90714000;communaute de communes de la tenareze;;;
+21-137340;;45232410;;1;unique;
+21-137706;;45231110 45232150;;1;unique;
+21-139275;;45232150 45232410;territoire de la communaute de communes terres touloises;2;décrit;09a90179393519c06c486765db498ef299c77c64a8f8afb4f2b731ef759f1dcc
+21-140656;;45261400 45262330;;1;unique;
+21-140691;;45232410;;1;unique;
+21-143200;;44162500;;2;décrit;79e4f4ab6160f386481733f966c8b3e7b6871616a450edef113ac52493b2b178
+21-143983;;44162500;rue du bois 65380 ossun;1;unique;
+21-144073;;45231110 45232150 45232411;;2;décrit;00faf8e744ef7ae1465b066b6dc9b6538007d153db7ce805314140464c682585
+21-144337;;31682000;;1;unique;
+21-145488;;34928500;centre technique municipalchemin du polygone 30400 villeneuve lez avignon;5;décrit;f0b4c878a81d72a75bc14b8704fc5e3e23aaa3cc97b3e7d520184dac80ecf983
+21-145894;;50232100;commune de verneuil sur vienne 87430 verneuil sur vienne;1;unique;
+21-145939;;90480000;ville de poissy poissy;1;unique;
+21-146114;;45316200 50232000 50232100 50232200;territoire de la ville du bourget 93350 le bourget;1;unique;
+21-149238;;50232100;palavas les flots 34250 palavas les flots;1;unique;
+21-149392;;31224500 45316000 45317300;communaute d agglomeration de cambrai 59400 cambrai;2;décrit;70ecd0b736be617b85a784ecb91d3c046ccf106af0bb7201e04c691b34dd35da
+21-149665;;45232150;;2;décrit;55f9bd48b9921cbd4e94005b20cb69c2bd3b636e0e68b3a3cf89c50967cb6199
+21-151132;;34993000 45316110;;1;unique;
+21-151236;;71630000 90480000;;1;unique;
+21-151605;;45316110;ensemble du territoire communal 25200 montbeliard;1;unique;
+21-154658;;90480000 90481000;mairie place de la mairie 77101 chatenay sur seine;1;unique;
+21-154718;;45232130;;2;décrit;40956866da90a94cbf78477ed384656cdb21a0559d3a29f7edc9ef31a12f4ec5
+21-154722;;90470000;;1;unique;
+21-155042;;45316110;ensemble du territoire de tassin la demi lune et allee de l etoile d alai 69160 francheville 69160 tassin la demi lune;1;unique;
+21-156735;;;;1;unique;
+21-157377;;44161200 44162500 45231300 45232151 65111000;avenue garibaldi 87000 limoges;1;unique;
+21-158295;;45232150 45232410;territoire de vga;3;décrit;f759c29c183e17160248b3932ebb471bf4a8c8422e1c1aaf021a69037ac52d33
+21-159828;;45232410;rue honore laporte 65430 soues;1;unique;
+21-162106;;;services techniques du sivom de la communaute du bethunois 954 rue de noeux 62113 verquigneul;1;unique;
+21-16435;;45112100;;2;décrit;0c0485fa6df6c4ea4d103c604bf6d0161b190c8075fec8d3a5ce6414956026c1
+21-16596;;90460000;;1;décrit;923bdc928d3fea3f90dda4a916643ef63e3a7edf008f4eb3f06038e0ed0b5e07
+21-168662;;45231110 45232150;;1;unique;
+21-168852;;45232410;rue des ecoles et rue pasteur premesques;1;unique;
+21-169214;;34993000 45316110;;1;unique;
+21-16923;;45331200 45332000 45332400;universite paris saclay sites localises dans les departements 91 92 et 94;2;décrit;ab3ff7873e4f1b99d1d949cf18dce8ef9212013a37ef6e157217e54fe7a896e6
+21-17097;;24958300;;4;décrit;de9421b3e85fb51dfb7e777b66e7acd3c36d1f0a1a1d02d9dc06ae32e173357f
+21-17227;;45311200;le campus de bures orsay gif service technique immobilier et logistique d orsay l iut d orsay et la faculte des sciences du sport installations sportives incluses carriere centre equestre terrain de football le campus de chatenay malabry faculte de pharmacie le campus du kremlin bicetre faculte de medecine le campus de sceaux iut de sceaux;1;unique;
+21-17780;;45231110 45232150;;1;unique;
+21-17807;;45231110 45232150;;1;unique;
+21-18144;;45232150;;1;unique;
+21-18239;;45231110 45232150;;1;unique;
+21-18973;;45231110 45232150;;1;unique;
+21-19175;;45316100 50232100;;1;unique;
+21-1920;;45316110;;1;unique;
+21-19408;;45232150;;1;unique;
+21-19804;;45231110 45232150;;1;unique;
+21-23906;;45232150;territoire usesa 02400 chateau thierry;4;décrit;f111aedf73385225a08fd5736e43a8fd4e5fdbda106dfeb664a4fe981ea5d6f5
+21-24273;;45316110 50232000;;3;décrit;78595771ea8568d9ce979479d8ed9b88a63c321593648f64e8d0732bc6b40781
+21-25099;;45231112;https marchespublics metropole dijon fr sous la reference distribca2020gv 21000 dijon;2;décrit;bf08816667166b5d135cda36680f1176b424b1fdb963a9d50beae188e3adca2f
+21-27480;;41110000 44161200 44162500 45112000 65111000;;1;unique;
+21-2903;;71300000;;1;unique;
+21-29088;;34928500 34993000 45316110 50232100;commune de brignoles 83170 brignoles;1;unique;
+21-30192;;65100000;hotel de ville route d italie 05100 montgenevre 05;1;unique;
+21-30576;;45232150 45232410;rue roger salengro 70200 lure;1;unique;
+21-35003;;50232100;templemars 59175 templemars;;;
+21-35824;;45232410;;1;unique;
+21-36971;;;aeroport nice cote d azur et aeroport cannes mandelieu 06206 aeroport nice cote d azur;;;
+21-40234;;71630000;;1;unique;
+21-41530;;34993000;;;;
+21-42127;;45232411;;1;unique;
+21-4392;;45311200;ville de nanterre;1;unique;
+21-44384;;44162500 45232150 45232410 45232411;;2;décrit;89a0e5f50492cf430cd303ed4353027988abeb92f9210f3939a1c67f126089f6
+21-44646;;;;2;décrit;7deeb4665153059468b6cf1cc56a1a67f40eb034ae8e7604cce92016339a94d7
+21-474;;44161200 44162500 45231300 45232151 65111000;avenue garibaldi 87000 limoges;1;unique;
+21-48024;;;;1;unique;
+21-4823;;44162500 45232410 65111000 71300000;;2;décrit;c6f043eee9ff4c72f096b5b8be2f38eb370b2ee6785eb291df270be0e5a5313f
+21-49557;;45200000;la commune 62520 le touquet paris plage;1;unique;
+21-55200;;45232150;territoire usesa 02400 chateau thierry;2;décrit;16e9d48cffba41ae00895fb58c7894ec2c8dd7b7baad02afb2766c99f43130cb
+21-57085;;45221119;pont d aquitaine 33;1;unique;
+21-57949;;50232000 50232100;;1;unique;
+21-61839;;71332000;territoire du smaag;1;unique;
+21-61840;;;territoire du smaag;1;unique;
+21-61890;;;territoire du smaag;1;unique;
+21-65269;;;;1;unique;
+21-67676;;79700000;;1;unique;
+21-70484;;45112100 45232150 45232151 45232410 45232411;territoire communautaire;1;unique;
+21-71761;;45232410;commune de saint series 34400 saint series;1;unique;
+21-72771;;;communes de la communaute de communes du pays de nay;1;unique;
+21-73410;;;;1;unique;
+21-74254;;45232410;;2;décrit;0c27ce2130e290497633fc8bfa48715232d57554ad6f545dce1455b7c2a510cf
+21-75332;;45232200;;1;unique;
+21-75503;;65100000 90000000;;1;unique;
+21-77452;;45232410;rue des moines 02200 villeneuve saint germain;1;unique;
+21-78217;;45332200;;1;unique;
+21-78264;;90400000 90714500;;1;unique;
+21-78817;;45232150;territoire usesa 02400 chateau thierry;3;décrit;3cdc98006db8700c57fdd35fba9957f87ad0d7c6729e758bb41bed70ddf06087
+21-79301;;31600000;;3;décrit;a9237c808fa09f8f05eb3d385fe4c32ecf1329a580980ed9090e6aec4b97a40f
+21-79968;;;;1;unique;
+21-81919;;45200000 45262340 45262522;lot 01 galeries situees dans paris 75 et petite couronne 92 et 94 lot 02 galeries situees dans paris 75 et petite couronne 92 et 94;2;décrit;9ceb73ee06c2a265163cffc6afd5156aa120e4263f12fced38186f66d93e9ad5
+21-84280;;31682100;a lyon;1;unique;
+21-89639;;;;;;
+21-90839;;;;3;décrit;a1f4f9cb95f879b8f5a21dcfc25503c03c48e454111f06289add8d6c477403a1
+21-94203;;45316110 45316210 50232000 71335000 71354100;rungis 94150 rungis;1;unique;
+21-95338;;45316110;commune de lons le saunier;3;décrit;937104a49e58b31169d04491ebf1ef1ad19fae8e86e2f6da7b7317c72b0041bd
+22-110283;;;15 rue emile mathieu 54300 manonviller;1;unique;
+22-111571;;;;1;unique;
+22-115948;200022986;45259100;14 communes situees le territoire de la ccgpsl causse de la selle claret fontanes guzargues lauret les matelles pegairolles de bueges rouet st hilaire de beauvoir st jean de bueges st jean de cornies st jean de cuculles st vincent de barbeyrargues et vacquieres | causse de la selle pegairolles de bueges saint jean de bueges et rouet | claret lauret les matelles saint jean de cuculles et vacquieres | fontanes guzargues saint hilaire de beauvoir saint jean de cornies et saint vincent de barbeyrargues;3;décrit;4d64dbb0ca72d949d135079f828926f1206f26e05b7aea1f24528fa80d3bc068
+22-121374;200093847;45232150;02330 vallees en champagne | 02470 passy en valois | territoire usesa 02400 chateau thierry;2;décrit;5040c3e188acccb966721054eb8efd088081acd3fe6bb21144ce2cccd31ffc2e
+22-123706;;45232130;le lieu d execution figurera sur chaque bon de commande il s agira du territoire de la ville de carcassonne;1;unique;
+22-125946;216600379;50510000;66140 canet en roussillon | place saint jacques 66140 canet en roussillon;2;décrit;e953537745e00ada69afed0997052ccfff8b4bfb1b5d144397a506bdd7c4fc7f
+22-129297;218301182;90490000;sur la commune 83700 saint raphael;1;unique;
+22-129485;211300413;31500000;centre technique municipal avenue leo lagrange 13120 gardanne;1;unique;
+22-130251;200041424;71300000;76270 neufchatel en bray;1;unique;
+22-134162;246100663;71630000;communaute urbaine d alencon 61000 alencon;1;unique;
+22-134855;213100696;45232410;ville de blagnac 31700 blagnac | ville de blagnac31700blagnac;2;décrit;fdfd52d5697e0140a072141b199dcc8571df8a75e7c2c1611526b9a610ffdea9
+22-136032;246800254;45232410;agglomeration de mulhouse;1;unique;
+22-138720;218300507;90480000;ville de draguignan;1;unique;
+22-138998;200058816;45232150;27160 le lesme;1;unique;
+22-139511;245614433;;territoire de pontivy communaute;1;unique;
+22-140091;200070563;45232150;territoire de la communaute de communes terres touloises;2;décrit;74d2b8ce27da3c45ac15f3410f7386e32a22bf318106c73b3e3958191d9013e7
+22-141879;244900015;45112500;territoire d angers loire metropole;1;unique;
+22-143259;210100533;31000000;depot de l eclairage public 3 rue jean gutenberg 01000 bourg en bresse;1;unique;
+22-147308;219300134;50232100;territoire communale de la ville du bourget 93350 le bourget;1;unique;
+22-149712;210203873;45316110;;1;unique;
+22-149732;246100663;71630000;communaute urbaine d alencon 61000 alencon;1;unique;
+22-152129;200067114;45231110;lot 1 travaux de renouvellement de canalisations et de branchements en zone urbaine auxerre | lot 2 travaux de renouvellement de canalisations et de branchements en zone semi urbaine et rurale;2;décrit;af2de4637b02c2133978ff6852783da596421a3baf911456dcea68759c599513
+22-152560;;;aeroport nice cote d azur et aeroport cannes mandelieu;;;
+22-153010;;;;;;
+22-156224;251701819;45112000;marsais;1;unique;
+22-156302;247000664;90470000;12 communes membres de la ccpl;1;unique;
+22-156813;;;;1;unique;
+22-157188;200044618;45232150;;1;unique;
+22-159769;200043123;79311000;sur le perimetre geographique de la communaute de communes auray quiberon terre atlantique auray belz brec h camors carnac crac h erdeven etel houat hoedic landaul landevant locmariaquer locoal mendon ploemel plouharnel plumergat pluneret pluvigner quiberon saint philibert saint pierre quiberon sainte anne d auray la trinite sur mer;1;unique;
+22-159956;216205104;90480000;sur le territoire communal 62800 lievin;1;unique;
+22-160682;;;territoire de la commune 83230 bormes les mimosas;1;unique;
+22-163770;246800254;45232410;perimetre syndical;1;unique;
+22-164884;217801653;90913100;batiments communaux de la ville 78340 les clayes sous bois;1;unique;
+22-166378;210201604;;chauny;1;unique;
+22-21480;;;;;;
+22-30908;;;bassins est du gpmm 13226 marseille;1;unique;
+22-44505;;;secteur de jaunay clan 86130 jaunay clan;1;unique;
+23-109650;200066041;90480000;communaute de communes sundgau;1;unique;
+23-113599;217802206;50232100;78690 les essarts le roi;1;unique;
+23-116109;;;8 sites differents precises a l article 1 2 du c c t p 13002 ville marseille ville;1;unique;
+23-117443;200069029;45232130;territoire de la ca2bm;1;unique;
+23-117929;257400085;45316110;74110 montriond;1;unique;
+23-118546;243700820;71200000;;1;unique;
+23-122991;243400694;71630000;gignac;1;unique;
+23-129538;245400189;45232150;territoire de la communaute de communes 16 communes concernees;1;unique;
+23-130908;215405283;;territoire de la commune de toul54200 toul;1;unique;
+23-131210;243500139;71630000;divers sites sur rennes metropole 35000 rennes metropole | divers sites sur rennes metropole35000 rennes metropole;2;décrit;320c662ca4ff36efb57e3c32be438a6928cfcf6d47bf1198a7e9dcb8276792fa
+23-132033;247900640;45232150;deux sevres | pompaire;2;décrit;e41cd532713108c22aeb3b083238a649e6d865c1d4d52652383465ba1215b9f5
+23-135694;215906504;45316110;hotel de ville place jean delvainquiere 59393 wattrelos cedex;1;unique;
+23-136695;200000586;90470000;l ensemble des installations classees pour la protection de l environnement exploitees par le smed sud ouest des alpes maritimes 06;1;unique;
+23-137533;216600379;50510000;territoire communal | territoire communal 66145 canet en roussillon;2;décrit;e953537745e00ada69afed0997052ccfff8b4bfb1b5d144397a506bdd7c4fc7f
+23-137607;242100410;45232150;metropole de dijon siege de dijon metropole 40 avenue du drapeau cs 17510 21075 dijon | no1 renouvellement de reseaux des rues joseph gelez et alix de vergy a chenoveno2 renouvellement du reseau de la rue du moulin bernard a chenoveno3 renouvellement du reseau de l allee des gentianes a longvic;3;décrit;4752e362120eae9b9b7c63ebd3e58d8df7b15f4d23ba07118daeecb84ec4aacc
+23-137670;214500829;50232000;ville de chateauneuf sur loire 45110 chateauneuf sur loire;1;unique;
+23-13778;255601072;45231110;territoire de arc sud bretagne 56190 arc sud bretagne;1;unique;
+23-140763;213003510;34928500;territoire de villeneuve lez avignon 30400 villeneuve lez avignon | territoire de villeneuve lez avignon30400villeneuve lez avignon;4;décrit;6380b059ea734a1140f26861f8a3ebade05b329e4bd76fd3fa94c04d2995d822
+23-14087;215902719;90480000;ville de grande synthe;1;unique;
+23-142142;255601072;45232150;territoire de redon agglomeration bretagne sud 56000 redon agglomeration bretagne sud;1;unique;
+23-142494;255601072;45232150;territoire de l oust a broceliande communaute 56000 oust a broceliande communaute;1;unique;
+23-142547;246800254;45232410;perimetre syndical;1;unique;
+23-143123;200069300;45231300;chemins castagnere et des ardoisieres 65100 lugagnan;1;unique;
+23-145824;216403485;90480000;ville de lons;1;unique;
+23-14622;255601072;45231110;territoire de roi morvan communaute 56000 territoire roi morvan communaute;1;unique;
+23-146276;200090504;90400000;13 rue du general de gaulle 77120 coulommiers | bassevelle bussieres chamigny changis sur marne citry sur marne jouarre la ferte sous jouarre luzancy mery sur marne nanteuil sur marne pierre levee reuil en brie saacy sur marne sainte aulde saint jean les deux jumeaux sammeron sept sorts signy signets ussy sur marne | bouleurs coulommes sancy les meaux maisoncelles en brie vaucourtois et tigeaux;2;décrit;5cda6fbe2b6a3325bc64733512c66f0eabd3bbb5d693a8a99e80a4a11e83060d
+23-146432;200080851;41110000;territoire du svl;1;unique;
+23-147123;255601072;45232150;territoire de roi morvan communaute 56000 territoire roi morvan communaute;1;unique;
+23-147125;255601072;45232150;territoire de ploermel communaute 56000 territoire ploermel communaute;1;unique;
+23-147126;255601072;45232150;territoire de baud communaute 56000 territoire baud communaute;1;unique;
+23-147127;255601072;45232150;territoire de centre morbihan communaute 56000 territoire centre morbihan cte;1;unique;
+23-148271;200070365;31500000;41 chemin du mas bordas 66530 claira | siege communautaire66530claira;2;décrit;bc1d38096bb6ec09b00e54d5babf4a5896655dd279cdffcc5e1848bcc9f841cc
+23-149105;200069300;45231300;rue henri lasserre place de l eglise et place de la poste 65100 lourdes;1;unique;
+23-150349;;;2 avenue des anciens combattants 13610 le puy sainte reparade;;;
+23-151139;;;;;;
+23-151775;213401425;50232100;lodeve;1;unique;
+23-15223;200067437;45112100;secteur de digne les bains | secteur de duyes bleone | secteur de l asse | secteur de la haute bleone | secteur du val de durance nord | secteur du val de durance sud | secteur du verdon | secteur pure alpes | territoire de provence alpes agglomeration;8;décrit;ac043bce5e621a3b3ed963a879d174b614acfa55435d9cfc3503e1bbd628d2e3
+23-15360;255601072;45231110;territoire de redon agglomeration bretagne sud 56000 redon agglomeration;1;unique;
+23-155154;217500016;45232410;;2;décrit;0828cee2042baa881ce1f8b9718f548b26a492777f8ac30bbf95e4c6d4f8524a
+23-155466;223300013;50500000;base de loisirs d hostens 33125 hostens;1;unique;
+23-159178;255601072;45232150;eau du morbihan 56000 eau du morbihan;1;unique;
+23-160281;200069300;44161200;rue du 14 juillet 65380 ossun;1;unique;
+23-162386;213500952;45310000;dol de bretagne;1;unique;
+23-162566;240200444;90470000;la capelle;1;unique;
+23-163202;243300316;79996100;esplanade charles de gaulle 33045 bordeaux;1;unique;
+23-164505;200069300;45231300;rue de la paix 65690 barbazan debat;1;unique;
+23-16525;255601072;45232150;eau du morbihan 56000 eau du morbihan | eau du morbihan56000eau du morbihan;2;décrit;f59e64cdf86146e6534d6732e5e6cc6b77ec950f91f83fc78582dab358599e29
+23-168724;200080380;41110000;territoire du syndicat des eaux du val de l ognon;14;décrit;d93f4563c7e1efe620e1122aa6fa0d00e2f0145090f5f37020a7f514f2ac6fde
+23-16922;;;bassins est du gpmm 13226 marseille;1;unique;
+23-170225;256702960;90470000;2 rue des vosges 67750 scherwiller;1;unique;
+23-17085;255601072;45231110;territoires de locmine moreac et bignan 56000 territoire centre morbihan commu;1;unique;
+23-173568;248900334;45311000;territoire senonais;1;unique;
+23-174934;200030674;45232410;marmande;1;unique;
+23-176424;200069300;45232410;route de lourdes bartres 65100;1;unique;
+23-177087;217401736;90470000;megeve 74120 megeve;1;unique;
+23-17803;200071363;71250000;vichy communaute;1;unique;
+23-179376;217300573;50232100;brides les bains bourg et hameaux 73570 brides les bains;1;unique;
+23-2455;247000664;45232410;rue des chalets 70200 lure;1;unique;
+23-24569;200071082;24112100;usine de production d eau potable 80 rue du gour du puy 03100 montlucon;1;unique;
+23-27592;;50232000;commune de beaumont sur oise;2;décrit;80bb5a30ba2e2ef4d3084a304ca22775a0e40ff9b16e114545bbc9279612c574
+23-28343;218300234;50232100;brignoles;1;unique;
+23-30182;200093847;45232150;02400 gland | 02810 chezy en orxois | 02810 saint gengoulph | territoire usesa 02400 chateau thierry;3;décrit;bd9589849d6733d334b8bb571f562e19afc6a491a9154b4b0ae92a5d6790de3d
+23-35676;215905852;50232100;templemars;1;unique;
+23-37334;200069300;45231300;rues de bretagne normandie et guyenne 65000 tarbes;1;unique;
+23-37689;248400319;45232410;le territoire communautaire;2;décrit;9321ffe540039e2b38ce11d8bc7ee50346d4e0ebd1bd2497bb771582ca4c388a
+23-38647;215905266;45316110;saint amand les eaux;3;décrit;379c796f19d41b2db68592b25c6aceeff80ef8b1797c230665db6f2f5b1dd37a
+23-38980;255601072;45232150;eau du morbihan 56000 eau du morbihan;1;unique;
+23-39248;255601072;65130000;vannes;1;unique;
+23-40927;200071413;45232410;plateau de vernoux | territoire de la communaute d agglomeration privas centre ardeche | vallee de l eyrieux | vallee de l ouveze | vallee du rhone et de la payre;4;décrit;039c5bdb6abb8bee1c7b2daf8fa470b7b5629009c85e68cbd35cb0b3884c1f55
+23-42229;200040277;71600000;integralite du territoire de l agglo du pays de dreux 28100 dreux;1;unique;
+23-46699;200056372;45232100;quercy caussadais 82300;1;unique;
+23-58002;200072312;44162500;vallee d eure | vallee d eure et vallee de seine | vallee de seine;2;décrit;c9924a8c3813c839a33e7f9391db5a94bf00a5f277153aec8bba774b8d3ff042
+23-61690;518732755;41110000;le tignet | peymeinade | peymeinade le tignet;3;décrit;b6d185be73921cce6480c5cc2c51b5a118afafe56efbca68d0b241cfc0885fa5
+23-61752;200093847;45232150;02540 dhuys et morin en brie | 02850 trelou sur marne | territoire usesa 02400 chateau thierry;2;décrit;7be72062a4b6187d6b8c998a28e8dcc712fb8b537f1f024e58920059c5206d68
+23-62988;;;;1;unique;
+23-63599;200093201;45232410;presmesques;1;unique;
+23-67092;200069300;45232150;commune de saint martin 65360;1;unique;
+23-71502;200069300;45232410;rue jean zay 65600 semeac;1;unique;
+23-7284;217703339;45310000;nemours;1;unique;
+23-73556;217802339;45311000;rue de l etang 78810 feucherolles;1;unique;
+23-74640;216202747;45316110;dourges;1;unique;
+23-74728;200069300;45232410;impasse du muguet odos 65310;1;unique;
+23-75542;247900640;45232150;pompaire;3;décrit;38b9a64603b5158c884bf63725a6391999294d68d59a90728181be3f5f706c59
+23-75582;244301131;45232150;la seauve sur semene aurec sur loire | st didier en velay st victor malescours pont salomon | territoire intercommunal;2;décrit;3880e910652f3c37f2c039a7eac4e09973d8f4349e6487d59fa840afdcdc08c4
+23-75609;243301405;79311000;territoire cdc du val de l eyre;1;unique;
+23-757;216204271;90400000;henin beaumont;1;unique;
+23-78270;240200477;45232410;villeneuve saint germain 02200 rue des moines code nuts fre21;1;unique;
+23-80952;200056372;71300000;perimetre du sieaca 82300 caussade;1;unique;
+23-8159;255601072;45231110;territoire de blavet bellevue ocean communaute 56700 blavet bellevue ocean cte;1;unique;
+23-85284;200041424;71300000;76270 neufchatel en bray;1;unique;
+23-86333;257400085;45316110;2107 route d annecy 74330 poisy;1;unique;
+23-89083;218300911;45232410;place urbain senes 83390 pierrefeu du du var;1;unique;
+23-92294;244900015;71241000;les ponts de ce;1;unique;
+23-934;245614433;45232150;territoire de pontivy communaute;1;unique;
+23-96298;200065886;45232150;17 boulevard de la prefecture 42605 montbrison cedex | voir au cctp | voir au cctp carte geographique;3;décrit;f9790f9f3d36bea3e66ec785d13d16f57ca16f92008ac653fef14d629970a193
+23-97037;200071363;45232151;territoire de vichy communaute;1;unique;
+24-100093;243200417;90714000;;1;décrit;6842fbe94b18c8ae4fcd73e5fa8b98270e65f8acfc7e637f0f108bebe7c135cc
+24-100376;;45316100;commune de biarritz territoire du s i a z i m;1;unique;
+24-102276;217703339;45310000;nemours;1;unique;
+24-106103;254001399;24311900;;1;décrit;9ed0cbf4af84e8dc274293ae1f76cfb78e6b78bd3b2b467409295f1446df8e02
+24-107713;;45232150;territoire de l eurometropole de strasbourg 67000 strasbourg;1;décrit;5ac05a6822d0953a02f589b46117f8ecf7234fbffcdedd73ff24ab690b7bd75e
+24-110315;255601072;45231110;eau du morbihan 56000 eau du morbihan;1;unique;
+24-114409;216600379;45316110;16 boulevard las bigues 66145 canet en roussillon;1;unique;
+24-118204;200067676;90480000;territoire de la communaute de communes 45260 lorris;1;unique;
+24-124813;217806868;45316110;2 place du general de gaulle 78220 viroflay;1;unique;
+24-129293;216600379;50510000;16 boulevard las bigues 66145 canet en roussillon;2;décrit;e953537745e00ada69afed0997052ccfff8b4bfb1b5d144397a506bdd7c4fc7f
+24-12933;246700488;45232410;territoire de l eurometropole de strasbourg 33 communes 67000 strasbourg;1;unique;
+24-132976;253302996;71300000;;1;unique;
+24-138956;200070563;45232150;territoire de la communaute de communes terres touloises;1;unique;
+24-139016;;50232100;palavas les flots 34250 palavas les flots;2;décrit;d985bdf06b33ec1b17bb48e86998027f876c23ad453dfbdd70ad20ff7ad83329
+24-141272;200067213;45261920;territoire de la communaute urbaine du grand reims;2;décrit;27272a861a7e85b0ca5fc60401904f0084a317afa7537dc66409c5eb2657b934
+24-15112;200035319;45232130;territoire d esterel cote d azur agglomeration 83700 saint raphael;1;décrit;8dd131cb4c01cd664f8aec573130eb9a726a216e7ebde05f8eb7fb8eaa042b53
+24-17470;200093847;45232150;02130 fere en tardenois | 02400 chierry | 02540 montfaucon | territoire usesa 02400 chateau thierry;3;décrit;5be5059d1bfe6d03085c2e95717b7404d44a27a83a90801cc5b9b5c6e95a49b9
+24-23129;214200958;45316110;place du breuil cs10040 42702 firminy cedex;1;unique;
+24-23763;216902825;45112000;hotel de ville 69883 meyzieu;1;unique;
+24-2591;218300689;45232130;parcelles communales en bordure du chemin vignaux a grimaud 83310 grimaud;1;unique;
+24-29731;216208264;45200000;la commune du touquet paris plage;1;unique;
+24-34564;200023414;24311900;les lieux de livraison qui sont repartis sur le perimetre de la regie de l eau de la metropole rouen normandie et qui sont au nombre de vingt sont detailles dans le reglement de consultation 76000 rouen;1;unique;
+24-38836;218301182;45316110;83700 saint raphael;1;décrit;a5384e292106e0d704d26e42a797b93edbd998b3c33062d6e5ba3bab7e0cf2cd
+24-39672;215404153;;54530 pagny sur moselle;1;unique;
+24-44061;245614433;45232150;pontivy communaute;1;unique;
+24-4461;200041432;71330000;perimetre aep du siaepa les trois sources;1;unique;
+24-45014;200071363;24954000;vichy et bellerive s allier;1;unique;
+24-5898;255601072;71300000;reservoir de kerdivio a lignol et reservoir de tocplouz a naizin 56000 communes de lignol et naizin;1;unique;
+24-6199;255601072;45232150;territoire de blavet bellevue ocean communaute 56000 blavet bellevue ocean communaute;1;unique;
+24-6205;255601072;45232150;territoire de redon agglomeration bretagne sud 56000 redon agglomeration bretagne sud;1;unique;
+24-6228;255601072;45232150;territoire d arc sud bretagne 56000 arc sud bretagne;1;unique;
+24-62412;;;territoire du smaag 50380 saint pair sur mer;;;
+24-62413;;;territoire du smaag 50380 saint pair sur mer;;;
+24-62426;;;territoire du smaag 50380 saint pair sur mer;;;
+24-66627;215901521;50232100;grand place 59559 comines cedex;1;décrit;62e0511b6746730372f1c4a59d66bdbec1570433ba1edb01aa26c24f3ad25abf
+24-66934;216301788;90400000;63501 issoire;1;unique;
+24-67487;200049104;71335000;55 rue de bonneuil matours cs 90825 86034 siege;2;décrit;4e4901c42d1f249dd94d56cea92ecd3d990e4bca9c7b662964c6803d261dc3e9
+24-68292;216204982;90420000;batiments administratifs sportifs groupes scolaires et logements de fonction de la ville de lens;1;unique;
+24-68906;213903008;45316110;rue du commerce et plusieurs rues du quartier sud est de la commune 39000 lons le saunier;2;décrit;8093470b5372cebe384eeee92a4d5e895af35988bd58bf071b48a4fe459d2d3b
+24-69448;;;;;;
+24-75534;246700488;39350000;centre technique de l assainissement40 rue de la plaine des bouchers 67100 strasbourg meinau 67000 strasbourg;1;décrit;fbd187d346998dac7e18137db3807967d80121538200a0c535e1ca072bce7d8e
+24-77590;;;;;;
+24-80126;255601072;45261400;lignol et naizin 56500 naizin;1;unique;
+24-9499;217803378;45314300;rue du trou a sablons 78270 limetz villez;1;unique;
+24-97885;;;;;;
+25-100789;;;;;;
+25-104220;;45316110;hotel de ville 69100 villeurbanne;1;décrit;f123fc18416d2ffe309438563d1405311ee1fa730f348408e0a454a765d50ae0
+25-104625;200066058;45232410;territoire de saint louis agglomeration 68305 saint louis;1;unique;
+25-104849;130001712;45221119;pont d aquitaine gironde;1;unique;
+25-104869;255601072;45232150;communes de la chapelle neuve guehenno lignol et bohal 56000 eau du morbihan;1;unique;
+25-1110;255601072;71300000;territoire de eau du morbihan 56000 vannes;1;unique;
+25-115907;216600379;50510000;16 boulevard las bigues 66145 canet en roussillon | 66140 canet en roussillon;2;décrit;e953537745e00ada69afed0997052ccfff8b4bfb1b5d144397a506bdd7c4fc7f
+25-11672;255601072;45232150;communes de locmine moustoir ac bignan moreac 56500 locmine;1;unique;
+25-119402;219400652;45316110;94150 rungis;1;décrit;7786c090afef44d44ba0c7c3dca9b7d6c6e8197e9abd4f92fe29b38c80942c1b
+25-121197;218720100;50232100;2 place de l eglise 87430 verneuil sur vienne;1;décrit;efc97919b536d415199a26e96c06670811ad8ea2e67350faccfa153d1c35c5d6
+25-125459;216901231;31682100;71 rue saint pierre de vaise 69009 lyon 69009 lyon;1;unique;
+25-12592;244500427;90460000;les 20 communes du territoire de la communaute de communes des loges 45110 chateauneuf sur loire;1;unique;
+25-126871;213804214;45316110;territoire communal 38400 saint martin d heres;2;décrit;1c229909351b8443bc1b1428cd293f8294eace9680dc6135497161d2ddd43d1d
+25-129823;;45232100;eau de paris dip 19 rue neuve tolbiac cs 61373 75214 paris cedex 13;1;décrit;e7b6c603adf7d7c138578f395ed70c92cb064fdace1a34ab17972b2e20a13fb6
+25-132636;211301122;34993000;ville de velaux;1;unique;
+25-132685;212503882;45316110;territoire communal 25200 montbeliard;1;unique;
+25-13446;;34993000;;3;décrit;c5d925c431f04bae34107da6bab249c27e33baba7a76c682f2b43032e7ef82c6
+25-17164;210600839;45316110;menton | ville de menton;2;décrit;c6efe984e50e1bd96962b466f32e08ec5ba24a2e44a889126ab227434b7fa9c3
+25-21148;216902668;45220000;69100 villeurbanne;1;unique;
+25-21400;211300827;45316110;;1;unique;
+25-23117;528568397;45232411;28100 communaute d agglomeration du pays de dreux;1;unique;
+25-29827;200041424;90470000;siaepa o2 bray 76270 neufchatel en bray;1;unique;
+25-33925;;50232100;sites de l universite paris saclay departements 91 92 et 94 91400 orsay;1;décrit;2ce4329a10b3860466923e47844b310f9c019e911e47caaf4ab52d77bd34a7cf
+25-39822;243301405;45232150;territoire communautaire;1;unique;
+25-4264;257101741;45232150;territoire du sie de grosne et guye;1;unique;
+25-43352;;45330000;universite paris saclay sites localises dans les departements 91 92 et 94 91400 orsay;1;décrit;75040c9facd088aa121644895ffd9cde7d4d7388ec0915baa49601d45d4ff797
+25-45870;255601072;45232150;eau du morbihan 56000 eau du morbihan;1;unique;
+25-52809;215404153;;54530 pagny sur moselle;1;unique;
+25-53643;;90400000;territoire de saint etienne metropole a l exception des communes gerees par le sima coise sauf changement pendant la duree d execution du marche 42000 saint etienne;1;décrit;da8bbe4ff5927afc1a6d9d862f2510e23d5db9e03335009e2a4e16672554f80e
+25-59386;213903008;45316110;centre ville quartier est et quartier nord 39000 lons le saunier;3;décrit;2240337feb7c652350f9d8d7382c4b18e40b05806c11389f9d6503c2278e1f84
+25-62493;213000078;34993000;ville d ales;1;unique;
+25-63874;;45232440;territoire de l eurometropole de strasbourg 67000 strasbourg;1;décrit;d1aa058c577fdc25015fbd4a1aaf9f289b15065ba3d93eeec3af2e677c396aa6
+25-6443;210500856;65100000;80 place du chalvet 05100 montgenevre;1;unique;
+25-76306;217802339;45315600;78810 feucherolles;1;unique;
+25-79065;217804988;50500000;78300 poissy;1;décrit;ff2458d0302821fe6d3db03f9c1649a8e7217a0b2d844aa92e01e43c35289fe8
+25-8239;255601072;45232150;communes de gourin lignol ploerdut plouray et guiscriff 56110 gourin;1;unique;
+25-8372;255601072;45232150;territoire de blavet bellevue ocean communaute 56000 blavet bellevue ocean communaute;1;unique;
+25-8408;255601072;45232150;territoire d arc sud bretagne 56000 arc sud bretagne;1;unique;
+25-8409;255601072;45232150;territoire de redon agglomeration bretagne sud 56000 redon agglomeration bretagne sud;1;unique;
+25-8735;246700488;90711500;territoire de l eurometropole de strasbourgersteinerstein krafftnordhouse 67100 strasbourg;1;unique;
+25-90279;219200508;45311200;ville de nanterre 92000 nanterre;1;décrit;a0eff090f2477fdea3d039475ba82fd6a9c5900a26f4b45070e1be1419c084f1
+25-963;210100533;45316110;bourg en bresse;2;décrit;5028c7599cda847d8f1b96e89a904efcb8ec4905c4e109ba94b4fbb9fce6def2
+25-97628;255601072;45232150;territoire de belle ile en mer 56000 belle ile en mer;1;unique;
+25-99462;255601072;45232150;territoire de redon agglomeration bretagne sud 56000 redon agglomeration bretagne sud;1;unique;
+26-42937;200068500;45316110;14 rue neuve 59400 cambrai;2;décrit;73accd267bdcbca0c96f21025b4919470a8d23185d3ecf4f351033829581ada7
+26-47685;217701010;90481000;chatenay sur seine 77126;1;unique;
+26-52190;200070142;90460000;territoire de la communaute de communes lyons andelle;1;unique;

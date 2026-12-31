@@ -1,0 +1,116 @@
+id;famille;operation
+assistant-transripts;R;Transcrire une réunion
+fonds-prevention-argile;I;Instruire une demande liée au retrait-gonflement des argiles
+estime.formation;S;Estimer les ressources pendant une formation
+guichet-unique-de-la-haie-envergo-agricole;I;Appliquer les règles relatives aux haies
+seves;P;Coordonner des événements sanitaires
+srdt-ia;R;Préparer une réponse écrite
+sante-psy-etudiant;O;Orienter un étudiant vers un soutien psychologique
+ecopass;S;Calculer un coût environnemental
+archifiltre;D;Trier un fonds d’archives
+ami;O;Accompagner une démarche sur mobile
+coop-biodiv;P;Mobiliser les collectivités sur la biodiversité
+guichet-territorial-pour-la-transition-ecologique;O;Orienter un territoire dans sa transition écologique
+dpm-facile;P;Gérer le domaine public maritime naturel
+gpl-connect;P;Suivre les finances des collectivités
+services-web-anct;O;Trouver un service numérique pour une collectivité
+signaux-faibles;S;Repérer les entreprises en difficulté
+sami;D;Consolider des mesures de terrain
+mileva;R;Assister une demande de ressources humaines
+guichet-entreprises-nc;I;Traiter une démarche d’entreprise
+jacepair;O;Rechercher une référence juridique
+carte-archeologique-nationale;D;Publier un inventaire archéologique
+profilence;O;Rapprocher un candidat et une entreprise
+assistant-rh;R;Aider un gestionnaire de ressources humaines
+apax;O;Accompagner le parcours d’un patient
+bougainville;P;Suivre un projet européen
+reponse;O;Informer un ressortissant étranger
+1-eleve-1-stage;O;Trouver un stage scolaire
+partageons-l-eau;D;Mesurer des prélèvements d’eau
+handicompatible;O;Conseiller un demandeur d’emploi en situation de handicap
+alexi;P;Prévenir les impayés locatifs
+nc.connect;C;Donner accès à plusieurs services publics
+one-trick-pony;D;Transférer des données de Démarche numérique vers Grist
+dahlia;I;Suivre un contentieux de logement opposable
+mobilic;P;Suivre le temps de travail dans les transports
+cartographie.nationale;O;Localiser une structure d’accompagnement
+mes-evenements-emploi;O;Trouver un événement pour l’emploi
+transition-ecologique-des-entreprises;O;Identifier une aide à la transition écologique
+visio;C;Organiser une réunion à distance
+adaptation-au-changement-climatique-acc;R;Conseiller sur l’adaptation climatique
+archeolog-ia;S;Détecter un site archéologique potentiel
+faritas;I;Faciliter le recouvrement fiscal
+transports-sanitaires;P;Organiser les transports sanitaires
+m-ir-ai;R;Assister une tâche administrative par IA
+plateforme-agriculteurs;O;Identifier une aide agricole
+mentorat;O;Trouver un mentor pour préparer un concours
+communs-de-la-transition-ecologique-des-collectivites;D;Échanger des données de transition écologique
+sylva-san;D;Relever un problème sanitaire en forêt
+enviro-gend;P;Suivre des atteintes à l’environnement
+mes-aides;S;Simuler des droits sociaux
+diag-mob;S;Évaluer les déplacements domicile-travail
+bambin;S;Évaluer l’exposition au bruit
+piloter-le-budget-de-mon-produit-numerique;P;Piloter le budget d’un produit numérique
+peste-porcine-africaine;S;Éclairer une décision de santé animale
+carbure;D;Suivre les flux de bioénergies
+reglementation-nitrates;I;Appliquer la réglementation sur les nitrates
+albert-api;R;Mettre à disposition des services d’IA générative
+compte.rendu.vif;R;Rédiger un compte rendu
+docs;C;Coéditer un document
+gestion.subventions.locales;I;Instruire une subvention locale
+demain-specialiste-cyber;F;Former des jeunes à la sécurité numérique
+an-su;F;Préparer une séquence pédagogique
+astree;R;Assister le traitement de requêtes
+agreste;D;Diffuser des données statistiques agricoles
+document-ia;R;Extraire des informations de pièces justificatives
+nomad;O;Rechercher un espace de travail
+dalo-assist-usagers-et-contentieux;I;Traiter un contentieux DALO
+e-controle;C;Échanger des documents de contrôle
+fichiers;C;Conserver des fichiers
+monprojetsup;O;Préparer une orientation après le baccalauréat
+cahiers-citoyens;D;Publier les cahiers de doléances
+investigation-cour-d-appel-de-paris;I;Instruire un dossier au parquet
+plante-et-moi;P;Organiser la végétalisation en ville
+stage-direct;F;Encadrer les stages de magistrats
+filiere-economique-du-sport;P;Animer la filière économique du sport
+plateforme-de-l-engagement;O;Recommander une mission d’engagement
+gestion-et-pilotage-du-parc-d-hebergement-du-dispositif-national-d-acceuil;P;Suivre les places d’hébergement pour demandeurs d’asile
+equipements-bio;D;Cartographier les filières biologiques locales
+tacct;P;Construire une démarche territoriale d’adaptation
+data-foncier;D;Analyser le foncier
+inspecteur-augmente;R;Assister le travail d’inspection
+trame;P;Gérer des contacts
+miroir;S;Identifier un bien culturel par l’image
+viz-eau;D;Éclairer une décision de gestion de l’eau
+agrements-assistants-maternels-et-familiaux;I;Vérifier la validité d’un agrément
+eval-ia;R;Assister une évaluation environnementale
+api-and-communs-numeriques-de-la-cour-de-cassation;D;Publier des données juridiques
+suite.territoriale;C;Fournir des outils numériques aux collectivités
+mon-suivi-justice;P;Suivre les convocations judiciaires
+recocyber;O;Retrouver des recommandations de protection numérique
+vigieau;O;Communiquer les restrictions d’usage de l’eau
+resana;C;Partager des espaces de travail
+sain-eau;D;Suivre l’impact de l’assainissement
+simul-nr;S;Estimer l’impôt d’un non-résident
+la-plateforme-de-l-inclusion-produit-unifie;O;Rapprocher candidats, employeurs et prescripteurs
+estime;S;Estimer l’effet d’une reprise d’activité
+ecco;P;Gérer un projet
+grist.numerique.gouv.fr;D;Organiser des données tabulaires
+notifications-v1;C;Notifier les usagers
+si-commun-at-pro;O;Préparer une transition professionnelle
+ca-se;D;Visualiser une situation spatiale
+apilos;I;Instruire un conventionnement de logement social
+france-transfert;C;Transférer des fichiers
+agents.en.intervention;P;Coordonner des interventions
+stop-punaises;O;Accompagner le traitement d’une infestation
+cyber-en-jeux;F;Former à la sécurité numérique par le jeu
+mes-services-cyber;O;Identifier une offre de protection numérique
+plateforme-d-admission-au-doctorat;I;Instruire une admission en doctorat
+csplab;O;Orienter vers un métier du service public
+eval-ap;S;Évaluer des chaînes de traitement par IA
+resultats-elections-fpt;D;Centraliser les résultats électoraux
+social-numerique-gouv-fr;C;Héberger des comptes institutionnels
+mon-devis-sans-oublis;I;Contrôler la complétude d’un devis
+mistral-penal;I;Suivre des dossiers de greffe
+mon-assistant-ia;R;Assister un agent dans ses tâches par IA
+pilotagevoiepro;P;Adapter la carte des formations professionnelles
