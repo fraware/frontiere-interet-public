@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   preparer_base:
-    if: github.repository == 'fraware/frontiere-institut-interet-public'
+    if: github.repository == 'fraware/frontiere-interet-public' && github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:

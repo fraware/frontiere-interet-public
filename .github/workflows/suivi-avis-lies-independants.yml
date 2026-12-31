@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   collecter:
-    if: github.repository == 'fraware/frontiere-institut-interet-public'
+    if: github.repository == 'fraware/frontiere-interet-public' && github.event_name == 'workflow_dispatch'
     name: Contrôler les avis cités et archiver les réponses officielles
     runs-on: ubuntu-latest
     timeout-minutes: 20

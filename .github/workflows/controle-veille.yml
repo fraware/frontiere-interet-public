@@ -28,7 +28,7 @@ concurrency:
 
 jobs:
   diagnostic:
-    if: github.repository == 'fraware/frontiere-institut-interet-public'
+    if: github.repository == 'fraware/frontiere-interet-public'
     name: "Vérifier les relevés et les procédures"
     runs-on: ubuntu-latest
     timeout-minutes: 12

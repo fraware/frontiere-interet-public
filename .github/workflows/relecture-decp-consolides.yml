@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   relire:
-    if: github.repository == 'fraware/frontiere-institut-interet-public'
+    if: github.repository == 'fraware/frontiere-interet-public' && github.event_name == 'workflow_dispatch'
     name: Contrôler les sources primaires et requalifier les offres NC
     runs-on: ubuntu-latest
     timeout-minutes: 25

@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   inventorier:
-    if: github.repository == 'fraware/frontiere-institut-interet-public'
+    if: github.repository == 'fraware/frontiere-interet-public' && github.event_name == 'workflow_dispatch'
     name: Reconstituer les références de consultation depuis les sources
     runs-on: ubuntu-latest
     timeout-minutes: 20

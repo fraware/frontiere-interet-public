@@ -39,7 +39,7 @@ concurrency:
 
 jobs:
   capturer:
-    if: github.repository == 'fraware/frontiere-institut-interet-public'
+    if: github.repository == 'fraware/frontiere-interet-public'
     name: Capturer et contrôler les notices officielles
     runs-on: ubuntu-latest
     timeout-minutes: 10

@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   reconstituer:
-    if: github.repository == 'fraware/frontiere-institut-interet-public'
+    if: github.repository == 'fraware/frontiere-interet-public' && github.event_name == 'workflow_dispatch'
     name: Vérifier et joindre les preuves documentaires
     runs-on: ubuntu-latest
     timeout-minutes: 20
