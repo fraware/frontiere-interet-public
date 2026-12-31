@@ -139,3 +139,21 @@ def test_parcours():
         and not x["premier_echec_au_succes_s"]
         for x in t
     )
+
+
+def test_premiere_veille():
+    from scripts.veille11 import initialiser, differences
+    import xml.etree.ElementTree as ET
+
+    t = lire("avis_annuels.csv")
+    profil = json.loads((DOSSIER / "profil.json").read_bytes())
+    flux, premier = initialiser(t, profil)
+    assert premier["etat"]["avis"] and premier["edition_initiale"]
+    assert all(premier[k] is None for k in ("ajouts", "revisions", "sorties"))
+    assert not ET.fromstring(flux).findall(".//item")
+    _, suivant = differences(t, t, profil)
+    assert (
+        suivant["etat"]["avis"] == premier["etat"]["avis"] and suivant["ajouts"] == []
+    )
+    with pytest.raises(ValueError):
+        initialiser([], profil)
