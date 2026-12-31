@@ -1,7 +1,7 @@
 """Empaqueter les ressources de trois reprises puis rejouer sans accès réseau."""
 
 from pathlib import Path
-import os, json, sys, hashlib, subprocess, tarfile, time
+import os, json, sys, hashlib, subprocess, tarfile, socket
 from scripts.echantillons import lire
 from scripts.chronometre21 import mesurer
 
@@ -23,7 +23,10 @@ def preparer(p):
 
 
 def rejouer(p):
-    if set(os.listdir("/sys/class/net")) != {"lo"}:
+    # sysfs peut refléter le montage de l’hôte. Vérifier les interfaces du processus.
+    interfaces = {nom for _, nom in socket.if_nameindex()}
+    print("Interfaces", sorted(interfaces), flush=True)
+    if interfaces != {"lo"}:
         raise RuntimeError("réseau non isolé")
     a = p / "ressources.tar"
     h = empreinte(a)
