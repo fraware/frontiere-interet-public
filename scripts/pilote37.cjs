@@ -2,6 +2,7 @@
 // Sous-ensemble Client de Knex. Banc local jetable sans données personnelles.
 const {EventEmitter}=require('node:events');
 const fs=require('node:fs');
+const journal=require('node:path').resolve(__dirname,'../../pilotage37.log');
 const postgres=require('postgres');
 
 class Client extends EventEmitter {
@@ -19,7 +20,7 @@ class Client extends EventEmitter {
     this.sql.unsafe(text,values).then(r=>{
       const result=x=>({command:x.command,rows:Array.from(x),rowCount:x.count});
       const multi=Array.isArray(r[0])&&r[0].command;
-      fs.appendFileSync('pilotage37.log',(multi?'MULTI':r.command)+'\n');
+      fs.appendFileSync(journal,(multi?'MULTI':r.command)+'\n');
       cb(null,multi?r.map(result):result(r));
     },cb);
   }

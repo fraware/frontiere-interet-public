@@ -121,6 +121,7 @@ def reconstruire(d, arch):
         )
         (root / "pilotage37.log").symlink_to(d / "requêtes37")
 
+    echecs = []
     for x in lire("reprise19.csv"):
         nom = x["id"]
         variantes = {"origine": None}
@@ -128,12 +129,23 @@ def reconstruire(d, arch):
             variantes["postgres.js"] = substituer
         try:
             essai(d, nom, systeme=systeme, variantes=variantes, journal="OBS37")
+        except Exception as exc:
+            echecs.append((nom, str(exc)))
+            f = d / "initial" / nom / (nom + ".controle")
+            if f.is_file():
+                lines = f.read_text(errors="replace").splitlines()
+                for i, l in enumerate(lines):
+                    if " failing" in l or "Error:" in l:
+                        print("\n".join(lines[i : i + 15])[:1600])
+                        break
         finally:
             if nom.startswith("agrements") and (d / "requêtes37").exists():
                 compte = Counter((d / "requêtes37").read_text().splitlines())
                 print("SQL37 " + json.dumps(compte), flush=True)
         if nom.startswith("agrements") and not (d / "requêtes37").is_file():
-            raise ValueError("pilote non exécuté")
+            echecs.append((nom, "pilote non exécuté"))
+    if echecs:
+        raise RuntimeError(echecs)
 
 
 if __name__ == "__main__":
