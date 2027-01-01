@@ -12,7 +12,11 @@ RACINE = Path(".github/workflows")
 def revue():
     for a in lire("maintenance27.csv"):
         f = a["fichier"]
-        s = (RACINE / f).read_text()
+        # Version historique remplacée par une collecte sans fusion au cycle 30.
+        chemin = RACINE / f
+        if f == "collecte-besoins-publics.yml":
+            chemin = Path("demande/collecte-besoins-publics28.yml")
+        s = chemin.read_text()
         write = bool(re.search(r":\s*write\b", s))
         cron = bool(re.search(r"^\s*-\s*cron\s*:", s, re.M))
         if (write, cron) != (
