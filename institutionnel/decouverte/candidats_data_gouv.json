@@ -309,7 +309,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T23:04:23.807000+00:00",
+      "donnees_actualisees_le": "2026-12-29T20:24:18.196000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "unknown",
       "id": "5369935aa3a729239d204185",
@@ -325,21 +325,21 @@
         {
           "format": "csv",
           "id": "795b6bf4-2f63-489f-9739-532c036ea22c",
-          "modifie_le": "2026-12-20T23:04:23.807637+00:00",
+          "modifie_le": "2026-12-29T19:07:45.773170+00:00",
           "titre": "Fichier CSV",
           "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-espe-parcours_meef/download?format=csv"
         },
         {
           "format": "json",
           "id": "081d6d4c-47de-497c-92d7-2f8e88ee7a31",
-          "modifie_le": "2026-12-20T12:27:59.598333+00:00",
+          "modifie_le": "2026-12-29T07:39:25.180662+00:00",
           "titre": "Fichier JSON",
           "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-espe-parcours_meef/download?format=json"
         },
         {
           "format": "xls",
           "id": "d0a7e922-734b-41de-991c-5a555dd1bc1d",
-          "modifie_le": "2026-12-20T16:33:45.579751+00:00",
+          "modifie_le": "2026-12-29T20:24:18.196900+00:00",
           "titre": "Fichier XLS",
           "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-espe-parcours_meef/download?format=xls"
         },
@@ -357,7 +357,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T03:02:14.731000+00:00",
+      "donnees_actualisees_le": "2026-12-31T20:07:37.858000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "annual",
       "id": "53699373a3a729239d2041c4",
@@ -373,7 +373,7 @@
         {
           "format": "csv",
           "id": "0ac17356-4014-4db0-bd51-b34c8fba1550",
-          "modifie_le": "2026-12-21T03:02:14.731374+00:00",
+          "modifie_le": "2026-12-31T20:07:37.858312+00:00",
           "titre": "Fichier CSV",
           "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-atlas_regional-effectifs-d-etudiants-inscrits/download?format=csv"
         },
@@ -460,7 +460,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T05:09:04.303000+00:00",
+      "donnees_actualisees_le": "2026-12-31T17:49:05.952000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "annual",
       "id": "53699374a3a729239d2041cc",
@@ -476,7 +476,7 @@
         {
           "format": "api",
           "id": "ad71e2e9-d5d9-4f61-a708-4209ac00e414",
-          "modifie_le": "2026-12-21T05:09:04.303884+00:00",
+          "modifie_le": "2026-12-31T17:49:05.952121+00:00",
           "titre": "API",
           "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-sise-effectifs-d-etudiants-inscrits-esr-public/?tab=api"
         },
@@ -842,7 +842,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T04:39:44.187000+00:00",
+      "donnees_actualisees_le": "2026-12-25T18:27:32.823000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "unknown",
       "id": "53699856a3a729239d204f21",
@@ -858,7 +858,7 @@
         {
           "format": "csv",
           "id": "18922637-3061-4473-b071-510c9cbffe84",
-          "modifie_le": "2026-12-17T00:09:47.581092+00:00",
+          "modifie_le": "2026-12-25T13:51:01.525489+00:00",
           "titre": "Fichier CSV",
           "url": "http://data.iledefrance.fr/explore/dataset/les_marches_publics_de_services_en_2012/download?format=csv"
         },
@@ -872,7 +872,7 @@
         {
           "format": "xls",
           "id": "649fe680-748e-4b36-a5bd-72ec5c6da43e",
-          "modifie_le": "2026-12-17T02:22:28.331187+00:00",
+          "modifie_le": "2026-12-25T18:27:32.823069+00:00",
           "titre": "Fichier XLS",
           "url": "http://data.iledefrance.fr/explore/dataset/les_marches_publics_de_services_en_2012/download?format=xls"
         }
@@ -1738,7 +1738,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T03:40:48.503000+00:00",
+      "donnees_actualisees_le": "2027-01-01T00:56:31.711000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
       "id": "53699dbfa3a729239d205ceb",
@@ -1755,28 +1755,28 @@
         {
           "format": "json",
           "id": "020eceb9-42ae-4700-b56c-55615a9bdeaf",
-          "modifie_le": "2026-12-21T00:59:55.158242+00:00",
+          "modifie_le": "2026-12-31T12:39:18.688224+00:00",
           "titre": "Fichier JSON",
           "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-principaux-etablissements-enseignement-superieur/download?format=json"
         },
         {
           "format": "csv",
           "id": "4f8684c6-4549-49cc-8fe2-dac127609a5d",
-          "modifie_le": "2026-12-21T03:40:48.503243+00:00",
+          "modifie_le": "2026-12-31T13:04:20.364940+00:00",
           "titre": "Fichier CSV",
           "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-principaux-etablissements-enseignement-superieur/download?format=csv"
         },
         {
           "format": "json",
           "id": "d013bfbd-d47a-42b9-96c9-2d506fd59058",
-          "modifie_le": "2026-12-21T00:48:58.421917+00:00",
+          "modifie_le": "2026-12-31T12:26:02.093914+00:00",
           "titre": "Fichier JSON",
           "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-principaux-etablissements-enseignement-superieur/download?format=json"
         },
         {
           "format": "xls",
           "id": "b25c7ffa-5500-47d5-a53e-b401cf07d877",
-          "modifie_le": "2026-12-20T06:44:05.465320+00:00",
+          "modifie_le": "2027-01-01T00:56:31.711299+00:00",
           "titre": "Fichier XLS",
           "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-principaux-etablissements-enseignement-superieur/download?format=xls"
         },
@@ -2871,7 +2871,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T21:50:29.507000+00:00",
+      "donnees_actualisees_le": "2027-01-01T00:58:17.275000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "annual",
       "id": "549355bbc751df357a04805a",
@@ -2887,14 +2887,14 @@
         {
           "format": "xls",
           "id": "abfd7d86-4414-4997-853e-9a4d4b0ad4be",
-          "modifie_le": "2026-12-20T21:50:29.507312+00:00",
+          "modifie_le": "2027-01-01T00:55:58.573464+00:00",
           "titre": "Extraction RERS effectif titulaires et non titulaires BIATSS , ES et EC de 2010 à 2014",
           "url": "http://sites.google.com/site/universitespc/code-sympa/Communaut%C3%A9%20universitaire%20prg%20150%20231%202010-2014.xlsx?attredirects=0&d=1"
         },
         {
           "format": "pdf",
           "id": "a2064aa3-3891-4e68-9163-fdcea833ee6d",
-          "modifie_le": "2026-12-20T19:16:16.879349+00:00",
+          "modifie_le": "2027-01-01T00:58:17.275705+00:00",
           "titre": "Personnel prg 150 231 dans le code SYMPA 2009 2014",
           "url": "http://sites.google.com/site/universitespc/code-sympa/EMPLOIS%20TITULAIRES%20CODE%20SYMPA%202009%202014.pdf?attredirects=0&d=1"
         }
@@ -3957,7 +3957,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-13T06:03:16.293000+00:00",
+      "donnees_actualisees_le": "2026-12-30T13:36:44.706000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
       "id": "559390f9c751df0139a453ba",
@@ -4008,7 +4008,7 @@
         {
           "format": "xml",
           "id": "c5babaa8-7e45-4187-ab70-dac6a049a334",
-          "modifie_le": "2026-12-13T06:03:16.293779+00:00",
+          "modifie_le": "2026-12-30T13:36:44.706997+00:00",
           "titre": "Annonces BOAMP 2026",
           "url": "https://echanges.dila.gouv.fr/OPENDATA/BOAMP/2026/"
         },
@@ -4108,7 +4108,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T04:46:29.692000+00:00",
+      "donnees_actualisees_le": "2027-01-01T01:03:22.278000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
       "id": "559e98cdc751df4443390bd3",
@@ -4124,14 +4124,14 @@
         {
           "format": "api",
           "id": "1172bece-0367-4ba7-b126-717032bcd147",
-          "modifie_le": "2026-12-21T04:46:29.692392+00:00",
+          "modifie_le": "2027-01-01T01:03:22.278057+00:00",
           "titre": "API",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-cartographie/?tab=api&refine.annee=2013-2014"
         },
         {
           "format": "png",
           "id": "fafa4ee7-f6fe-4e38-a212-b7f1ee6d32c6",
-          "modifie_le": "2026-12-21T03:15:19.557080+00:00",
+          "modifie_le": "2026-12-31T13:20:01.258884+00:00",
           "titre": "PNG",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-cartographie/?tab=images"
         }
@@ -4291,7 +4291,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T03:51:58.405000+00:00",
+      "donnees_actualisees_le": "2027-01-01T01:45:25.420000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "monthly",
       "id": "56535b0dc751df4793aad371",
@@ -4307,21 +4307,21 @@
         {
           "format": "",
           "id": "041b382a-b1dc-41e6-b159-7dd69921262d",
-          "modifie_le": "2026-12-20T19:55:15.803240+00:00",
+          "modifie_le": "2027-01-01T01:45:25.420966+00:00",
           "titre": "API",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr_telechargements_jeux_open_data/?tab=api"
         },
         {
           "format": "json",
           "id": "8e36fd99-dd13-4b28-9190-4909a4c81a95",
-          "modifie_le": "2026-12-21T03:51:58.405749+00:00",
+          "modifie_le": "2026-12-31T15:47:22.808027+00:00",
           "titre": "Json",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr_telechargements_jeux_open_data/download/?format=json&timezone=Europe/Berlin"
         },
         {
           "format": "csv",
           "id": "15ce9740-8551-48e9-a82b-1aea73dff937",
-          "modifie_le": "2026-12-19T13:07:56.673981+00:00",
+          "modifie_le": "2026-12-31T03:13:14.809378+00:00",
           "titre": "CSV",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr_telechargements_jeux_open_data/download/?format=csv&timezone=Europe/Berlin&use_labels_for_header=true"
         },
@@ -4851,7 +4851,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T20:36:58.072000+00:00",
+      "donnees_actualisees_le": "2027-01-01T01:50:27.160000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
       "id": "56d07dfcc751df61a1abb90c",
@@ -4867,7 +4867,7 @@
         {
           "format": "json",
           "id": "ba1a8d09-9c1f-4557-86f6-54a57f19014e",
-          "modifie_le": "2026-12-20T20:36:58.072410+00:00",
+          "modifie_le": "2027-01-01T01:50:27.160050+00:00",
           "titre": "Fichiers départementaux",
           "url": "https://github.com/cquest/annuaire-services-publics/tree/master/data"
         }
@@ -5814,7 +5814,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-17T14:37:59.377000+00:00",
+      "donnees_actualisees_le": "2026-12-26T21:02:34.293000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
       "id": "577ccc40c751df56389901a0",
@@ -5830,7 +5830,7 @@
         {
           "format": "",
           "id": "12beec11-c141-4e48-82af-05799aa1e995",
-          "modifie_le": "2026-12-17T14:37:59.377386+00:00",
+          "modifie_le": "2026-12-26T21:02:34.293357+00:00",
           "titre": "API",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-etablissements-publics-prives-impliques-recherche-developpement/api/?disjunctive.siren&disjunctive.tag"
         }
@@ -5841,7 +5841,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T17:25:34.207000+00:00",
+      "donnees_actualisees_le": "2027-01-01T01:41:43.518000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
       "id": "577ccccbc751df568d9901a0",
@@ -5857,28 +5857,28 @@
         {
           "format": "xls",
           "id": "27a8d727-bfeb-406e-97fc-bf1b18643b97",
-          "modifie_le": "2026-12-20T17:25:34.207577+00:00",
+          "modifie_le": "2026-12-31T16:09:53.399659+00:00",
           "titre": "Format XLS",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-structures-recherche-publiques-actives/download/?format=xls&timezone=Europe/Berlin&use_labels_for_header=true"
         },
         {
           "format": "json",
           "id": "05686ec3-eb2f-40d0-a2f7-dc01fb9cdbad",
-          "modifie_le": "2026-12-20T17:00:45.785456+00:00",
+          "modifie_le": "2027-01-01T01:41:43.518989+00:00",
           "titre": "format JSON",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-structures-recherche-publiques-actives/download/?format=json&timezone=Europe/Berlin"
         },
         {
           "format": "csv",
           "id": "7f8d624b-7e75-4e6e-b516-73c8c70b4f76",
-          "modifie_le": "2026-12-20T15:10:11.402942+00:00",
+          "modifie_le": "2027-01-01T01:27:39.755055+00:00",
           "titre": "Format CSV",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-structures-recherche-publiques-actives/download/?format=csv&timezone=Europe/Berlin&use_labels_for_header=true"
         },
         {
           "format": "",
           "id": "74f5979b-73b2-4558-9fa2-7cf127b795c2",
-          "modifie_le": "2026-12-20T06:40:48.747518+00:00",
+          "modifie_le": "2026-12-25T01:47:22.027776+00:00",
           "titre": "API",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-etablissements-publics-prives-impliques-recherche-developpement/api/?disjunctive.siren&disjunctive.tag"
         }
@@ -5950,7 +5950,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T07:07:51.536000+00:00",
+      "donnees_actualisees_le": "2027-01-01T01:11:45.485000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "annual",
       "id": "57bea1c6c751df054897bae5",
@@ -5967,21 +5967,21 @@
         {
           "format": "csv",
           "id": "51401a7a-0efa-48ae-a108-74b8c35ff5b4",
-          "modifie_le": "2026-12-20T20:23:17.175938+00:00",
+          "modifie_le": "2027-01-01T00:07:33.422691+00:00",
           "titre": "Marchés publics 2015",
           "url": "http://data.stmalo-agglomeration.fr/explore/dataset/liste-des-marches-publics-conclus-en-20150/export"
         },
         {
           "format": "csv",
           "id": "a5b34a70-8656-4b9d-a0f1-c73c83765d89",
-          "modifie_le": "2026-12-21T07:07:51.536271+00:00",
+          "modifie_le": "2027-01-01T01:11:45.485920+00:00",
           "titre": "Marchés publics 2014",
           "url": "http://data.stmalo-agglomeration.fr/explore/dataset/liste-des-marches-publics-conclus-en-20140/export"
         },
         {
           "format": "csv",
           "id": "97a5b5cf-5156-42a4-8c02-57ade2c47b8e",
-          "modifie_le": "2026-12-21T01:14:25.524716+00:00",
+          "modifie_le": "2026-12-31T12:12:09.720414+00:00",
           "titre": "Marchés publics 2013",
           "url": "http://data.stmalo-agglomeration.fr/explore/dataset/liste-des-marches-publics-conclus-en-2013/export/"
         }
@@ -5992,7 +5992,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T04:58:26.967000+00:00",
+      "donnees_actualisees_le": "2026-12-31T15:17:37.567000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "annual",
       "id": "57bea758c751df0fb197bae5",
@@ -6008,14 +6008,14 @@
         {
           "format": "csv",
           "id": "3a0b83fe-5daf-42b3-8ce0-7f81b386d1d1",
-          "modifie_le": "2026-12-20T04:10:15.669908+00:00",
+          "modifie_le": "2026-12-31T12:28:01.427225+00:00",
           "titre": "Marchés publics 2014",
           "url": "http://data.stmalo-agglomeration.fr/explore/dataset/liste-des-marches-publics-conclus-en-2014/export"
         },
         {
           "format": "csv",
           "id": "d2d41969-0423-47c2-80b6-4df32ed285cc",
-          "modifie_le": "2026-12-21T04:58:26.967293+00:00",
+          "modifie_le": "2026-12-31T15:17:37.567760+00:00",
           "titre": "Marchés publics 2015",
           "url": "http://data.stmalo-agglomeration.fr/explore/dataset/liste-des-marches-publics-conclus-en-2015/export"
         }
@@ -6026,7 +6026,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T04:08:08.611000+00:00",
+      "donnees_actualisees_le": "2026-12-30T11:24:43.820000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "annual",
       "id": "57db115088ee3802f55ff490",
@@ -6070,7 +6070,7 @@
         {
           "format": "json",
           "id": "2ba9eb9a-6c54-4477-8f19-4c03dd3358a2",
-          "modifie_le": "2026-12-14T12:29:58.022950+00:00",
+          "modifie_le": "2026-12-30T11:24:43.820537+00:00",
           "titre": "Json",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-candidats-et-laureats-du-prix-peps-passion-enseignement-et-pedagogie/download/?format=json&timezone=Europe/Berlin"
         },
@@ -6084,7 +6084,7 @@
         {
           "format": "",
           "id": "e08f313a-37cd-4219-bea8-b20a289b3cd5",
-          "modifie_le": "2026-12-21T04:08:08.611417+00:00",
+          "modifie_le": "2026-12-24T16:11:22.036971+00:00",
           "titre": "API",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-candidats-et-laureats-du-prix-peps-passion-enseignement-et-pedagogie/api/"
         }
@@ -6095,7 +6095,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T05:52:25.707000+00:00",
+      "donnees_actualisees_le": "2026-12-31T23:51:16.770000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "annual",
       "id": "57db148888ee383cd95ff490",
@@ -6111,28 +6111,28 @@
         {
           "format": "xls",
           "id": "20113b59-12a3-4ad7-a8a4-2ea73958a1ca",
-          "modifie_le": "2026-12-20T15:35:47.406241+00:00",
+          "modifie_le": "2026-12-29T04:47:17.343032+00:00",
           "titre": "XLS",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr_esr_budgets-de-recherche-et-de-transfert-de-technologie-rt-des-collectivites-/download/?format=xls&timezone=Europe/Berlin&use_labels_for_header=true"
         },
         {
           "format": "json",
           "id": "6f794871-099a-4922-a6d0-99505b422f08",
-          "modifie_le": "2026-12-20T12:29:46.490488+00:00",
+          "modifie_le": "2026-12-31T19:14:19.779548+00:00",
           "titre": "Json",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr_esr_budgets-de-recherche-et-de-transfert-de-technologie-rt-des-collectivites-/download/?format=json&timezone=Europe/Berlin"
         },
         {
           "format": "csv/utf8",
           "id": "6e9de377-81b4-474b-84a2-f522c2c17e7d",
-          "modifie_le": "2026-12-21T05:52:25.707840+00:00",
+          "modifie_le": "2026-12-30T01:20:55.256738+00:00",
           "titre": "CSV",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr_esr_budgets-de-recherche-et-de-transfert-de-technologie-rt-des-collectivites-/download/?format=csv&timezone=Europe/Berlin&use_labels_for_header=true"
         },
         {
           "format": "",
           "id": "455ba302-c7e0-42c7-bfbc-8c4c0239c74d",
-          "modifie_le": "2026-12-15T14:07:28.610179+00:00",
+          "modifie_le": "2026-12-31T23:51:16.770288+00:00",
           "titre": "API",
           "url": "http://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr_esr_budgets-de-recherche-et-de-transfert-de-technologie-rt-des-collectivites-/api/"
         }
@@ -6569,12 +6569,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-16T23:01:14+00:00",
+      "donnees_actualisees_le": "2026-12-30T23:04:03+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "unknown",
       "id": "586dae6ba3a7290df5f4be7f",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-16T23:01:14+00:00",
+      "modifie_le": "2026-12-30T23:04:03+00:00",
       "nombre_ressources_rapportees": 4,
       "page": "https://www.data.gouv.fr/datasets/structures-de-recherche-publiques-actives-1",
       "producteur": "Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace",
@@ -6585,21 +6585,21 @@
         {
           "format": "csv",
           "id": "d6c58b36-cbc0-4dac-8bff-9bb2694b010e",
-          "modifie_le": "2026-12-16T23:01:14+00:00",
+          "modifie_le": "2026-12-30T23:04:03+00:00",
           "titre": "fr-esr-structures-recherche-publiques-actives.csv",
           "url": "https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-structures-recherche-publiques-actives/exports/csv?use_labels=true"
         },
         {
           "format": "json",
           "id": "b9bd7931-ea7a-469c-9455-d1aaf43d0aad",
-          "modifie_le": "2026-12-16T23:01:14+00:00",
+          "modifie_le": "2026-12-30T23:04:03+00:00",
           "titre": "fr-esr-structures-recherche-publiques-actives.json",
           "url": "https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-structures-recherche-publiques-actives/exports/json"
         },
         {
           "format": "json",
           "id": "9d062e74-c5da-4658-8a1b-08cfe51a5926",
-          "modifie_le": "2026-12-21T04:15:10.563202+00:00",
+          "modifie_le": "2026-12-31T12:23:21.745373+00:00",
           "titre": "Export au format GeoJSON",
           "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-structures-recherche-publiques-actives/download?format=geojson&timezone=Europe/Berlin&use_labels_for_header=false"
         },
@@ -6707,7 +6707,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T03:25:02.486000+00:00",
+      "donnees_actualisees_le": "2027-01-01T01:56:25.203000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
       "id": "587ccbcd88ee382c669b81a4",
@@ -6730,7 +6730,7 @@
         {
           "format": "json , csv , excel",
           "id": "b05b13c4-20ad-4939-98b6-f85dbbf71073",
-          "modifie_le": "2026-12-21T03:25:02.486515+00:00",
+          "modifie_le": "2027-01-01T01:56:25.203892+00:00",
           "titre": "API BOAMP",
           "url": "https://boamp-datadila.opendatasoft.com/explore/dataset/boamp/api/"
         }
@@ -6741,7 +6741,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T01:22:53.886000+00:00",
+      "donnees_actualisees_le": "2026-12-31T14:54:08.860000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
       "id": "5886230b88ee387e3f9b81a5",
@@ -6765,7 +6765,7 @@
         {
           "format": "xml",
           "id": "6f22cb26-9cb7-4eb0-9cde-53eb50bb45cf",
-          "modifie_le": "2026-12-21T01:22:53.886535+00:00",
+          "modifie_le": "2026-12-31T14:54:08.860403+00:00",
           "titre": "Définition du simulateur choix du forfait BOAMP",
           "url": "https://gitlab.com/pidila/sp-simulateurs-data/blob/master/definitions-des-simulateurs/forfaits.xml"
         }
@@ -22936,7 +22936,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T20:02:11.264000+00:00",
+      "donnees_actualisees_le": "2026-12-31T16:32:28.290000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "bimonthly",
       "id": "61f922ef2323bec4c65011cb",
@@ -22953,7 +22953,7 @@
         {
           "format": "xls",
           "id": "cd57810e-43ab-4537-9a5d-39f5d78ae1d0",
-          "modifie_le": "2026-12-20T20:02:11.264197+00:00",
+          "modifie_le": "2026-12-31T16:32:28.290130+00:00",
           "titre": "Agglopolys - marchés publics 2019",
           "url": "https://blois-agglopolys-centrevaldeloire.opendatasoft.com/explore/dataset/agglopolys-marches-publics-2019-maj-11122019/information/"
         }
@@ -22964,7 +22964,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T01:23:55.984000+00:00",
+      "donnees_actualisees_le": "2026-12-31T17:17:51.196000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "bimonthly",
       "id": "61f92396fc93496f60f559e6",
@@ -22980,7 +22980,7 @@
         {
           "format": "xls",
           "id": "4bd725eb-2017-45bf-8e34-c810e2a6bc6f",
-          "modifie_le": "2026-12-21T01:23:55.984028+00:00",
+          "modifie_le": "2026-12-31T17:17:51.196314+00:00",
           "titre": "Blois - marchés publics 2019",
           "url": "https://blois-agglopolys-centrevaldeloire.opendatasoft.com/explore/dataset/blois-marches-publics-2019-maj-11122019/information/"
         }
@@ -22991,7 +22991,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T02:28:20.033000+00:00",
+      "donnees_actualisees_le": "2026-12-31T19:47:24.938000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "bimonthly",
       "id": "61f9244e9941527fa2252a6b",
@@ -23007,7 +23007,7 @@
         {
           "format": "xls",
           "id": "8b778387-e118-4a0c-a16d-142d89ad592b",
-          "modifie_le": "2026-12-21T02:28:20.033620+00:00",
+          "modifie_le": "2026-12-31T19:47:24.938422+00:00",
           "titre": "Agglopolys - marchés publics 2018",
           "url": "https://blois-agglopolys-centrevaldeloire.opendatasoft.com/explore/dataset/agglopolys-marches-publics-2018/information/"
         }
@@ -23018,7 +23018,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T00:49:41.621000+00:00",
+      "donnees_actualisees_le": "2026-12-31T17:35:49.552000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "bimonthly",
       "id": "61f924f09c60ab56d9fac9e9",
@@ -23034,7 +23034,7 @@
         {
           "format": "xls",
           "id": "864fbc5e-da3a-4c79-8eeb-700d90d77ae6",
-          "modifie_le": "2026-12-21T00:49:41.621251+00:00",
+          "modifie_le": "2026-12-31T17:35:49.552930+00:00",
           "titre": "Blois - marchés publics 2018",
           "url": "https://blois-agglopolys-centrevaldeloire.opendatasoft.com/explore/dataset/blois-marches-publics-2018/information/"
         }
@@ -23623,12 +23623,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T22:40:04.259000+00:00",
+      "donnees_actualisees_le": "2026-12-31T22:40:05.408000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "monthly",
       "id": "62225f6a523b5729143b138c",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-20T22:40:04.262000+00:00",
+      "modifie_le": "2026-12-31T22:40:05.409000+00:00",
       "nombre_ressources_rapportees": 1,
       "page": "https://www.data.gouv.fr/datasets/referentiel-structure-de-la-plateforme-services-publics-plus-de-la-ditp",
       "producteur": "Direction Interministérielle de la Transformation Publique",
@@ -23640,9 +23640,9 @@
         {
           "format": "csv",
           "id": "2c13d23c-3217-4d59-9106-aa549495f36f",
-          "modifie_le": "2026-12-20T22:40:04.259000+00:00",
+          "modifie_le": "2026-12-31T22:40:05.408000+00:00",
           "titre": "export-structures.csv",
-          "url": "https://static.data.gouv.fr/resources/referentiel-structure-de-la-plateforme-services-publics-plus-de-la-ditp/2c13d23c-3217-4d59-9106-aa549495f36f/20261220-224003/export-structures.csv"
+          "url": "https://static.data.gouv.fr/resources/referentiel-structure-de-la-plateforme-services-publics-plus-de-la-ditp/2c13d23c-3217-4d59-9106-aa549495f36f/20261231-224003/export-structures.csv"
         }
       ],
       "reutilisation_potentielle": true,
@@ -23849,12 +23849,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-10-10T06:50:44.797000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:33:57.384000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "623e08af086bba04517431a3",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-10-10T06:50:44.797000+00:00",
+      "modifie_le": "2027-01-01T09:33:57.388000+00:00",
       "nombre_ressources_rapportees": 4,
       "page": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-part-des-vehicules-a-faibles-emissions-dans-le-renouvellement-dun-parc",
       "producteur": "data.gouv.fr",
@@ -23865,30 +23865,30 @@
         {
           "format": "csv",
           "id": "8de41e64-2ed5-4982-9e42-cf2721a2761c",
-          "modifie_le": "2026-10-10T06:46:03.306000+00:00",
-          "titre": "Consolidation de la dernière version à date du schéma (v0.1.3) - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-part-des-vehicules-a-faibles-emissions-dans-le-renouvellement-dun-parc/20261010-064602/consolidation-etalab-schema-vehicules-faibles-emissions-renouvellement-parc-v-0.1.3-20261010.csv"
+          "modifie_le": "2027-01-01T09:29:18.882000+00:00",
+          "titre": "Consolidation de la dernière version à date du schéma (v0.1.3) - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-part-des-vehicules-a-faibles-emissions-dans-le-renouvellement-dun-parc/8de41e64-2ed5-4982-9e42-cf2721a2761c/20270101-092918/consolidation-etalab-schema-vehicules-faibles-emissions-renouvellement-parc-v-0.1.3-20270101.csv"
         },
         {
           "format": "csv",
           "id": "61ea7bdf-5a44-4d1a-8043-b7aa96d5219b",
-          "modifie_le": "2026-10-10T06:46:00.642000+00:00",
-          "titre": "Consolidation de la v0.1.3 du schéma - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-part-des-vehicules-a-faibles-emissions-dans-le-renouvellement-dun-parc/20261010-064600/consolidation-etalab-schema-vehicules-faibles-emissions-renouvellement-parc-v-0.1.3-20261010.csv"
+          "modifie_le": "2027-01-01T09:29:15.942000+00:00",
+          "titre": "Consolidation de la v0.1.3 du schéma - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-part-des-vehicules-a-faibles-emissions-dans-le-renouvellement-dun-parc/61ea7bdf-5a44-4d1a-8043-b7aa96d5219b/20270101-092915/consolidation-etalab-schema-vehicules-faibles-emissions-renouvellement-parc-v-0.1.3-20270101.csv"
         },
         {
           "format": "csv",
           "id": "4f3697c9-c36a-4cee-b887-0adc0b08cd6e",
-          "modifie_le": "2026-10-10T06:45:58.019000+00:00",
-          "titre": "Consolidation de la v0.1.2 du schéma - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-part-des-vehicules-a-faibles-emissions-dans-le-renouvellement-dun-parc/20261010-064557/consolidation-etalab-schema-vehicules-faibles-emissions-renouvellement-parc-v-0.1.2-20261010.csv"
+          "modifie_le": "2027-01-01T09:29:13.054000+00:00",
+          "titre": "Consolidation de la v0.1.2 du schéma - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-part-des-vehicules-a-faibles-emissions-dans-le-renouvellement-dun-parc/4f3697c9-c36a-4cee-b887-0adc0b08cd6e/20270101-092912/consolidation-etalab-schema-vehicules-faibles-emissions-renouvellement-parc-v-0.1.2-20270101.csv"
         },
         {
           "format": "csv",
           "id": "4b3c46ee-2778-4410-ac08-8cd4c606d800",
-          "modifie_le": "2026-10-10T06:50:44.797000+00:00",
-          "titre": "Documentation sur la consolidation - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-part-des-vehicules-a-faibles-emissions-dans-le-renouvellement-dun-parc/20261010-065044/ref-table-etalab-schema-vehicules-faibles-emissions-renouvellement-parc.csv"
+          "modifie_le": "2027-01-01T09:33:57.384000+00:00",
+          "titre": "Documentation sur la consolidation - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-part-des-vehicules-a-faibles-emissions-dans-le-renouvellement-dun-parc/4b3c46ee-2778-4410-ac08-8cd4c606d800/20270101-093355/ref-table-etalab-schema-vehicules-faibles-emissions-renouvellement-parc.csv"
         }
       ],
       "reutilisation_potentielle": true,
@@ -23897,7 +23897,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T04:30:19.060000+00:00",
+      "donnees_actualisees_le": "2026-12-31T20:00:38.615000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "annual",
       "id": "6243fcf9baad4c7f02c71222",
@@ -23962,14 +23962,14 @@
         {
           "format": "url",
           "id": "a7d552cf-d75a-42cd-a2fe-7e9bcfe5b38e",
-          "modifie_le": "2026-12-21T04:30:19.060584+00:00",
+          "modifie_le": "2026-12-31T20:00:38.615983+00:00",
           "titre": "Autres données SuDocUH - Schéma de cohérence territoriale (SCoT)",
           "url": "https://www.data.gouv.fr/fr/datasets/schema-de-coherence-territoriale-scot-donnees-sudocuh-dernier-etat-des-lieux-annuel-au-31-decembre-2021/"
         },
         {
           "format": "url",
           "id": "c41f135d-eb1b-416f-b333-0ebbec894985",
-          "modifie_le": "2026-12-21T03:28:40.312061+00:00",
+          "modifie_le": "2026-12-31T15:25:38.836322+00:00",
           "titre": "Autres données SuDocUH - Planification nationale des documents d'urbanisme",
           "url": "https://www.data.gouv.fr/fr/datasets/planification-nationale-des-documents-durbanisme-donnees-sudocuh-dernier-etat-des-lieux-annuel-au-31-decembre-2021/"
         }
@@ -25598,7 +25598,7 @@
         {
           "format": "file:///srv/udata/ftype/html",
           "id": "03207452-2293-4442-85c8-81a511916194",
-          "modifie_le": "2026-12-21T00:03:39.667725+00:00",
+          "modifie_le": "2027-01-01T01:58:11.675844+00:00",
           "titre": "ArcGIS Hub Dataset",
           "url": "https://psig-opendata-mtpm.hub.arcgis.com/datasets/c594e4a7e6644314993dcd415ba65862_0"
         }
@@ -26816,12 +26816,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T07:13:03.501000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:34:03.707000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "monthly",
       "id": "64060c2ac773dcf3fabbe5d2",
       "licence_declaree": "notspecified",
-      "modifie_le": "2026-12-21T07:13:03.508000+00:00",
+      "modifie_le": "2027-01-01T09:34:03.720000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/public-charging-stations-for-electric-cars-from-several-cpos",
       "producteur": "Eco-Movement",
@@ -26832,16 +26832,16 @@
         {
           "format": "csv",
           "id": "b20d2793-db42-4d6d-a0b4-e94bf5ee4279",
-          "modifie_le": "2026-12-21T07:13:03.501000+00:00",
+          "modifie_le": "2027-01-01T09:34:03.707000+00:00",
           "titre": "irve-dynamique.csv",
-          "url": "https://static.data.gouv.fr/resources/public-charging-stations-for-electric-cars-from-several-cpos/b20d2793-db42-4d6d-a0b4-e94bf5ee4279/20261221-071303/irve-dynamique.csv"
+          "url": "https://static.data.gouv.fr/resources/public-charging-stations-for-electric-cars-from-several-cpos/b20d2793-db42-4d6d-a0b4-e94bf5ee4279/20270101-093403/irve-dynamique.csv"
         },
         {
           "format": "csv",
           "id": "b11113db-875d-41c7-8673-0cf8ad43e917",
-          "modifie_le": "2026-12-20T19:00:34.922000+00:00",
+          "modifie_le": "2026-12-31T19:00:36.027000+00:00",
           "titre": "irve-statique.csv",
-          "url": "https://static.data.gouv.fr/resources/public-charging-stations-for-electric-cars-from-several-cpos/b11113db-875d-41c7-8673-0cf8ad43e917/20261220-190034/irve-statique.csv"
+          "url": "https://static.data.gouv.fr/resources/public-charging-stations-for-electric-cars-from-several-cpos/b11113db-875d-41c7-8673-0cf8ad43e917/20261231-190034/irve-statique.csv"
         }
       ],
       "reutilisation_potentielle": false,
@@ -28537,7 +28537,7 @@
       "frequence_declaree": "continuous",
       "id": "648095a6ed2b74c1c8a1f1c4",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-21T05:13:18.072000+00:00",
+      "modifie_le": "2026-12-28T05:08:12.142000+00:00",
       "nombre_ressources_rapportees": 3,
       "page": "https://www.data.gouv.fr/datasets/historique-de-la-mise-a-jour-de-la-base-services-et-equipements-publics",
       "producteur": "Brest métropole",
@@ -28614,12 +28614,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-18T20:28:27+00:00",
+      "donnees_actualisees_le": "2026-12-31T20:28:45+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "continuous",
       "id": "648095c2f3bcceac83621899",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-21T05:13:32.952000+00:00",
+      "modifie_le": "2026-12-28T05:08:28+00:00",
       "nombre_ressources_rapportees": 4,
       "page": "https://www.data.gouv.fr/datasets/services-et-equipements-publics-tous",
       "producteur": "Brest métropole",
@@ -28644,7 +28644,7 @@
         {
           "format": "shp",
           "id": "c592ff19-4a8b-41aa-99df-aea45537468e",
-          "modifie_le": "2026-12-18T20:28:27+00:00",
+          "modifie_le": "2026-12-31T20:28:45+00:00",
           "titre": "Téléchargement",
           "url": "https://echanges.brest-metropole.fr/VIPDU72/GPB/EQU_POI_SERVICESEQUIPEMENTS_V.zip"
         },
@@ -29225,12 +29225,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T04:00:40.638000+00:00",
+      "donnees_actualisees_le": "2026-12-31T04:00:50.858000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "64c062e06417adf6a69f7201",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-21T04:00:40.640000+00:00",
+      "modifie_le": "2026-12-31T04:00:50.861000+00:00",
       "nombre_ressources_rapportees": 1,
       "page": "https://www.data.gouv.fr/datasets/resultats-de-qualite-des-services-publics",
       "producteur": "Direction Interministérielle de la Transformation Publique",
@@ -29241,9 +29241,9 @@
         {
           "format": "csv",
           "id": "382ecfd2-8703-4490-8399-3b76144202c8",
-          "modifie_le": "2026-12-21T04:00:40.638000+00:00",
+          "modifie_le": "2026-12-31T04:00:50.858000+00:00",
           "titre": "export-resultats.csv",
-          "url": "https://static.data.gouv.fr/resources/resultats-de-qualite-des-services-publics/382ecfd2-8703-4490-8399-3b76144202c8/20261221-040039/export-resultats.csv"
+          "url": "https://static.data.gouv.fr/resources/resultats-de-qualite-des-services-publics/382ecfd2-8703-4490-8399-3b76144202c8/20261231-040045/export-resultats.csv"
         }
       ],
       "reutilisation_potentielle": true,
@@ -29252,12 +29252,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T22:00:13.953000+00:00",
+      "donnees_actualisees_le": "2026-12-31T22:06:07.375000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "64c062e0e1545c18019f7201",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-20T22:00:13.956000+00:00",
+      "modifie_le": "2026-12-31T22:06:07.380000+00:00",
       "nombre_ressources_rapportees": 1,
       "page": "https://www.data.gouv.fr/datasets/typologies-des-services-publics",
       "producteur": "Direction Interministérielle de la Transformation Publique",
@@ -29269,9 +29269,9 @@
         {
           "format": "csv",
           "id": "dc73a65c-5cc4-4d7d-8473-4f4644046556",
-          "modifie_le": "2026-12-20T22:00:13.953000+00:00",
+          "modifie_le": "2026-12-31T22:06:07.375000+00:00",
           "titre": "export-typologies.csv",
-          "url": "https://static.data.gouv.fr/resources/typologies-des-services-publics/dc73a65c-5cc4-4d7d-8473-4f4644046556/20261220-220013/export-typologies.csv"
+          "url": "https://static.data.gouv.fr/resources/typologies-des-services-publics/dc73a65c-5cc4-4d7d-8473-4f4644046556/20261231-220605/export-typologies.csv"
         }
       ],
       "reutilisation_potentielle": true,
@@ -29396,12 +29396,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-10-11T14:01:24.572000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:06:24.280000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "64cbb8d827d63db9f4e7e2d3",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-10-11T14:01:24.573000+00:00",
+      "modifie_le": "2027-01-01T09:06:24.283000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/projets-et-ordres-du-jour-des-conseils-et-bureaux-de-brest-metropole-et-des-conseils-de-la-ville-de-brest",
       "producteur": "Brest métropole",
@@ -29412,9 +29412,9 @@
         {
           "format": "csv",
           "id": "39691735-0349-4bbd-9e0f-c55cbb3fa8a0",
-          "modifie_le": "2026-10-11T14:01:24.572000+00:00",
+          "modifie_le": "2027-01-01T09:06:24.280000+00:00",
           "titre": "ordresdujour.csv",
-          "url": "https://static.data.gouv.fr/resources/projets-et-ordres-du-jour-des-conseils-et-bureaux-de-brest-metropole-et-des-conseils-de-la-ville-de-brest/20261011-140124/ordresdujour.csv"
+          "url": "https://static.data.gouv.fr/resources/projets-et-ordres-du-jour-des-conseils-et-bureaux-de-brest-metropole-et-des-conseils-de-la-ville-de-brest/39691735-0349-4bbd-9e0f-c55cbb3fa8a0/20270101-090624/ordresdujour.csv"
         },
         {
           "format": "csv",
@@ -30781,7 +30781,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-18T10:48:25+00:00",
+      "donnees_actualisees_le": "2026-12-24T09:06:49+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "monthly",
       "id": "65095a6ec3b9273b8b3c18db",
@@ -30797,7 +30797,7 @@
         {
           "format": "xml",
           "id": "9f87a689-6807-415b-b82e-01eb1e1baa93",
-          "modifie_le": "2026-12-18T10:48:25+00:00",
+          "modifie_le": "2026-12-24T09:06:49+00:00",
           "titre": "données essentielles marchés publics",
           "url": "https://www.marches-securises.fr"
         }
@@ -30873,6 +30873,33 @@
       "reutilisation_potentielle": true,
       "source_deja_suivie": false,
       "titre": "Silos de collecte sélective de la Métropole de Lyon"
+    },
+    {
+      "contenu_original_copie": false,
+      "donnees_actualisees_le": "2027-01-01T09:10:01+00:00",
+      "examen_licence_et_vie_privee_a_faire": true,
+      "frequence_declaree": "daily",
+      "id": "651427eaf6eab90fa3db2da3",
+      "licence_declaree": "lov2",
+      "modifie_le": "2027-01-01T09:10:01.886000+00:00",
+      "nombre_ressources_rapportees": 1,
+      "page": "https://www.data.gouv.fr/datasets/liste-des-societes-de-gestion-de-portefeuille-sgp-agreees-par-lamf",
+      "producteur": "Autorité des marchés financiers",
+      "recherches": [
+        "actualisations recentes"
+      ],
+      "ressources": [
+        {
+          "format": "csv",
+          "id": "2220f808-8908-4afc-98e3-cf74a25678e2",
+          "modifie_le": "2027-01-01T09:10:01+00:00",
+          "titre": "Liste-sgp-agrees",
+          "url": "https://amf.s3.sbg.io.cloud.ovh.net/LISTESSGP/export_od_listesgp_20270101094500_20270101101000.csv"
+        }
+      ],
+      "reutilisation_potentielle": true,
+      "source_deja_suivie": false,
+      "titre": "Liste des sociétés de gestion de portefeuille (SGP) agréées par l'AMF"
     },
     {
       "contenu_original_copie": false,
@@ -31165,6 +31192,33 @@
       "reutilisation_potentielle": true,
       "source_deja_suivie": false,
       "titre": "Part des véhicules à faibles émissions dans le renouvellement du parc du Ministère de la Transition écologique et les EP sous tutelle"
+    },
+    {
+      "contenu_original_copie": false,
+      "donnees_actualisees_le": "2027-01-01T09:05:01+00:00",
+      "examen_licence_et_vie_privee_a_faire": true,
+      "frequence_declaree": "daily",
+      "id": "653135cf052c9a87787413c2",
+      "licence_declaree": "lov2",
+      "modifie_le": "2027-01-01T09:05:02.030000+00:00",
+      "nombre_ressources_rapportees": 1,
+      "page": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca",
+      "producteur": "Autorité des marchés financiers",
+      "recherches": [
+        "actualisations recentes"
+      ],
+      "ressources": [
+        {
+          "format": "csv",
+          "id": "e03f8899-2499-4826-aaae-6842f520bdac",
+          "modifie_le": "2027-01-01T09:05:01+00:00",
+          "titre": "Liste-blanche-psca",
+          "url": "https://amf.s3.sbg.io.cloud.ovh.net/LISTESPSAN/export_od_listepsca_20270101094500_20270101100500.csv"
+        }
+      ],
+      "reutilisation_potentielle": true,
+      "source_deja_suivie": false,
+      "titre": "Liste blanche des prestataires de services sur crypto-actifs (PSCA)"
     },
     {
       "contenu_original_copie": false,
@@ -31583,6 +31637,33 @@
       "reutilisation_potentielle": false,
       "source_deja_suivie": false,
       "titre": "Bornes de recharges IZIVIA FAST"
+    },
+    {
+      "contenu_original_copie": false,
+      "donnees_actualisees_le": "2027-01-01T09:15:01+00:00",
+      "examen_licence_et_vie_privee_a_faire": true,
+      "frequence_declaree": "daily",
+      "id": "65709c9cae162fbc34e7ec05",
+      "licence_declaree": "lov2",
+      "modifie_le": "2027-01-01T09:15:01.628000+00:00",
+      "nombre_ressources_rapportees": 1,
+      "page": "https://www.data.gouv.fr/datasets/liste-blanche-des-offres-en-biens-divers",
+      "producteur": "Autorité des marchés financiers",
+      "recherches": [
+        "actualisations recentes"
+      ],
+      "ressources": [
+        {
+          "format": "csv",
+          "id": "06536670-c994-4704-845e-3c94d88367a3",
+          "modifie_le": "2027-01-01T09:15:01+00:00",
+          "titre": "Liste-blanche-offres-et-biens-divers",
+          "url": "https://amf.s3.sbg.io.cloud.ovh.net/LISTESBIENSDIVERS/export_od_liste_biens_divers_20270101094500_20270101101500.csv"
+        }
+      ],
+      "reutilisation_potentielle": true,
+      "source_deja_suivie": false,
+      "titre": "Liste blanche des offres en biens divers"
     },
     {
       "contenu_original_copie": false,
@@ -32032,8 +32113,8 @@
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
       "id": "6587554d70133e30dd9f35de",
-      "licence_declaree": "notspecified",
-      "modifie_le": "2023-12-23T21:48:51.581000+00:00",
+      "licence_declaree": "cc-by-sa",
+      "modifie_le": "2026-12-22T20:10:26.374000+00:00",
       "nombre_ressources_rapportees": 1,
       "page": "https://www.data.gouv.fr/datasets/budgets-de-lenseignement-scolaire-de-la-recherche-et-enseignement-superieur-et-de-letat",
       "producteur": "Épicycle",
@@ -32049,7 +32130,7 @@
           "url": "https://static.data.gouv.fr/resources/budgets-de-lenseignement-scolaire-de-la-recherche-et-enseignement-superieur-et-de-letat/20231223-214704/budgets-education-recherche-etat.csv"
         }
       ],
-      "reutilisation_potentielle": false,
+      "reutilisation_potentielle": true,
       "source_deja_suivie": false,
       "titre": "Budgets de l'enseignement scolaire, de la recherche et enseignement supérieur, et de l'État"
     },
@@ -32920,19 +33001,82 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-17T12:52:49.961000+00:00",
+      "donnees_actualisees_le": "2026-12-30T15:08:39.419000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "continuous",
       "id": "65af738956997a7f7fe2d502",
       "licence_declaree": "notspecified",
-      "modifie_le": "2026-12-17T12:52:49.998000+00:00",
-      "nombre_ressources_rapportees": 1344,
+      "modifie_le": "2026-12-30T15:08:39.481000+00:00",
+      "nombre_ressources_rapportees": 1353,
       "page": "https://www.data.gouv.fr/datasets/marches-publics-6",
       "producteur": "",
       "recherches": [
         "marchés publics"
       ],
       "ressources": [
+        {
+          "format": "json",
+          "id": "1718a32f-bea9-454e-9217-ed831e367de0",
+          "modifie_le": "2026-12-30T15:08:39.419000+00:00",
+          "titre": "2026-12-30-1366.json",
+          "url": "https://static.data.gouv.fr/resources/marches-publics-6/1718a32f-bea9-454e-9217-ed831e367de0/20261230-150839/2026-12-30-1366.json"
+        },
+        {
+          "format": "json",
+          "id": "2ca031d1-5a33-4238-b38e-d1354c6f2aa5",
+          "modifie_le": "2026-12-30T15:01:41.933000+00:00",
+          "titre": "2026-12-30-1365.json",
+          "url": "https://static.data.gouv.fr/resources/marches-publics-6/2ca031d1-5a33-4238-b38e-d1354c6f2aa5/20261230-150140/2026-12-30-1365.json"
+        },
+        {
+          "format": "json",
+          "id": "6953e2f2-ad7a-4b50-af16-e023ed6c8c96",
+          "modifie_le": "2026-12-30T14:58:29.812000+00:00",
+          "titre": "2026-12-30-1364.json",
+          "url": "https://static.data.gouv.fr/resources/marches-publics-6/6953e2f2-ad7a-4b50-af16-e023ed6c8c96/20261230-145829/2026-12-30-1364.json"
+        },
+        {
+          "format": "json",
+          "id": "1be1e243-6407-4c68-ab17-ec13ed4e6a81",
+          "modifie_le": "2026-12-30T14:54:19.508000+00:00",
+          "titre": "2026-12-30-1363.json",
+          "url": "https://static.data.gouv.fr/resources/marches-publics-6/1be1e243-6407-4c68-ab17-ec13ed4e6a81/20261230-145418/2026-12-30-1363.json"
+        },
+        {
+          "format": "json",
+          "id": "3e461fbc-7fa7-40b0-a7a5-f944986ce785",
+          "modifie_le": "2026-12-22T15:16:24.715000+00:00",
+          "titre": "2026-12-22-1362.json",
+          "url": "https://static.data.gouv.fr/resources/marches-publics-6/3e461fbc-7fa7-40b0-a7a5-f944986ce785/20261222-151624/2026-12-22-1362.json"
+        },
+        {
+          "format": "json",
+          "id": "e9fb0d7c-1d5b-46fc-bd3a-b2f2eae5cb36",
+          "modifie_le": "2026-12-22T09:17:50.088000+00:00",
+          "titre": "2026-12-22-1361.json",
+          "url": "https://static.data.gouv.fr/resources/marches-publics-6/e9fb0d7c-1d5b-46fc-bd3a-b2f2eae5cb36/20261222-091749/2026-12-22-1361.json"
+        },
+        {
+          "format": "json",
+          "id": "1e62fe46-ed6a-4728-b56d-9e1a4d6f024e",
+          "modifie_le": "2026-12-22T07:12:59.416000+00:00",
+          "titre": "2026-12-22-1360.json",
+          "url": "https://static.data.gouv.fr/resources/marches-publics-6/1e62fe46-ed6a-4728-b56d-9e1a4d6f024e/20261222-071259/2026-12-22-1360.json"
+        },
+        {
+          "format": "json",
+          "id": "bce7380d-07ef-4364-b76b-59748764b7dc",
+          "modifie_le": "2026-12-21T13:17:07.337000+00:00",
+          "titre": "2026-12-21-1359.json",
+          "url": "https://static.data.gouv.fr/resources/marches-publics-6/bce7380d-07ef-4364-b76b-59748764b7dc/20261221-131707/2026-12-21-1359.json"
+        },
+        {
+          "format": "json",
+          "id": "da71c528-978c-41c8-ab09-41afb3c2999e",
+          "modifie_le": "2026-12-21T13:14:51.282000+00:00",
+          "titre": "2026-12-21-1358.json",
+          "url": "https://static.data.gouv.fr/resources/marches-publics-6/da71c528-978c-41c8-ab09-41afb3c2999e/20261221-131451/2026-12-21-1358.json"
+        },
         {
           "format": "json",
           "id": "04db85aa-5c47-452e-b6e1-87fb392d54f1",
@@ -33044,69 +33188,6 @@
           "modifie_le": "2026-12-09T14:58:54.962000+00:00",
           "titre": "2026-12-09-1342.json",
           "url": "https://static.data.gouv.fr/resources/marches-publics-6/26ac7b6a-82f2-4d82-a24c-15d0d9a6a75e/20261209-145846/2026-12-09-1342.json"
-        },
-        {
-          "format": "json",
-          "id": "95099bbe-87ff-4f9b-8930-700988a831d0",
-          "modifie_le": "2026-12-09T14:56:55.576000+00:00",
-          "titre": "2026-12-09-1341.json",
-          "url": "https://static.data.gouv.fr/resources/marches-publics-6/95099bbe-87ff-4f9b-8930-700988a831d0/20261209-145646/2026-12-09-1341.json"
-        },
-        {
-          "format": "json",
-          "id": "808b47d8-8b5d-4216-aedc-8f927149e541",
-          "modifie_le": "2026-12-09T14:54:01.967000+00:00",
-          "titre": "2026-12-09-1340.json",
-          "url": "https://static.data.gouv.fr/resources/marches-publics-6/808b47d8-8b5d-4216-aedc-8f927149e541/20261209-145352/2026-12-09-1340.json"
-        },
-        {
-          "format": "json",
-          "id": "c27781ad-1fc2-4f06-8373-18cf283cff8c",
-          "modifie_le": "2026-12-09T14:50:55.639000+00:00",
-          "titre": "2026-12-09-1339.json",
-          "url": "https://static.data.gouv.fr/resources/marches-publics-6/c27781ad-1fc2-4f06-8373-18cf283cff8c/20261209-145055/2026-12-09-1339.json"
-        },
-        {
-          "format": "json",
-          "id": "3bce455d-9038-4ea0-a3fa-f3c23ef2fe2c",
-          "modifie_le": "2026-12-09T14:47:26.519000+00:00",
-          "titre": "2026-12-09-1338.json",
-          "url": "https://static.data.gouv.fr/resources/marches-publics-6/3bce455d-9038-4ea0-a3fa-f3c23ef2fe2c/20261209-144719/2026-12-09-1338.json"
-        },
-        {
-          "format": "json",
-          "id": "fa8a8b57-439e-49df-949c-af54c91a706b",
-          "modifie_le": "2026-12-09T14:43:22.395000+00:00",
-          "titre": "2026-12-09-1337.json",
-          "url": "https://static.data.gouv.fr/resources/marches-publics-6/fa8a8b57-439e-49df-949c-af54c91a706b/20261209-144314/2026-12-09-1337.json"
-        },
-        {
-          "format": "json",
-          "id": "d07aa8bb-934d-447c-84ce-48a44b4981c3",
-          "modifie_le": "2026-12-09T14:39:17.440000+00:00",
-          "titre": "2026-12-09-1336.json",
-          "url": "https://static.data.gouv.fr/resources/marches-publics-6/d07aa8bb-934d-447c-84ce-48a44b4981c3/20261209-143909/2026-12-09-1336.json"
-        },
-        {
-          "format": "json",
-          "id": "14c2f0bb-38a8-4786-a615-5b6ae32a6676",
-          "modifie_le": "2026-12-08T10:34:38.701000+00:00",
-          "titre": "2026-12-08-1335.json",
-          "url": "https://static.data.gouv.fr/resources/marches-publics-6/14c2f0bb-38a8-4786-a615-5b6ae32a6676/20261208-103428/2026-12-08-1335.json"
-        },
-        {
-          "format": "json",
-          "id": "a0feff88-0041-48c1-ba5f-810e69e2c602",
-          "modifie_le": "2026-12-03T16:23:34.239000+00:00",
-          "titre": "2026-12-03-1334.json",
-          "url": "https://static.data.gouv.fr/resources/marches-publics-6/a0feff88-0041-48c1-ba5f-810e69e2c602/20261203-162326/2026-12-03-1334.json"
-        },
-        {
-          "format": "json",
-          "id": "51b9e93c-d617-416e-b511-f68d4de4bdec",
-          "modifie_le": "2026-12-03T13:26:04.790000+00:00",
-          "titre": "2026-12-03-1333.json",
-          "url": "https://static.data.gouv.fr/resources/marches-publics-6/51b9e93c-d617-416e-b511-f68d4de4bdec/20261203-132556/2026-12-03-1333.json"
         }
       ],
       "reutilisation_potentielle": false,
@@ -35676,12 +35757,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T22:15:00.343000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:30:00.269000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "hourly",
       "id": "65e092e4009f18f050b14216",
       "licence_declaree": "notspecified",
-      "modifie_le": "2026-12-20T22:15:00.344000+00:00",
+      "modifie_le": "2027-01-01T09:30:00.271000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/bornes-de-recharge-pour-vehicules-electriques-wattzhub-1",
       "producteur": "WattzHub",
@@ -35692,9 +35773,9 @@
         {
           "format": "csv",
           "id": "1f59da06-130f-4f04-bbfc-9339c13990b1",
-          "modifie_le": "2026-12-20T22:15:00.343000+00:00",
-          "titre": "consolidation-wattzhub-schema-irve-dynamic-20261220-221500.csv",
-          "url": "https://static.data.gouv.fr/resources/bornes-de-recharge-pour-vehicules-electriques-wattzhub-1/1f59da06-130f-4f04-bbfc-9339c13990b1/20261220-221500/consolidation-wattzhub-schema-irve-dynamic-20261220-221500.csv"
+          "modifie_le": "2027-01-01T09:30:00.269000+00:00",
+          "titre": "consolidation-wattzhub-schema-irve-dynamic-20270101-093000.csv",
+          "url": "https://static.data.gouv.fr/resources/bornes-de-recharge-pour-vehicules-electriques-wattzhub-1/1f59da06-130f-4f04-bbfc-9339c13990b1/20270101-093000/consolidation-wattzhub-schema-irve-dynamic-20270101-093000.csv"
         },
         {
           "format": "csv",
@@ -39988,7 +40069,7 @@
         {
           "format": "www:download-1.0-http--download",
           "id": "9743523e-88a4-4453-bdbf-139fb0f72c36",
-          "modifie_le": "2022-04-19T09:40:26+00:00",
+          "modifie_le": "2026-11-24T14:48:00+00:00",
           "titre": "SISPEA_extraction_2018_AC_290220_Rapport_SISPEA.zip",
           "url": "https://data.ofb.fr/catalogue/srv/api/records/5feec4e9-03a6-409a-a522-d51346d5f4c9/attachments/SISPEA_extraction_2018_AC_290220_Rapport_SISPEA.zip"
         },
@@ -40236,7 +40317,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-06-22T09:03:49+00:00",
+      "donnees_actualisees_le": "2026-11-24T14:48:00+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "unknown",
       "id": "668c7ecb95f6fdcf5436b517",
@@ -40259,7 +40340,7 @@
         {
           "format": "www:download-1.0-http--download",
           "id": "5aac4960-de41-445f-91b4-8b49a3a55d0f",
-          "modifie_le": "2023-08-02T09:08:45+00:00",
+          "modifie_le": "2026-11-24T14:48:00+00:00",
           "titre": "SISPEA_extraction_2015_ANC_070717_Rapport_SISPEA.zip",
           "url": "https://data.ofb.fr/catalogue/data-eaufrance/api/records/96f91c3e-cc33-4f7a-a0fa-6620ff79d168/attachments/SISPEA_extraction_2015_ANC_070717_Rapport_SISPEA.zip"
         },
@@ -40273,7 +40354,7 @@
         {
           "format": "www:download-1.0-http--download",
           "id": "82e20855-f073-4de4-9437-0928660600e2",
-          "modifie_le": "2023-08-02T09:09:07+00:00",
+          "modifie_le": "2026-11-24T14:48:00+00:00",
           "titre": "SISPEA_extraction_2017_ANC_290319_Rapport_SISPEA.zip",
           "url": "https://data.ofb.fr/catalogue/data-eaufrance/api/records/96f91c3e-cc33-4f7a-a0fa-6620ff79d168/attachments/SISPEA_extraction_2017_ANC_290319_Rapport_SISPEA.zip"
         },
@@ -40329,7 +40410,7 @@
         {
           "format": "7z",
           "id": "9f5c3744-bfaf-425d-b9d0-88fbf1019726",
-          "modifie_le": "2024-07-26T15:20:08+00:00",
+          "modifie_le": "2026-11-24T14:48:00+00:00",
           "titre": "SISPEA_extraction_2018_ANC_290220_Rapport_SISPEA.7z",
           "url": "https://data.ofb.fr/catalogue/data-eaufrance/api/records/96f91c3e-cc33-4f7a-a0fa-6620ff79d168/attachments/SISPEA_extraction_2018_ANC_290220_Rapport_SISPEA.7z"
         },
@@ -40357,7 +40438,7 @@
         {
           "format": "7z",
           "id": "2b790a18-b79f-4cef-91dd-73033ae69a4d",
-          "modifie_le": "2024-07-26T15:21:08+00:00",
+          "modifie_le": "2026-11-24T14:48:00+00:00",
           "titre": "SISPEA_extraction_2022_ANC_260124_Rapport_SISPEA.7z",
           "url": "https://data.ofb.fr/catalogue/data-eaufrance/api/records/96f91c3e-cc33-4f7a-a0fa-6620ff79d168/attachments/SISPEA_extraction_2022_ANC_260124_Rapport_SISPEA.7z"
         },
@@ -41490,12 +41571,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-10-10T06:50:41.592000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:33:53.375000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "66e93c3609e8e1084058b1b4",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-10-10T06:50:41.592000+00:00",
+      "modifie_le": "2027-01-01T09:33:53.376000+00:00",
       "nombre_ressources_rapportees": 3,
       "page": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite",
       "producteur": "data.gouv.fr",
@@ -41506,23 +41587,23 @@
         {
           "format": "csv",
           "id": "c04b65e1-70e5-4eec-ac17-a1d963ef08ad",
-          "modifie_le": "2026-10-10T06:50:41.592000+00:00",
-          "titre": "Documentation sur la consolidation - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite/20261010-065041/ref-table-etalab-schema-indice-reparabilite.csv"
+          "modifie_le": "2027-01-01T09:33:53.375000+00:00",
+          "titre": "Documentation sur la consolidation - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite/c04b65e1-70e5-4eec-ac17-a1d963ef08ad/20270101-093352/ref-table-etalab-schema-indice-reparabilite.csv"
         },
         {
           "format": "csv",
           "id": "b0fddb1d-7032-4e30-a055-9d923e94ce59",
-          "modifie_le": "2026-10-10T06:45:38.713000+00:00",
-          "titre": "Consolidation de la dernière version à date du schéma (v0.1.2) - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite/20261010-064538/consolidation-etalab-schema-indice-reparabilite-v-0.1.2-20261010.csv"
+          "modifie_le": "2027-01-01T09:28:49.125000+00:00",
+          "titre": "Consolidation de la dernière version à date du schéma (v0.1.2) - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite/b0fddb1d-7032-4e30-a055-9d923e94ce59/20270101-092848/consolidation-etalab-schema-indice-reparabilite-v-0.1.2-20270101.csv"
         },
         {
           "format": "csv",
           "id": "60be0572-1ba9-4cad-95e0-bfb32fd20d70",
-          "modifie_le": "2026-10-10T06:45:35.922000+00:00",
-          "titre": "Consolidation de la v0.1.2 du schéma - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite/20261010-064535/consolidation-etalab-schema-indice-reparabilite-v-0.1.2-20261010.csv"
+          "modifie_le": "2027-01-01T09:28:46.120000+00:00",
+          "titre": "Consolidation de la v0.1.2 du schéma - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite/60be0572-1ba9-4cad-95e0-bfb32fd20d70/20270101-092845/consolidation-etalab-schema-indice-reparabilite-v-0.1.2-20270101.csv"
         }
       ],
       "reutilisation_potentielle": true,
@@ -41531,12 +41612,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T00:00:00+00:00",
+      "donnees_actualisees_le": "2026-12-31T00:00:00+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "unknown",
       "id": "66e97cd82e904e483f45d227",
       "licence_declaree": "odc-odbl",
-      "modifie_le": "2026-12-20T00:00:00+00:00",
+      "modifie_le": "2026-12-31T00:00:00+00:00",
       "nombre_ressources_rapportees": 12,
       "page": "https://www.data.gouv.fr/datasets/indice-quotidien-de-qualite-de-lair-pour-les-collectivites-territoriales-en-occitanie",
       "producteur": "Atmo Occitanie",
@@ -41547,70 +41628,70 @@
         {
           "format": "web page",
           "id": "dedf6a32-70e9-431f-a38b-d687e9016fba",
-          "modifie_le": "2026-12-21T05:34:57.413285+00:00",
+          "modifie_le": "2026-12-31T13:32:08.107527+00:00",
           "titre": "ArcGIS Hub Dataset",
           "url": "https://data-atmo-occitanie.opendata.arcgis.com/datasets/9b907eb44e8c4212ac3e159e05f2696a_0"
         },
         {
           "format": "arcgis geoservices rest api",
           "id": "58fdcefb-02c4-4845-986c-4236742223fe",
-          "modifie_le": "2026-12-20T08:39:03+00:00",
+          "modifie_le": "2026-12-31T08:19:15+00:00",
           "titre": "ArcGIS GeoService",
           "url": "https://services9.arcgis.com/7Sr9Ek9c1QTKmbwr/arcgis/rest/services/Indice_quotidien_de_qualit%C3%A9_de_l%E2%80%99air_pour_les_collectivit%C3%A9s_territoriales_en_Occitanie/FeatureServer/0"
         },
         {
           "format": "csv",
           "id": "a132dc95-2754-4371-8605-71fb47e29504",
-          "modifie_le": "2026-12-20T12:01:20+00:00",
+          "modifie_le": "2026-12-30T09:27:44+00:00",
           "titre": "CSV",
           "url": "https://data-atmo-occitanie.opendata.arcgis.com/api/download/v1/items/9b907eb44e8c4212ac3e159e05f2696a/csv?layers=0"
         },
         {
           "format": "geojson",
           "id": "65a5651a-49ee-4307-b5df-a061a606cea6",
-          "modifie_le": "2026-12-20T12:19:45+00:00",
+          "modifie_le": "2026-12-30T09:27:48+00:00",
           "titre": "GeoJSON",
           "url": "https://data-atmo-occitanie.opendata.arcgis.com/api/download/v1/items/9b907eb44e8c4212ac3e159e05f2696a/geojson?layers=0"
         },
         {
           "format": "zip",
           "id": "6cb2ad70-edf1-4ec6-aa44-d954513785be",
-          "modifie_le": "2026-12-20T12:26:53+00:00",
+          "modifie_le": "2026-12-31T10:18:52+00:00",
           "titre": "Shapefile",
           "url": "https://data-atmo-occitanie.opendata.arcgis.com/api/download/v1/items/9b907eb44e8c4212ac3e159e05f2696a/shapefile?layers=0"
         },
         {
           "format": "kml",
           "id": "76395186-0fd9-485d-94e5-a941ef82b336",
-          "modifie_le": "2026-12-19T20:04:11.159456+00:00",
+          "modifie_le": "2026-12-31T12:26:00+00:00",
           "titre": "KML",
           "url": "https://data-atmo-occitanie.opendata.arcgis.com/api/download/v1/items/9b907eb44e8c4212ac3e159e05f2696a/kml?layers=0"
         },
         {
           "format": "zip",
           "id": "a8de7455-9f54-4f76-a9a2-426a53afd6dd",
-          "modifie_le": "2026-12-21T03:05:56+00:00",
+          "modifie_le": "2026-12-25T17:46:53.524261+00:00",
           "titre": "File Geodatabase",
           "url": "https://data-atmo-occitanie.opendata.arcgis.com/api/download/v1/items/9b907eb44e8c4212ac3e159e05f2696a/filegdb?layers=0"
         },
         {
           "format": "txt",
           "id": "5ccca518-cd71-49d3-b1d8-4aff0dd0d3e8",
-          "modifie_le": "2026-12-20T16:15:28+00:00",
+          "modifie_le": "2026-12-31T09:31:30+00:00",
           "titre": "Feature Collection",
           "url": "https://data-atmo-occitanie.opendata.arcgis.com/api/download/v1/items/9b907eb44e8c4212ac3e159e05f2696a/featureCollection?layers=0"
         },
         {
           "format": "xlsx",
           "id": "27e6a50f-eba1-4a9f-b47b-6879da015930",
-          "modifie_le": "2026-12-20T13:31:26+00:00",
+          "modifie_le": "2026-12-31T09:20:09+00:00",
           "titre": "Excel",
           "url": "https://data-atmo-occitanie.opendata.arcgis.com/api/download/v1/items/9b907eb44e8c4212ac3e159e05f2696a/excel?layers=0"
         },
         {
           "format": "gpkg",
           "id": "1ca52268-38d5-4821-85ed-68ae61049460",
-          "modifie_le": "2026-12-20T16:41:44+00:00",
+          "modifie_le": "2026-12-31T11:27:40+00:00",
           "titre": "GeoPackage",
           "url": "https://data-atmo-occitanie.opendata.arcgis.com/api/download/v1/items/9b907eb44e8c4212ac3e159e05f2696a/geoPackage?layers=0"
         },
@@ -41624,7 +41705,7 @@
         {
           "format": "arcgis geoservices rest api",
           "id": "3f07a209-1c00-4c90-8218-1bfb864bfa47",
-          "modifie_le": "2026-12-20T08:39:03+00:00",
+          "modifie_le": "2026-12-31T08:19:15+00:00",
           "titre": "ArcGIS GeoService",
           "url": "https://services9.arcgis.com/7Sr9Ek9c1QTKmbwr/arcgis/rest/services/Indice_quotidien_de_qualité_de_l’air_pour_les_collectivités_territoriales_en_Occitanie/FeatureServer"
         }
@@ -42522,6 +42603,40 @@
       "reutilisation_potentielle": false,
       "source_deja_suivie": false,
       "titre": "Part des véhicules à faibles émissions dans le renouvellement d'un parc (organisation Ministère de la Transition écologique)"
+    },
+    {
+      "contenu_original_copie": false,
+      "donnees_actualisees_le": "2027-01-01T09:31:13.167000+00:00",
+      "examen_licence_et_vie_privee_a_faire": true,
+      "frequence_declaree": "daily",
+      "id": "6720c0bdb7466b5a047e380a",
+      "licence_declaree": "odc-odbl",
+      "modifie_le": "2027-01-01T09:31:13.168000+00:00",
+      "nombre_ressources_rapportees": 2,
+      "page": "https://www.data.gouv.fr/datasets/indigo-open-data-parkings",
+      "producteur": "Indigo Group",
+      "recherches": [
+        "actualisations recentes"
+      ],
+      "ressources": [
+        {
+          "format": "zip",
+          "id": "902cbad4-6bf5-480f-b8a0-ea3740e10e19",
+          "modifie_le": "2027-01-01T09:31:13.167000+00:00",
+          "titre": "indigo-parking-data-netex.zip",
+          "url": "https://static.data.gouv.fr/resources/indigo-open-data-parkings/902cbad4-6bf5-480f-b8a0-ea3740e10e19/20270101-093112/indigo-parking-data-netex.zip"
+        },
+        {
+          "format": "json",
+          "id": "c87a5804-ed47-4ffb-8d96-9ce3b559e699",
+          "modifie_le": "2027-01-01T07:00:21.811000+00:00",
+          "titre": "indigo-parking-data-apds.json",
+          "url": "https://static.data.gouv.fr/resources/indigo-open-data-parkings/c87a5804-ed47-4ffb-8d96-9ce3b559e699/20270101-070021/indigo-parking-data-apds.json"
+        }
+      ],
+      "reutilisation_potentielle": false,
+      "source_deja_suivie": false,
+      "titre": "Indigo-Open-Data-Parkings"
     },
     {
       "contenu_original_copie": false,
@@ -45255,7 +45370,7 @@
         {
           "format": "wfs",
           "id": "5a23465c-b8c8-485f-877a-5a61bc62401a",
-          "modifie_le": "2025-05-21T17:05:40.749640+00:00",
+          "modifie_le": "2026-12-22T01:03:45.655368+00:00",
           "titre": "URL du GetCapabilities du service wfs sur internet",
           "url": "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38064/7f18684e-ed03-4eef-8771-548aa880cedf.internet.map&SERVICE=WFS&REQUEST=GetCapabilities"
         },
@@ -45434,7 +45549,7 @@
         {
           "format": "wms",
           "id": "7cf64bd8-73bf-4b26-a935-d81a9075c541",
-          "modifie_le": "2026-12-21T01:00:33.442206+00:00",
+          "modifie_le": "2026-12-22T01:47:36.847903+00:00",
           "titre": "URL du GetCapabilities du service wms sur internet",
           "url": "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38064/a3b837bb-28a6-4a61-939d-75542a83d921.internet.map&SERVICE=WMS&REQUEST=GetCapabilities"
         },
@@ -46557,7 +46672,7 @@
         {
           "format": "wfs",
           "id": "405cdc61-4c7b-4520-8b2a-73762baeacab",
-          "modifie_le": "2026-12-20T17:18:53.668254+00:00",
+          "modifie_le": "2026-12-22T09:46:51.025127+00:00",
           "titre": "URL du GetCapabilities du service wfs sur internet",
           "url": "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38148/90e34022-6def-4ae0-8f75-254a876d413e.internet.map&SERVICE=WFS&REQUEST=GetCapabilities"
         },
@@ -47117,12 +47232,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T05:53:04.984000+00:00",
+      "donnees_actualisees_le": "2026-12-31T17:15:14.182000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "67597783fd21598e5b511399",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-21T06:30:31.371000+00:00",
+      "modifie_le": "2027-01-01T06:30:30.945000+00:00",
       "nombre_ressources_rapportees": 4,
       "page": "https://www.data.gouv.fr/datasets/projets-de-recherche-ademe-vue-detaillee-depuis-2021",
       "producteur": "ADEME",
@@ -47134,28 +47249,28 @@
         {
           "format": "url",
           "id": "5f5a78c8-44cc-4125-9a30-f6490dd603f3",
-          "modifie_le": "2026-12-21T03:52:50.680846+00:00",
+          "modifie_le": "2026-12-31T12:07:44.038630+00:00",
           "titre": "Consultez les données",
           "url": "https://data.ademe.fr/datasets/projets-de-recherche-ademe-vue-detaillee-depuis-2021"
         },
         {
           "format": "url",
           "id": "2d904f22-8909-4b01-9cbc-d43d13d99c75",
-          "modifie_le": "2026-12-21T05:53:04.984821+00:00",
+          "modifie_le": "2026-12-31T17:15:14.182275+00:00",
           "titre": "Description des champs",
           "url": "https://data.ademe.fr/datasets/projets-de-recherche-ademe-vue-detaillee-depuis-2021"
         },
         {
           "format": "xlsx",
           "id": "2dd65670-e331-4d99-bc93-22525e20aa74",
-          "modifie_le": "2026-12-20T06:31:18+00:00",
+          "modifie_le": "2026-12-31T06:31:03+00:00",
           "titre": "Fichier xlsx",
           "url": "https://data.ademe.fr/data-fair/api/v1/datasets/projets-de-recherche-ademe-vue-detaillee-depuis-2021/raw"
         },
         {
           "format": "csv",
           "id": "8adc9033-0600-4dfc-8cbc-6d392c13e009",
-          "modifie_le": "2026-12-20T06:31:20+00:00",
+          "modifie_le": "2026-12-30T06:31:12+00:00",
           "titre": "Fichier csv",
           "url": "https://data.ademe.fr/data-fair/api/v1/datasets/projets-de-recherche-ademe-vue-detaillee-depuis-2021/convert"
         }
@@ -47166,12 +47281,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T02:57:19.283000+00:00",
+      "donnees_actualisees_le": "2026-12-31T19:48:45.246000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "675987a7ff0745bac41bc278",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-21T06:32:23.955000+00:00",
+      "modifie_le": "2027-01-01T06:32:23.405000+00:00",
       "nombre_ressources_rapportees": 4,
       "page": "https://www.data.gouv.fr/datasets/projets-de-recherche-ademe-vue-detaillee-2014-2020",
       "producteur": "ADEME",
@@ -47182,28 +47297,28 @@
         {
           "format": "url",
           "id": "f7bb5f03-fdf6-4f67-85da-0a2063b2f7bd",
-          "modifie_le": "2026-12-20T16:44:10.541333+00:00",
+          "modifie_le": "2026-12-31T19:48:45.246015+00:00",
           "titre": "Consultez les données",
           "url": "https://data.ademe.fr/datasets/projets-de-recherche-ademe-vue-detaillee-2014-2020"
         },
         {
           "format": "url",
           "id": "d92bd578-9a3a-4192-af43-3098e741ea00",
-          "modifie_le": "2026-12-21T02:57:19.283865+00:00",
+          "modifie_le": "2026-12-31T19:47:00.248576+00:00",
           "titre": "Description des champs",
           "url": "https://data.ademe.fr/datasets/projets-de-recherche-ademe-vue-detaillee-2014-2020"
         },
         {
           "format": "xlsx",
           "id": "31914971-73bf-4e67-b62a-7cdff2245b07",
-          "modifie_le": "2026-12-20T06:32:30+00:00",
+          "modifie_le": "2026-12-31T06:32:31+00:00",
           "titre": "Fichier xlsx",
           "url": "https://data.ademe.fr/data-fair/api/v1/datasets/projets-de-recherche-ademe-vue-detaillee-2014-2020/raw"
         },
         {
           "format": "csv",
           "id": "5acf0655-6fd5-447f-a57c-6f8782568762",
-          "modifie_le": "2026-12-20T06:32:31+00:00",
+          "modifie_le": "2026-12-31T06:32:32+00:00",
           "titre": "Fichier csv",
           "url": "https://data.ademe.fr/data-fair/api/v1/datasets/projets-de-recherche-ademe-vue-detaillee-2014-2020/convert"
         }
@@ -47214,12 +47329,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T04:48:05.619000+00:00",
+      "donnees_actualisees_le": "2027-01-01T00:38:55.608000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "675989349d0cd0356d9ddcde",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-21T06:34:14.205000+00:00",
+      "modifie_le": "2027-01-01T06:34:13.767000+00:00",
       "nombre_ressources_rapportees": 4,
       "page": "https://www.data.gouv.fr/datasets/projets-de-recherche-ademe-vue-agregee-depuis-2021",
       "producteur": "ADEME",
@@ -47230,28 +47345,28 @@
         {
           "format": "url",
           "id": "198acf80-bb91-4e28-a814-e2e58e22211a",
-          "modifie_le": "2026-12-21T03:21:24.606937+00:00",
+          "modifie_le": "2027-01-01T00:38:55.608614+00:00",
           "titre": "Consultez les données",
           "url": "https://data.ademe.fr/datasets/projets-de-recherche-ademe-vue-agregee-depuis-2021"
         },
         {
           "format": "url",
           "id": "3a94c9d5-fa2e-4c1b-8de2-aee7ebf8d26c",
-          "modifie_le": "2026-12-21T04:48:05.619807+00:00",
+          "modifie_le": "2026-12-31T19:24:05.038001+00:00",
           "titre": "Description des champs",
           "url": "https://data.ademe.fr/datasets/projets-de-recherche-ademe-vue-agregee-depuis-2021"
         },
         {
           "format": "xlsx",
           "id": "49549930-88bb-44da-99bc-2b7314e61b89",
-          "modifie_le": "2026-12-20T06:34:26+00:00",
+          "modifie_le": "2026-12-31T06:34:22+00:00",
           "titre": "Fichier xlsx",
           "url": "https://data.ademe.fr/data-fair/api/v1/datasets/projets-de-recherche-ademe-vue-agregee-depuis-2021/raw"
         },
         {
           "format": "csv",
           "id": "f2936464-03b8-44a3-b615-26ce60a012b1",
-          "modifie_le": "2026-12-20T06:34:27+00:00",
+          "modifie_le": "2026-12-30T06:34:22+00:00",
           "titre": "Fichier csv",
           "url": "https://data.ademe.fr/data-fair/api/v1/datasets/projets-de-recherche-ademe-vue-agregee-depuis-2021/convert"
         }
@@ -47262,12 +47377,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T03:43:57.972000+00:00",
+      "donnees_actualisees_le": "2027-01-01T01:57:40.387000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "67598ac6c351ac73e912dfc0",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-21T06:36:14.486000+00:00",
+      "modifie_le": "2027-01-01T06:36:14.127000+00:00",
       "nombre_ressources_rapportees": 4,
       "page": "https://www.data.gouv.fr/datasets/projets-de-recherche-ademe-vue-agregee-2014-2020",
       "producteur": "ADEME",
@@ -47278,28 +47393,28 @@
         {
           "format": "url",
           "id": "4672842f-d422-462d-a94a-445733519dd7",
-          "modifie_le": "2026-12-20T19:17:16.073642+00:00",
+          "modifie_le": "2027-01-01T01:57:40.387126+00:00",
           "titre": "Consultez les données",
           "url": "https://data.ademe.fr/datasets/projets-de-recherche-ademe-vue-agregee-2014-2020"
         },
         {
           "format": "url",
           "id": "a51acd2e-67aa-4ea8-b861-40f8f9252cae",
-          "modifie_le": "2026-12-21T03:43:57.972188+00:00",
+          "modifie_le": "2026-12-31T17:39:04.413079+00:00",
           "titre": "Description des champs",
           "url": "https://data.ademe.fr/datasets/projets-de-recherche-ademe-vue-agregee-2014-2020"
         },
         {
           "format": "xlsx",
           "id": "f869eb52-0244-460c-aa09-35c02b871ac9",
-          "modifie_le": "2026-12-20T06:36:30+00:00",
+          "modifie_le": "2026-12-31T06:36:21+00:00",
           "titre": "Fichier xlsx",
           "url": "https://data.ademe.fr/data-fair/api/v1/datasets/projets-de-recherche-ademe-vue-agregee-2014-2020/raw"
         },
         {
           "format": "csv",
           "id": "8d30f305-db5c-4dcb-bf73-2baa1e977993",
-          "modifie_le": "2026-12-20T06:36:31+00:00",
+          "modifie_le": "2026-12-30T06:36:20+00:00",
           "titre": "Fichier csv",
           "url": "https://data.ademe.fr/data-fair/api/v1/datasets/projets-de-recherche-ademe-vue-agregee-2014-2020/convert"
         }
@@ -47768,12 +47883,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-10-10T06:50:42.560000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:33:55.125000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "677ce460c58a7cc3d7ea9708",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-10-10T06:50:42.561000+00:00",
+      "modifie_le": "2027-01-01T09:33:55.127000+00:00",
       "nombre_ressources_rapportees": 3,
       "page": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur",
       "producteur": "data.gouv.fr",
@@ -47784,23 +47899,23 @@
         {
           "format": "csv",
           "id": "3df7e799-cba8-4f74-b33c-6d9db9b6361e",
-          "modifie_le": "2026-10-10T06:45:49.602000+00:00",
-          "titre": "Consolidation de la dernière version à date du schéma (v0.1.1) - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur/20261010-064548/consolidation-etalab-indice-durabilite-televiseur-v-0.1.1-20261010.csv"
+          "modifie_le": "2027-01-01T09:29:01.873000+00:00",
+          "titre": "Consolidation de la dernière version à date du schéma (v0.1.1) - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur/3df7e799-cba8-4f74-b33c-6d9db9b6361e/20270101-092901/consolidation-etalab-indice-durabilite-televiseur-v-0.1.1-20270101.csv"
         },
         {
           "format": "csv",
           "id": "6acc87e2-4438-4ced-a4e0-738c55593faf",
-          "modifie_le": "2026-10-10T06:45:46.728000+00:00",
-          "titre": "Consolidation de la v0.1.1 du schéma - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur/20261010-064546/consolidation-etalab-indice-durabilite-televiseur-v-0.1.1-20261010.csv"
+          "modifie_le": "2027-01-01T09:28:59.134000+00:00",
+          "titre": "Consolidation de la v0.1.1 du schéma - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur/6acc87e2-4438-4ced-a4e0-738c55593faf/20270101-092858/consolidation-etalab-indice-durabilite-televiseur-v-0.1.1-20270101.csv"
         },
         {
           "format": "csv",
           "id": "69440bd0-d506-4d47-96f6-1be9a38f2e6e",
-          "modifie_le": "2026-10-10T06:50:42.560000+00:00",
-          "titre": "Documentation sur la consolidation - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur/20261010-065042/ref-table-etalab-indice-durabilite-televiseur.csv"
+          "modifie_le": "2027-01-01T09:33:55.125000+00:00",
+          "titre": "Documentation sur la consolidation - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur/69440bd0-d506-4d47-96f6-1be9a38f2e6e/20270101-093354/ref-table-etalab-indice-durabilite-televiseur.csv"
         }
       ],
       "reutilisation_potentielle": true,
@@ -51290,14 +51405,14 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-07-20T08:40:55.576000+00:00",
+      "donnees_actualisees_le": "2026-12-17T12:51:58.532000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "threeTimesAYear",
       "id": "67cbc0d3602174b16ff0c413",
       "licence_declaree": "notspecified",
-      "modifie_le": "2026-07-20T08:40:55.576000+00:00",
+      "modifie_le": "2026-12-17T12:51:58.532000+00:00",
       "nombre_ressources_rapportees": 2,
-      "page": "https://www.data.gouv.fr/datasets/inserjeunes-voie-professionnelle-scolaire-agricole-par-etablissement-relevant-du-ministere-de-lagriculture-et-par-niveau-de-formation-capa-a-btsa",
+      "page": "https://www.data.gouv.fr/datasets/inserjeunes-etablissement-voie-professionnelle-scolaire-agricole-insertion-par-niveau-de-formation-2022-a-2024",
       "producteur": "Ministères de l'Éducation nationale",
       "recherches": [
         "formation professionnelle"
@@ -51306,21 +51421,21 @@
         {
           "format": "csv",
           "id": "4c435451-cc46-4727-90aa-5a4b2acb9195",
-          "modifie_le": "2026-07-20T08:40:55.576000+00:00",
+          "modifie_le": "2026-12-17T12:51:58.532000+00:00",
           "titre": "fr-en-inserjeunes-lycee_pro-agri-examen.csv",
           "url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-inserjeunes-lycee_pro-agri-examen/exports/csv?use_labels=true"
         },
         {
           "format": "json",
           "id": "bc90204d-46da-4ffd-a37a-c2e8ae83dd7a",
-          "modifie_le": "2026-07-20T08:40:55.576000+00:00",
+          "modifie_le": "2026-12-17T12:51:58.532000+00:00",
           "titre": "fr-en-inserjeunes-lycee_pro-agri-examen.json",
           "url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-inserjeunes-lycee_pro-agri-examen/exports/json"
         }
       ],
       "reutilisation_potentielle": false,
       "source_deja_suivie": false,
-      "titre": "Inserjeunes Voie professionnelle scolaire agricole par établissement relevant du ministère de l'agriculture et par niveau de formation CAPa à BTSA"
+      "titre": "InserJeunes – Établissement – Voie professionnelle scolaire agricole : insertion par niveau de formation (2022 à 2024)"
     },
     {
       "contenu_original_copie": false,
@@ -52912,12 +53027,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-10-10T06:50:41+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:33:54.163000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "67f62e8693c5c74265692d64",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-10-10T06:50:42.045000+00:00",
+      "modifie_le": "2027-01-01T09:33:54.170000+00:00",
       "nombre_ressources_rapportees": 3,
       "page": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge",
       "producteur": "data.gouv.fr",
@@ -52928,23 +53043,23 @@
         {
           "format": "csv",
           "id": "53b4d56e-5e23-4e52-9527-9921ef1934d0",
-          "modifie_le": "2026-10-10T06:45:43+00:00",
-          "titre": "Consolidation de la dernière version à date du schéma (v0.1.1) - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge/20261010-064543/consolidation-etalab-indice-durabilite-lave-linge-v-0.1.1-20261010.csv"
+          "modifie_le": "2027-01-01T09:28:55.928000+00:00",
+          "titre": "Consolidation de la dernière version à date du schéma (v0.1.1) - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge/53b4d56e-5e23-4e52-9527-9921ef1934d0/20270101-092854/consolidation-etalab-indice-durabilite-lave-linge-v-0.1.1-20270101.csv"
         },
         {
           "format": "csv",
           "id": "c36b419c-ae52-4afe-a78e-a1afa862bddf",
-          "modifie_le": "2026-10-10T06:45:41+00:00",
-          "titre": "Consolidation de la v0.1.1 du schéma - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge/20261010-064540/consolidation-etalab-indice-durabilite-lave-linge-v-0.1.1-20261010.csv"
+          "modifie_le": "2027-01-01T09:28:52.695000+00:00",
+          "titre": "Consolidation de la v0.1.1 du schéma - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge/c36b419c-ae52-4afe-a78e-a1afa862bddf/20270101-092851/consolidation-etalab-indice-durabilite-lave-linge-v-0.1.1-20270101.csv"
         },
         {
           "format": "csv",
           "id": "fe5b470c-9e35-4303-bb9f-913f928ee124",
-          "modifie_le": "2026-10-10T06:50:41+00:00",
-          "titre": "Documentation sur la consolidation - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge/20261010-065041/ref-table-etalab-indice-durabilite-lave-linge.csv"
+          "modifie_le": "2027-01-01T09:33:54.163000+00:00",
+          "titre": "Documentation sur la consolidation - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge/fe5b470c-9e35-4303-bb9f-913f928ee124/20270101-093353/ref-table-etalab-indice-durabilite-lave-linge.csv"
         }
       ],
       "reutilisation_potentielle": true,
@@ -52977,6 +53092,201 @@
       "reutilisation_potentielle": true,
       "source_deja_suivie": false,
       "titre": "2024  Marchés publics"
+    },
+    {
+      "contenu_original_copie": false,
+      "donnees_actualisees_le": "2027-01-01T08:43:02.841000+00:00",
+      "examen_licence_et_vie_privee_a_faire": true,
+      "frequence_declaree": "daily",
+      "id": "67f8c966c92603a7a776f4f1",
+      "licence_declaree": "lov2",
+      "modifie_le": "2027-01-01T08:43:02.842000+00:00",
+      "nombre_ressources_rapportees": 459,
+      "page": "https://www.data.gouv.fr/datasets/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france",
+      "producteur": "",
+      "recherches": [
+        "actualisations recentes"
+      ],
+      "ressources": [
+        {
+          "format": "jpg",
+          "id": "229bdb14-b2a3-47c4-9192-5e9d55dd9dc6",
+          "modifie_le": "2027-01-01T08:43:02.841000+00:00",
+          "titre": "NO2_CHI2023_AN_FRAM_DAVE_20261231_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/229bdb14-b2a3-47c4-9192-5e9d55dd9dc6/20270101-084302/no2-chi2023-an-fram-dave-20261231-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "a213d652-f9fe-4c25-9ad5-1b4e1345df3c",
+          "modifie_le": "2027-01-01T08:43:01.739000+00:00",
+          "titre": "NO2_CHI2023_AN_FRAM_PMAP_20261231_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/a213d652-f9fe-4c25-9ad5-1b4e1345df3c/20270101-084300/no2-chi2023-an-fram-pmap-20261231-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "dbfc7142-1821-41c9-975a-17d44d202ba3",
+          "modifie_le": "2027-01-01T08:43:00.574000+00:00",
+          "titre": "O3_CHI2023_AN_FRAM_DAVE_20261231_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/dbfc7142-1821-41c9-975a-17d44d202ba3/20270101-084259/o3-chi2023-an-fram-dave-20261231-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "be166ecb-49d6-435a-bd92-a061b483f2ad",
+          "modifie_le": "2027-01-01T08:42:59.474000+00:00",
+          "titre": "O3_CHI2023_AN_FRAM_PMAP_20261231_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/be166ecb-49d6-435a-bd92-a061b483f2ad/20270101-084258/o3-chi2023-an-fram-pmap-20261231-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "910e95b5-00e6-45f2-a21f-a1460816c2d4",
+          "modifie_le": "2027-01-01T08:42:58.485000+00:00",
+          "titre": "PM10_dry_CHI2023_AN_FRAM_DAVE_20261231_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/910e95b5-00e6-45f2-a21f-a1460816c2d4/20270101-084257/pm10-dry-chi2023-an-fram-dave-20261231-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "cdca093c-5988-4890-a4d6-13f8f8db657c",
+          "modifie_le": "2027-01-01T08:42:57.239000+00:00",
+          "titre": "PM10_dry_CHI2023_AN_FRAM_PMAP_20261231_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/cdca093c-5988-4890-a4d6-13f8f8db657c/20270101-084256/pm10-dry-chi2023-an-fram-pmap-20261231-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "c70f0c90-5da0-49e5-9552-ceada7e0ca7e",
+          "modifie_le": "2027-01-01T08:42:56.124000+00:00",
+          "titre": "PM25_dry_CHI2023_AN_FRAM_DAVE_20261231_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/c70f0c90-5da0-49e5-9552-ceada7e0ca7e/20270101-084255/pm25-dry-chi2023-an-fram-dave-20261231-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "38ef3eac-3e01-4e12-93ff-313f3d89fe99",
+          "modifie_le": "2027-01-01T08:42:55.192000+00:00",
+          "titre": "PM25_dry_CHI2023_AN_FRAM_PMAP_20261231_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/38ef3eac-3e01-4e12-93ff-313f3d89fe99/20270101-084254/pm25-dry-chi2023-an-fram-pmap-20261231-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "02449bb6-8b91-4bb7-874b-f8b7e99b7f53",
+          "modifie_le": "2027-01-01T08:42:54.069000+00:00",
+          "titre": "SO2_CHI2023_AN_FRAM_DAVE_20261231_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/02449bb6-8b91-4bb7-874b-f8b7e99b7f53/20270101-084253/so2-chi2023-an-fram-dave-20261231-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "6c8e941e-1e2f-48b8-b336-3f74015a82f7",
+          "modifie_le": "2027-01-01T08:42:52.989000+00:00",
+          "titre": "SO2_CHI2023_AN_FRAM_PMAP_20261231_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/6c8e941e-1e2f-48b8-b336-3f74015a82f7/20270101-084252/so2-chi2023-an-fram-pmap-20261231-d-1.jpg"
+        },
+        {
+          "format": "nc",
+          "id": "13a09074-5415-41ab-93e4-f393668f0d93",
+          "modifie_le": "2027-01-01T08:42:47.405000+00:00",
+          "titre": "PREVAIR.analyse.20261231.MAXJ.NO2.public.nc",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/13a09074-5415-41ab-93e4-f393668f0d93/20270101-084246/prevair.analyse.20261231.maxj.no2.public.nc"
+        },
+        {
+          "format": "nc",
+          "id": "de9944d4-63bd-48f4-a475-a0aa7991ec42",
+          "modifie_le": "2027-01-01T08:42:45.684000+00:00",
+          "titre": "PREVAIR.analyse.20261231.MAXJ.O3.public.nc",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/de9944d4-63bd-48f4-a475-a0aa7991ec42/20270101-084244/prevair.analyse.20261231.maxj.o3.public.nc"
+        },
+        {
+          "format": "nc",
+          "id": "b9ac98df-fa3c-4895-931a-d644749d370d",
+          "modifie_le": "2027-01-01T08:42:43.350000+00:00",
+          "titre": "PREVAIR.analyse.20261231.MAXJ.PM10.public.nc",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/b9ac98df-fa3c-4895-931a-d644749d370d/20270101-084242/prevair.analyse.20261231.maxj.pm10.public.nc"
+        },
+        {
+          "format": "nc",
+          "id": "51bdb00e-f2bf-4361-8118-a99791e7a98d",
+          "modifie_le": "2027-01-01T08:42:41.740000+00:00",
+          "titre": "PREVAIR.analyse.20261231.MAXJ.PM25.public.nc",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/51bdb00e-f2bf-4361-8118-a99791e7a98d/20270101-084240/prevair.analyse.20261231.maxj.pm25.public.nc"
+        },
+        {
+          "format": "nc",
+          "id": "4d37fed4-7c3a-41ad-a8d6-adb51318d12a",
+          "modifie_le": "2027-01-01T08:42:39.474000+00:00",
+          "titre": "PREVAIR.analyse.20261231.MOYJ.NO2.public.nc",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/4d37fed4-7c3a-41ad-a8d6-adb51318d12a/20270101-084238/prevair.analyse.20261231.moyj.no2.public.nc"
+        },
+        {
+          "format": "nc",
+          "id": "c2d54f92-22eb-4356-aed5-52d05f46d461",
+          "modifie_le": "2027-01-01T08:42:37.782000+00:00",
+          "titre": "PREVAIR.analyse.20261231.MOYJ.O3.public.nc",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/c2d54f92-22eb-4356-aed5-52d05f46d461/20270101-084236/prevair.analyse.20261231.moyj.o3.public.nc"
+        },
+        {
+          "format": "nc",
+          "id": "6ffd4b6b-fec0-42c0-818a-6808edf9f439",
+          "modifie_le": "2027-01-01T08:42:35.854000+00:00",
+          "titre": "PREVAIR.analyse.20261231.MOYJ.PM10.public.nc",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/6ffd4b6b-fec0-42c0-818a-6808edf9f439/20270101-084234/prevair.analyse.20261231.moyj.pm10.public.nc"
+        },
+        {
+          "format": "nc",
+          "id": "30e1b1d2-2149-4cc5-83df-af07dff7c72f",
+          "modifie_le": "2027-01-01T08:42:33.615000+00:00",
+          "titre": "PREVAIR.analyse.20261231.MOYJ.PM25.public.nc",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/30e1b1d2-2149-4cc5-83df-af07dff7c72f/20270101-084232/prevair.analyse.20261231.moyj.pm25.public.nc"
+        },
+        {
+          "format": "jpg",
+          "id": "b98c86a4-75b9-4c9c-abcb-50976544c793",
+          "modifie_le": "2026-12-31T06:02:22.629000+00:00",
+          "titre": "NO2_CHI2023_AN_FRAM_DAVE_20261230_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/b98c86a4-75b9-4c9c-abcb-50976544c793/20261231-060221/no2-chi2023-an-fram-dave-20261230-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "c019c593-6bf9-4c93-b046-9da28b618826",
+          "modifie_le": "2026-12-31T06:02:21.300000+00:00",
+          "titre": "NO2_CHI2023_AN_FRAM_PMAP_20261230_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/c019c593-6bf9-4c93-b046-9da28b618826/20261231-060220/no2-chi2023-an-fram-pmap-20261230-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "89ad8b30-4c79-46d0-b898-30551dd9ae4b",
+          "modifie_le": "2026-12-31T06:02:19.955000+00:00",
+          "titre": "O3_CHI2023_AN_FRAM_DAVE_20261230_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/89ad8b30-4c79-46d0-b898-30551dd9ae4b/20261231-060218/o3-chi2023-an-fram-dave-20261230-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "6d243e22-9d92-4db8-ba03-217ca9c113f0",
+          "modifie_le": "2026-12-31T06:02:18.589000+00:00",
+          "titre": "O3_CHI2023_AN_FRAM_PMAP_20261230_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/6d243e22-9d92-4db8-ba03-217ca9c113f0/20261231-060217/o3-chi2023-an-fram-pmap-20261230-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "8f0856aa-662e-4ab1-9914-fa9438fbed29",
+          "modifie_le": "2026-12-31T06:02:16.906000+00:00",
+          "titre": "PM10_dry_CHI2023_AN_FRAM_DAVE_20261230_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/8f0856aa-662e-4ab1-9914-fa9438fbed29/20261231-060216/pm10-dry-chi2023-an-fram-dave-20261230-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "142bb0bb-9999-4b9b-8558-14739a463bbb",
+          "modifie_le": "2026-12-31T06:02:15.785000+00:00",
+          "titre": "PM10_dry_CHI2023_AN_FRAM_PMAP_20261230_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/142bb0bb-9999-4b9b-8558-14739a463bbb/20261231-060214/pm10-dry-chi2023-an-fram-pmap-20261230-d-1.jpg"
+        },
+        {
+          "format": "jpg",
+          "id": "d39c4d39-28d1-4986-8861-24be5c8f0a1c",
+          "modifie_le": "2026-12-31T06:02:14.564000+00:00",
+          "titre": "PM25_dry_CHI2023_AN_FRAM_DAVE_20261230_D-1.jpg",
+          "url": "https://static.data.gouv.fr/resources/prevair-analyses-de-la-qualite-de-lair-pour-la-france-air-quality-analysis-for-france/d39c4d39-28d1-4986-8861-24be5c8f0a1c/20261231-060213/pm25-dry-chi2023-an-fram-dave-20261230-d-1.jpg"
+        }
+      ],
+      "reutilisation_potentielle": true,
+      "source_deja_suivie": false,
+      "titre": "Prevair - Analyses de la qualité de l'air pour la France (air quality analysis for France)"
     },
     {
       "contenu_original_copie": false,
@@ -58366,14 +58676,14 @@
         {
           "format": "zip",
           "id": "bcb89369-4d68-4d10-a2e3-962ceca5ef1d",
-          "modifie_le": "2026-12-21T01:27:47.321951+00:00",
+          "modifie_le": "2027-01-01T00:02:26.084290+00:00",
           "titre": "Accès au lien ATOM de téléchargement",
           "url": "https://catalogue.open-datara.fr/rss/atomfeed/atomdataset/c5b57435-ace6-444e-b144-870a05a03864"
         },
         {
           "format": "wfs",
           "id": "360f9735-1b6c-4aaf-9b1a-dd0d84f5db4c",
-          "modifie_le": "2026-12-19T15:53:28.108476+00:00",
+          "modifie_le": "2026-12-28T21:42:30.100655+00:00",
           "titre": "l_epf_s_r84",
           "url": "https://datacarto.open-datara.fr/wfs?service=WFS&request=GetCapabilities"
         },
@@ -58442,7 +58752,7 @@
         {
           "format": "zip",
           "id": "2cfe23ca-cd44-467b-b88f-3940f56a7470",
-          "modifie_le": "2026-12-21T03:11:38.388067+00:00",
+          "modifie_le": "2027-01-01T00:48:26.739243+00:00",
           "titre": "Téléchargement direct des données",
           "url": "https://catalogue.open-datara.fr/rss/atomfeed/atomdataset/02af6be0-f345-4901-8e23-ed5f7700d14b"
         }
@@ -58922,7 +59232,7 @@
         {
           "format": "esri shapefile",
           "id": "08b9b605-8625-4053-9377-c041e18c865b",
-          "modifie_le": "2026-12-14T15:42:22.617132+00:00",
+          "modifie_le": "2026-12-23T10:11:01.433440+00:00",
           "titre": "API Geojson",
           "url": "https://catalogue.sigena.fr/api/data/d66f6c6e-3c9b-4647-ac61-fd0e9a07d243?srs=EPSG:4326"
         }
@@ -58960,12 +59270,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-10-10T06:50:45+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:33:58.303000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "68626c75e820e70ccbf63d19",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-10-10T06:50:45.271000+00:00",
+      "modifie_le": "2027-01-01T09:33:58.304000+00:00",
       "nombre_ressources_rapportees": 3,
       "page": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-declarations-dacquisitions-de-produits-issus-du-reemploi-de-la-reutilisation-ou-integrant-des-matieres-recyclees",
       "producteur": "data.gouv.fr",
@@ -58976,23 +59286,23 @@
         {
           "format": "csv",
           "id": "258f8c32-a0c2-46d2-b592-1de9defaf3c6",
-          "modifie_le": "2026-10-10T06:46:08+00:00",
-          "titre": "Consolidation de la dernière version à date du schéma (v0.1.0) - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-declarations-dacquisitions-de-produits-issus-du-reemploi-de-la-reutilisation-ou-integrant-des-matieres-recyclees/20261010-064608/consolidation-datagouv-schema-declaration-biens-reemploi-reutilisation-recycle-v-0.1.0-20261010.csv"
+          "modifie_le": "2027-01-01T09:29:25.645000+00:00",
+          "titre": "Consolidation de la dernière version à date du schéma (v0.1.0) - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-declarations-dacquisitions-de-produits-issus-du-reemploi-de-la-reutilisation-ou-integrant-des-matieres-recyclees/258f8c32-a0c2-46d2-b592-1de9defaf3c6/20270101-092924/consolidation-datagouv-schema-declaration-biens-reemploi-reutilisation-recycle-v-0.1.0-20270101.csv"
         },
         {
           "format": "csv",
           "id": "f6617969-eef0-426e-986a-fb0d41dceac8",
-          "modifie_le": "2026-10-10T06:46:06+00:00",
-          "titre": "Consolidation de la v0.1.0 du schéma - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-declarations-dacquisitions-de-produits-issus-du-reemploi-de-la-reutilisation-ou-integrant-des-matieres-recyclees/20261010-064605/consolidation-datagouv-schema-declaration-biens-reemploi-reutilisation-recycle-v-0.1.0-20261010.csv"
+          "modifie_le": "2027-01-01T09:29:22.514000+00:00",
+          "titre": "Consolidation de la v0.1.0 du schéma - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-declarations-dacquisitions-de-produits-issus-du-reemploi-de-la-reutilisation-ou-integrant-des-matieres-recyclees/f6617969-eef0-426e-986a-fb0d41dceac8/20270101-092921/consolidation-datagouv-schema-declaration-biens-reemploi-reutilisation-recycle-v-0.1.0-20270101.csv"
         },
         {
           "format": "csv",
           "id": "fb8af5a5-48a7-480a-b98f-6b48250b6898",
-          "modifie_le": "2026-10-10T06:50:45+00:00",
-          "titre": "Documentation sur la consolidation - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-declarations-dacquisitions-de-produits-issus-du-reemploi-de-la-reutilisation-ou-integrant-des-matieres-recyclees/20261010-065044/ref-table-datagouv-schema-declaration-biens-reemploi-reutilisation-recycle.csv"
+          "modifie_le": "2027-01-01T09:33:58.303000+00:00",
+          "titre": "Documentation sur la consolidation - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-declarations-dacquisitions-de-produits-issus-du-reemploi-de-la-reutilisation-ou-integrant-des-matieres-recyclees/fb8af5a5-48a7-480a-b98f-6b48250b6898/20270101-093357/ref-table-datagouv-schema-declaration-biens-reemploi-reutilisation-recycle.csv"
         }
       ],
       "reutilisation_potentielle": true,
@@ -60126,12 +60436,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T08:12:06.829000+00:00",
+      "donnees_actualisees_le": "2027-01-01T07:40:43.281000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
       "id": "6863b7cbb1aafe4118ea43d3",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-20T08:12:06.834000+00:00",
+      "modifie_le": "2027-01-01T07:40:43.282000+00:00",
       "nombre_ressources_rapportees": 4,
       "page": "https://www.data.gouv.fr/datasets/jointure-boamp-siren-cote-acheteurs-2024-2025-et-2026",
       "producteur": "AuFilDuBoamp.com",
@@ -60142,9 +60452,9 @@
         {
           "format": "parquet",
           "id": "98cfab64-85df-4612-a981-a22aff68d2f7",
-          "modifie_le": "2026-12-20T08:12:06.829000+00:00",
+          "modifie_le": "2027-01-01T07:40:43.281000+00:00",
           "titre": "boamp-avec-siren-acheteurs-2026-datagouv.parquet",
-          "url": "https://static.data.gouv.fr/resources/jointure-boamp-siren-cote-acheteurs-2024-2025-et-2026/98cfab64-85df-4612-a981-a22aff68d2f7/20261220-081205/boamp-avec-siren-acheteurs-2026-datagouv.parquet"
+          "url": "https://static.data.gouv.fr/resources/jointure-boamp-siren-cote-acheteurs-2024-2025-et-2026/98cfab64-85df-4612-a981-a22aff68d2f7/20270101-074041/boamp-avec-siren-acheteurs-2026-datagouv.parquet"
         },
         {
           "format": "parquet",
@@ -69564,12 +69874,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T07:10:00.799000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:30:00.814000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "fiveMinutes",
       "id": "691467f0f5dd0286d55bdd48",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-21T07:10:00.809000+00:00",
+      "modifie_le": "2027-01-01T09:30:00.818000+00:00",
       "nombre_ressources_rapportees": 1,
       "page": "https://www.data.gouv.fr/datasets/irve-dynamique-organisation-parera-mobilite",
       "producteur": "PARERA MOBILITE",
@@ -69580,9 +69890,9 @@
         {
           "format": "csv",
           "id": "eea29849-4ee1-4e38-aa0a-49843ad30dfa",
-          "modifie_le": "2026-12-21T07:10:00.799000+00:00",
+          "modifie_le": "2027-01-01T09:30:00.814000+00:00",
           "titre": "data-gouv-dynamique.csv",
-          "url": "https://static.data.gouv.fr/resources/irve-dynamique-organisation-parera-mobilite/eea29849-4ee1-4e38-aa0a-49843ad30dfa/20261221-071000/data-gouv-dynamique.csv"
+          "url": "https://static.data.gouv.fr/resources/irve-dynamique-organisation-parera-mobilite/eea29849-4ee1-4e38-aa0a-49843ad30dfa/20270101-093000/data-gouv-dynamique.csv"
         }
       ],
       "reutilisation_potentielle": true,
@@ -72492,7 +72802,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T00:00:00+00:00",
+      "donnees_actualisees_le": "2026-12-31T00:00:00+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "6970bafda4a1ec1721209cf1",
@@ -72508,7 +72818,7 @@
         {
           "format": "geojson",
           "id": "ba73aa64-2c02-47ac-902b-9350416544df",
-          "modifie_le": "2026-12-20T00:00:00+00:00",
+          "modifie_le": "2026-12-31T00:00:00+00:00",
           "titre": "cove_equipements_publics",
           "url": "https://www.datasud.fr/fr/dataset/datasets/4669/resource/6486/download/"
         },
@@ -72522,14 +72832,14 @@
         {
           "format": "ogc:wms",
           "id": "8c2cdc51-c0dc-4465-8f50-b896e3eb7b70",
-          "modifie_le": "2026-12-20T00:00:00+00:00",
+          "modifie_le": "2026-12-31T00:00:00+00:00",
           "titre": "communaute-dagglomeration-ventoux-comtat-venaissin:cove_equipements_publics",
           "url": "https://www.datasud.fr/geoserver/communaute-dagglomeration-ventoux-comtat-venaissin/ows"
         },
         {
           "format": "ogc:wfs",
           "id": "c7e99677-f6c2-4eea-ac34-aedde0b22cf2",
-          "modifie_le": "2026-12-20T00:00:00+00:00",
+          "modifie_le": "2026-12-31T00:00:00+00:00",
           "titre": "communaute-dagglomeration-ventoux-comtat-venaissin:cove_equipements_publics",
           "url": "https://www.datasud.fr/geoserver/communaute-dagglomeration-ventoux-comtat-venaissin/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=communaute-dagglomeration-ventoux-comtat-venaissin:cove_equipements_publics&maxFeatures=50&outputFormat=application/json"
         }
@@ -72581,12 +72891,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-10-10T06:50:44.037000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:33:55.741000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "698b0fcaa67febb18db92718",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-10-10T06:50:44.038000+00:00",
+      "modifie_le": "2027-01-01T09:33:55.742000+00:00",
       "nombre_ressources_rapportees": 3,
       "page": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-impact-dun-service-public-numerique",
       "producteur": "data.gouv.fr",
@@ -72597,23 +72907,23 @@
         {
           "format": "csv",
           "id": "a939bc06-07b2-4c2a-89c0-9bffec8e9166",
-          "modifie_le": "2026-10-10T06:45:55.359000+00:00",
-          "titre": "Consolidation de la dernière version à date du schéma (v0.5.0) - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-impact-dun-service-public-numerique/20261010-064554/consolidation-etalab-schema-impact-service-public-numerique-v-0.5.0-20261010.csv"
+          "modifie_le": "2027-01-01T09:29:10.059000+00:00",
+          "titre": "Consolidation de la dernière version à date du schéma (v0.5.0) - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-impact-dun-service-public-numerique/a939bc06-07b2-4c2a-89c0-9bffec8e9166/20270101-092907/consolidation-etalab-schema-impact-service-public-numerique-v-0.5.0-20270101.csv"
         },
         {
           "format": "csv",
           "id": "d8158cd9-687b-4d1d-b730-a9e059cefa79",
-          "modifie_le": "2026-10-10T06:45:52.284000+00:00",
-          "titre": "Consolidation de la v0.5.0 du schéma - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-impact-dun-service-public-numerique/20261010-064551/consolidation-etalab-schema-impact-service-public-numerique-v-0.5.0-20261010.csv"
+          "modifie_le": "2027-01-01T09:29:04.978000+00:00",
+          "titre": "Consolidation de la v0.5.0 du schéma - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-impact-dun-service-public-numerique/d8158cd9-687b-4d1d-b730-a9e059cefa79/20270101-092904/consolidation-etalab-schema-impact-service-public-numerique-v-0.5.0-20270101.csv"
         },
         {
           "format": "csv",
           "id": "921f862b-1cd3-490f-8f52-1eac150d1549",
-          "modifie_le": "2026-10-10T06:50:44.037000+00:00",
-          "titre": "Documentation sur la consolidation - 20261010",
-          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-impact-dun-service-public-numerique/20261010-065042/ref-table-etalab-schema-impact-service-public-numerique.csv"
+          "modifie_le": "2027-01-01T09:33:55.741000+00:00",
+          "titre": "Documentation sur la consolidation - 20270101",
+          "url": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-impact-dun-service-public-numerique/921f862b-1cd3-490f-8f52-1eac150d1549/20270101-093355/ref-table-etalab-schema-impact-service-public-numerique.csv"
         }
       ],
       "reutilisation_potentielle": true,
@@ -75940,7 +76250,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T03:44:46+00:00",
+      "donnees_actualisees_le": "2027-01-01T00:16:44+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "monthly",
       "id": "69f0cbe5a64b2dd1a1ef73ee",
@@ -75956,7 +76266,7 @@
         {
           "format": "csv",
           "id": "d5f94123-e7ca-4eb0-aa47-8ac208cdf0bf",
-          "modifie_le": "2026-12-21T03:44:46+00:00",
+          "modifie_le": "2027-01-01T00:16:44+00:00",
           "titre": "Horaires et contact des établissements publics et d'intérêt public",
           "url": "https://cud.contribuer.io/fr/tables/XTZQesJINeJZgvLzOIJb18_YmcnDMfN-jhvwt07Wo7o/rows/export.csv"
         }
@@ -76897,7 +77207,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-04-29T00:00:00+00:00",
+      "donnees_actualisees_le": "2026-12-29T00:00:00+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "unknown",
       "id": "69f417fb57a19a11f6eff714",
@@ -76911,11 +77221,11 @@
       ],
       "ressources": [
         {
-          "format": "shp",
+          "format": "zip",
           "id": "af2de4fc-1ff1-4686-8084-0c3756441964",
-          "modifie_le": "2026-04-29T00:00:00+00:00",
-          "titre": "n_epfl_com_s_r27e.zip",
-          "url": "https://ckan2.data.arnia-bfc.fr/dataset/8fee6d3b-b987-4407-adcf-4f0e5f8d4f4d/resource/af2de4fc-1ff1-4686-8084-0c3756441964/download/etablissements-_58b2b851_3782936_2ae7be4a_n_epfl_com_s_r27e.zip"
+          "modifie_le": "2026-12-29T00:00:00+00:00",
+          "titre": "N_EPFL_COM_S_R27E.zip",
+          "url": "https://ckan2.data.arnia-bfc.fr/dataset/8fee6d3b-b987-4407-adcf-4f0e5f8d4f4d/resource/af2de4fc-1ff1-4686-8084-0c3756441964/download/n_epfl_com_s_r27e.zip"
         }
       ],
       "reutilisation_potentielle": true,
@@ -78305,32 +78615,33 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T07:07:29.090000+00:00",
+      "donnees_actualisees_le": "2027-01-01T08:46:50.253000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "6a26929bee84b87c37602925",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-21T07:07:29.091000+00:00",
+      "modifie_le": "2027-01-01T08:46:50.255000+00:00",
       "nombre_ressources_rapportees": 3,
       "page": "https://www.data.gouv.fr/datasets/appels-doffres-boamp-et-ted-joue-au-format-tabulaire",
       "producteur": "Colmo",
       "recherches": [
-        "BOAMP"
+        "BOAMP",
+        "actualisations recentes"
       ],
       "ressources": [
         {
           "format": "json",
           "id": "c02f36c5-2b7c-44c8-8ae1-9a722d91fabc",
-          "modifie_le": "2026-12-21T07:07:29.090000+00:00",
+          "modifie_le": "2027-01-01T08:46:50.253000+00:00",
           "titre": "schema.json",
-          "url": "https://static.data.gouv.fr/resources/appels-doffres-boamp-et-ted-joue-au-format-tabulaire/c02f36c5-2b7c-44c8-8ae1-9a722d91fabc/20261221-070728/schema.json"
+          "url": "https://static.data.gouv.fr/resources/appels-doffres-boamp-et-ted-joue-au-format-tabulaire/c02f36c5-2b7c-44c8-8ae1-9a722d91fabc/20270101-084650/schema.json"
         },
         {
           "format": "parquet",
           "id": "8de01622-676d-47b1-a4d5-88fb3ccea161",
-          "modifie_le": "2026-12-21T07:07:28.640000+00:00",
+          "modifie_le": "2027-01-01T08:46:49.824000+00:00",
           "titre": "deao.parquet",
-          "url": "https://static.data.gouv.fr/resources/appels-doffres-boamp-et-ted-joue-au-format-tabulaire/8de01622-676d-47b1-a4d5-88fb3ccea161/20261221-070726/deao.parquet"
+          "url": "https://static.data.gouv.fr/resources/appels-doffres-boamp-et-ted-joue-au-format-tabulaire/8de01622-676d-47b1-a4d5-88fb3ccea161/20270101-084647/deao.parquet"
         },
         {
           "format": "csv.gz",
@@ -78343,6 +78654,54 @@
       "reutilisation_potentielle": true,
       "source_deja_suivie": false,
       "titre": "Appels d'offres BOAMP et TED/JOUE au format tabulaire"
+    },
+    {
+      "contenu_original_copie": false,
+      "donnees_actualisees_le": "2027-01-01T08:28:20.363000+00:00",
+      "examen_licence_et_vie_privee_a_faire": true,
+      "frequence_declaree": "weekly",
+      "id": "6a282142c416bbe71fa191d4",
+      "licence_declaree": "lov2",
+      "modifie_le": "2027-01-01T08:28:20.374000+00:00",
+      "nombre_ressources_rapportees": 4,
+      "page": "https://www.data.gouv.fr/datasets/donnees-essentielles-relatives-aux-marches-publics-de-la-communaute-dagglomeration-sophia-antipolis-casa",
+      "producteur": "Communauté d'Agglomération Sophia Antipolis (CASA)",
+      "recherches": [
+        "actualisations recentes"
+      ],
+      "ressources": [
+        {
+          "format": "json",
+          "id": "b2fba57f-42e7-44a6-ab74-dd46ea178a48",
+          "modifie_le": "2027-01-01T08:28:19.468000+00:00",
+          "titre": "donnees-essentielles-de-la-commande-publique-casa-global.json",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-relatives-aux-marches-publics-de-la-communaute-dagglomeration-sophia-antipolis-casa/b2fba57f-42e7-44a6-ab74-dd46ea178a48/20270101-082819/donnees-essentielles-de-la-commande-publique-casa-global.json"
+        },
+        {
+          "format": "json",
+          "id": "a2845e31-0a2b-401e-92f8-58774e537006",
+          "modifie_le": "2027-01-01T08:28:20.363000+00:00",
+          "titre": "donnees-essentielles-de-la-commande-publique-casa-2026.json",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-relatives-aux-marches-publics-de-la-communaute-dagglomeration-sophia-antipolis-casa/a2845e31-0a2b-401e-92f8-58774e537006/20270101-082819/donnees-essentielles-de-la-commande-publique-casa-2026.json"
+        },
+        {
+          "format": "json",
+          "id": "fc5fb5aa-f330-42d3-bf5b-66424cab6617",
+          "modifie_le": "2026-06-25T16:01:01.921000+00:00",
+          "titre": "donnees-essentielles-de-la-commande-publique-casa-2025.json",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-relatives-aux-marches-publics-de-la-communaute-dagglomeration-sophia-antipolis-casa/20260625-140101/donnees-essentielles-de-la-commande-publique-casa-2025.json"
+        },
+        {
+          "format": "json",
+          "id": "bbd7b0c5-e2b1-4f4d-8154-b24c1c4f3443",
+          "modifie_le": "2026-06-25T12:55:57.949000+00:00",
+          "titre": "donnees-essentielles-de-la-commande-publique-casa-2024.json",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-relatives-aux-marches-publics-de-la-communaute-dagglomeration-sophia-antipolis-casa/20260625-125557/donnees-essentielles-de-la-commande-publique-casa-2024.json"
+        }
+      ],
+      "reutilisation_potentielle": true,
+      "source_deja_suivie": false,
+      "titre": "Données essentielles relatives aux marchés publics de la Communauté d'Agglomération Sophia Antipolis (CASA)"
     },
     {
       "contenu_original_copie": false,
@@ -79396,7 +79755,7 @@
         {
           "format": "zip",
           "id": "c1c173b4-0224-430f-a9c9-ae43f5db6f5a",
-          "modifie_le": "2026-12-13T22:36:47.065626+00:00",
+          "modifie_le": "2026-12-22T14:03:41.955318+00:00",
           "titre": "API Geojson",
           "url": "https://catalogue.picto-occitanie.fr/api/data/117dff8d-4a58-4218-b517-682f2101e33e?srs=EPSG:4326"
         }
@@ -79407,7 +79766,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-14T02:19:52.237000+00:00",
+      "donnees_actualisees_le": "2026-12-23T04:15:21.335000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "unknown",
       "id": "6a4b7f391d7ecb5a4eb55aaa",
@@ -79430,7 +79789,7 @@
         {
           "format": "",
           "id": "35249319-1da9-4e2f-9afe-e855f8db3413",
-          "modifie_le": "2026-12-14T02:19:52.237291+00:00",
+          "modifie_le": "2026-12-23T04:15:21.335090+00:00",
           "titre": "API Geojson",
           "url": "https://catalogue.picto-occitanie.fr/api/data/52908338-fcd2-4a85-aac1-634f64ffe891?srs=EPSG:4326"
         }
@@ -79519,7 +79878,7 @@
         {
           "format": "",
           "id": "b6fd2faf-0f12-4473-b1f1-0de621d5c2a1",
-          "modifie_le": "2026-12-13T16:51:43.577967+00:00",
+          "modifie_le": "2026-12-22T05:41:11.326631+00:00",
           "titre": "API Geojson",
           "url": "https://catalogue.picto-occitanie.fr/api/data/9de607fd-6712-4e30-b914-2c8eea914eee?srs=EPSG:4326"
         }
@@ -79574,7 +79933,7 @@
         {
           "format": "zip",
           "id": "1f7715c1-e7fe-4cff-9826-b66c35b22f62",
-          "modifie_le": "2026-12-13T20:12:51.659853+00:00",
+          "modifie_le": "2026-12-22T13:37:20.947211+00:00",
           "titre": "API Geojson",
           "url": "https://catalogue.picto-occitanie.fr/api/data/a7aed9ce-89a9-4e70-83c3-28ec68e16d68?srs=EPSG:4326"
         }
@@ -80269,12 +80628,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T07:13:17.020000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:33:42.645000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "oneMinute",
       "id": "6a75a5620dcff06bc7800727",
       "licence_declaree": "notspecified",
-      "modifie_le": "2026-12-21T07:13:17.041000+00:00",
+      "modifie_le": "2027-01-01T09:33:42.657000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/irve-statique-dynamique-e-clearing-net",
       "producteur": "e-clearing.net",
@@ -80285,16 +80644,16 @@
         {
           "format": "csv",
           "id": "a827653d-5269-4dac-9c60-1d87a38b264f",
-          "modifie_le": "2026-12-21T03:59:59.659000+00:00",
+          "modifie_le": "2027-01-01T04:00:00.127000+00:00",
           "titre": "dones-schema-irve-static.csv",
-          "url": "https://static.data.gouv.fr/resources/irve-statique-dynamique-e-clearing-net/a827653d-5269-4dac-9c60-1d87a38b264f/20261221-035959/dones-schema-irve-static.csv"
+          "url": "https://static.data.gouv.fr/resources/irve-statique-dynamique-e-clearing-net/a827653d-5269-4dac-9c60-1d87a38b264f/20270101-035959/dones-schema-irve-static.csv"
         },
         {
           "format": "csv",
           "id": "f6f2469e-542f-46a9-998a-46238010a8e7",
-          "modifie_le": "2026-12-21T07:13:17.020000+00:00",
+          "modifie_le": "2027-01-01T09:33:42.645000+00:00",
           "titre": "donnes-schema-irve-dynamique.csv",
-          "url": "https://static.data.gouv.fr/resources/irve-statique-dynamique-e-clearing-net/f6f2469e-542f-46a9-998a-46238010a8e7/20261221-071316/donnes-schema-irve-dynamique.csv"
+          "url": "https://static.data.gouv.fr/resources/irve-statique-dynamique-e-clearing-net/f6f2469e-542f-46a9-998a-46238010a8e7/20270101-093342/donnes-schema-irve-dynamique.csv"
         }
       ],
       "reutilisation_potentielle": false,
@@ -81515,12 +81874,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T07:10:02.359000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:30:01.948000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "continuous",
       "id": "6ac7affa6bb0f2237411d605",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-21T07:10:02.360000+00:00",
+      "modifie_le": "2027-01-01T09:30:01.950000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/reseau-de-balises-meteo-de-la-ffvl-federation-francaise-de-vol-libre",
       "producteur": "Fédération Française de Vol Libre",
@@ -81531,16 +81890,16 @@
         {
           "format": "json",
           "id": "8d795154-9145-4ab2-99de-6768a36f31ea",
-          "modifie_le": "2026-12-20T02:20:02.438000+00:00",
+          "modifie_le": "2026-12-31T02:20:06.288000+00:00",
           "titre": "balises.json",
-          "url": "https://static.data.gouv.fr/resources/reseau-de-balises-meteo-de-la-ffvl-federation-francaise-de-vol-libre/8d795154-9145-4ab2-99de-6768a36f31ea/20261220-022001/balises.json"
+          "url": "https://static.data.gouv.fr/resources/reseau-de-balises-meteo-de-la-ffvl-federation-francaise-de-vol-libre/8d795154-9145-4ab2-99de-6768a36f31ea/20261231-022001/balises.json"
         },
         {
           "format": "json",
           "id": "047b2ab9-627f-4e5f-9d68-5b948433c61d",
-          "modifie_le": "2026-12-21T07:10:02.359000+00:00",
+          "modifie_le": "2027-01-01T09:30:01.948000+00:00",
           "titre": "releves.json",
-          "url": "https://static.data.gouv.fr/resources/reseau-de-balises-meteo-de-la-ffvl-federation-francaise-de-vol-libre/047b2ab9-627f-4e5f-9d68-5b948433c61d/20261221-071002/releves.json"
+          "url": "https://static.data.gouv.fr/resources/reseau-de-balises-meteo-de-la-ffvl-federation-francaise-de-vol-libre/047b2ab9-627f-4e5f-9d68-5b948433c61d/20270101-093001/releves.json"
         }
       ],
       "reutilisation_potentielle": true,
@@ -81940,7 +82299,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T18:48:48.277000+00:00",
+      "donnees_actualisees_le": "2026-12-31T16:41:17.372000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
       "id": "6acf01fb524fbf86c351037b",
@@ -81956,7 +82315,7 @@
         {
           "format": "html",
           "id": "81c64db9-df05-4a4e-a6b3-b8ae4c460dd2",
-          "modifie_le": "2026-12-20T18:48:48.277503+00:00",
+          "modifie_le": "2026-12-31T16:41:17.372919+00:00",
           "titre": "Producteur du relevé (Priviy)",
           "url": "https://www.priviy.com/fr"
         },
@@ -82022,7 +82381,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-14T05:35:08+00:00",
+      "donnees_actualisees_le": "2026-12-21T06:24:53+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "monthly",
       "id": "6ad065aed58a3ea815f39fd1",
@@ -82038,7 +82397,7 @@
         {
           "format": "csv",
           "id": "5f8f185e-b098-4482-a7df-4035b9e0d2b1",
-          "modifie_le": "2026-12-14T05:35:08+00:00",
+          "modifie_le": "2026-12-21T06:24:53+00:00",
           "titre": "Relevé n° 1 (8 octobre 2026), CSV",
           "url": "https://perennova.eu/critere-environnemental/releve.csv"
         }
@@ -82263,6 +82622,54 @@
       "reutilisation_potentielle": true,
       "source_deja_suivie": false,
       "titre": "Rémunération du dirigeant de SASU ou d'EURL : cotisations, net et impôt selon le montant"
+    },
+    {
+      "contenu_original_copie": false,
+      "donnees_actualisees_le": "2027-01-01T09:31:05.218000+00:00",
+      "examen_licence_et_vie_privee_a_faire": true,
+      "frequence_declaree": "daily",
+      "id": "6ad79bfed24af79bc9665ac4",
+      "licence_declaree": "lov2",
+      "modifie_le": "2027-01-01T09:31:05.220000+00:00",
+      "nombre_ressources_rapportees": 4,
+      "page": "https://www.data.gouv.fr/datasets/statistiques-des-jours-tempo-depuis-2014-frequence-des-couleurs-par-date-et-bilan-par-saison",
+      "producteur": "Jour Tempo",
+      "recherches": [
+        "actualisations recentes"
+      ],
+      "ressources": [
+        {
+          "format": "csv",
+          "id": "27d55b91-3053-4962-b7f9-12c1c1c145ec",
+          "modifie_le": "2027-01-01T09:31:05.218000+00:00",
+          "titre": "tempo-statistiques-jour.csv",
+          "url": "https://static.data.gouv.fr/resources/statistiques-des-jours-tempo-depuis-2014-frequence-des-couleurs-par-date-et-bilan-par-saison/27d55b91-3053-4962-b7f9-12c1c1c145ec/20270101-093105/tempo-statistiques-jour.csv"
+        },
+        {
+          "format": "csv",
+          "id": "b51a1fa5-9838-4292-a51e-62f5b67d11fa",
+          "modifie_le": "2027-01-01T09:31:04.590000+00:00",
+          "titre": "tempo-saisons.csv",
+          "url": "https://static.data.gouv.fr/resources/statistiques-des-jours-tempo-depuis-2014-frequence-des-couleurs-par-date-et-bilan-par-saison/b51a1fa5-9838-4292-a51e-62f5b67d11fa/20270101-093104/tempo-saisons.csv"
+        },
+        {
+          "format": "csv",
+          "id": "44173066-60a7-4117-b7a2-6226805e17b6",
+          "modifie_le": "2026-12-24T09:31:28+00:00",
+          "titre": "tempo-statistiques-jour.csv (API Jour Tempo, toujours à jour)",
+          "url": "https://jourtempo.fr/api/v1/tempo-statistiques-jour.csv"
+        },
+        {
+          "format": "csv",
+          "id": "d544b9e6-139a-468e-a1c8-a97fb19afcd1",
+          "modifie_le": "2026-12-31T09:31:48+00:00",
+          "titre": "tempo-saisons.csv (API Jour Tempo, toujours à jour)",
+          "url": "https://jourtempo.fr/api/v1/tempo-saisons.csv"
+        }
+      ],
+      "reutilisation_potentielle": true,
+      "source_deja_suivie": false,
+      "titre": "Statistiques des jours Tempo depuis 2014 : fréquence des couleurs par date et bilan par saison"
     },
     {
       "contenu_original_copie": false,
@@ -82730,12 +83137,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-01-21T00:00:00+00:00",
+      "donnees_actualisees_le": "2026-01-01T00:00:00+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "unknown",
       "id": "6b1829249c730cf3fa8b6eed",
       "licence_declaree": "notspecified",
-      "modifie_le": "2026-01-21T00:00:00+00:00",
+      "modifie_le": "2026-01-01T00:00:00+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/pays-de-brest-services-et-equipements-publics-tous",
       "producteur": "Pôle métropolitain du Pays de Brest",
@@ -82753,7 +83160,7 @@
         {
           "format": "esri shapefile",
           "id": "952535bd-3c67-4b23-acd9-6ed8cdd361e8",
-          "modifie_le": "2026-12-18T20:28:27+00:00",
+          "modifie_le": "2026-12-25T20:30:19+00:00",
           "titre": "EQU_POI_SERVICESEQUIPEMENTS_V",
           "url": "https://echanges.brest-metropole.fr/VIPDU72/GPB/EQU_POI_SERVICESEQUIPEMENTS_V.zip"
         }
@@ -83102,12 +83509,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-16T14:37:57.899000+00:00",
+      "donnees_actualisees_le": "2026-12-21T16:11:16.561000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "threeTimesAYear",
       "id": "6b260215642f36942c49523a",
       "licence_declaree": "notspecified",
-      "modifie_le": "2026-12-16T14:37:57.899000+00:00",
+      "modifie_le": "2026-12-21T16:11:16.561000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/inserjeunes-region-voie-professionnelle-scolaire-education-nationale-insertion-par-niveau-et-specialite-de-formation",
       "producteur": "Ministères de l'Éducation nationale",
@@ -83118,14 +83525,14 @@
         {
           "format": "csv",
           "id": "24ff0ae5-15c7-4ffd-a9ba-b4e63e1f3490",
-          "modifie_le": "2026-12-16T14:37:57.899000+00:00",
+          "modifie_le": "2026-12-21T16:11:16.561000+00:00",
           "titre": "fr-en-inserjeunes-lycee_pro-niveau-specialite-regions.csv",
           "url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-inserjeunes-lycee_pro-niveau-specialite-regions/exports/csv?use_labels=true"
         },
         {
           "format": "json",
           "id": "0a5ea5a7-f00a-4bab-9b7f-05a7d93d7edf",
-          "modifie_le": "2026-12-16T14:37:57.899000+00:00",
+          "modifie_le": "2026-12-21T16:11:16.561000+00:00",
           "titre": "fr-en-inserjeunes-lycee_pro-niveau-specialite-regions.json",
           "url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-inserjeunes-lycee_pro-niveau-specialite-regions/exports/json"
         }
@@ -83204,12 +83611,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-17T09:19:27.680000+00:00",
+      "donnees_actualisees_le": "2026-12-21T16:04:04.857000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "threeTimesAYear",
       "id": "6b260234642f36942c495241",
       "licence_declaree": "notspecified",
-      "modifie_le": "2026-12-17T09:19:27.680000+00:00",
+      "modifie_le": "2026-12-21T16:04:04.857000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/inserjeunes-france-voie-professionnelle-scolaire-education-nationale-insertion-par-niveau-et-specialite-de-formation",
       "producteur": "Ministères de l'Éducation nationale",
@@ -83220,14 +83627,14 @@
         {
           "format": "csv",
           "id": "8e9db8aa-5765-4a30-a1e9-be14e2ebcfcb",
-          "modifie_le": "2026-12-17T09:19:27.680000+00:00",
+          "modifie_le": "2026-12-21T16:04:04.857000+00:00",
           "titre": "fr-en-inserjeunes-lycee_pro-niveau-specialite-france.csv",
           "url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-inserjeunes-lycee_pro-niveau-specialite-france/exports/csv?use_labels=true"
         },
         {
           "format": "json",
           "id": "e8787142-a0ef-44cf-b9b0-7a83528988b1",
-          "modifie_le": "2026-12-17T09:19:27.680000+00:00",
+          "modifie_le": "2026-12-21T16:04:04.857000+00:00",
           "titre": "fr-en-inserjeunes-lycee_pro-niveau-specialite-france.json",
           "url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-inserjeunes-lycee_pro-niveau-specialite-france/exports/json"
         }
@@ -83340,12 +83747,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-17T09:13:06.715000+00:00",
+      "donnees_actualisees_le": "2026-12-21T16:14:45.102000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "threeTimesAYear",
       "id": "6b260252642f36942c495248",
       "licence_declaree": "notspecified",
-      "modifie_le": "2026-12-17T09:13:06.715000+00:00",
+      "modifie_le": "2026-12-21T16:14:45.102000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/inserjeunes-france-voie-professionnelle-scolaire-agricole-par-niveau-et-specialite-de-formation",
       "producteur": "Ministères de l'Éducation nationale",
@@ -83356,14 +83763,14 @@
         {
           "format": "csv",
           "id": "eb1ce782-83c4-41c5-9ce0-8ac875b6bbf6",
-          "modifie_le": "2026-12-17T09:13:06.715000+00:00",
+          "modifie_le": "2026-12-21T16:14:45.102000+00:00",
           "titre": "fr-en-inserjeunes-lycee_pro-agri-niveau-specialite-france.csv",
           "url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-inserjeunes-lycee_pro-agri-niveau-specialite-france/exports/csv?use_labels=true"
         },
         {
           "format": "json",
           "id": "e69f85b7-5c3b-4e14-8c82-b784f841b797",
-          "modifie_le": "2026-12-17T09:13:06.715000+00:00",
+          "modifie_le": "2026-12-21T16:14:45.102000+00:00",
           "titre": "fr-en-inserjeunes-lycee_pro-agri-niveau-specialite-france.json",
           "url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-inserjeunes-lycee_pro-agri-niveau-specialite-france/exports/json"
         }
@@ -83419,6 +83826,81 @@
       "reutilisation_potentielle": true,
       "source_deja_suivie": false,
       "titre": "Investissement locatif dans l’immobilier ancien à Lyon et sa métropole : données issues de 126 opérations réalisées entre 2014 et 2026"
+    },
+    {
+      "contenu_original_copie": false,
+      "donnees_actualisees_le": "2026-12-24T08:14:04.159000+00:00",
+      "examen_licence_et_vie_privee_a_faire": true,
+      "frequence_declaree": "annual",
+      "id": "6b2b10e4874d1b796e3999fe",
+      "licence_declaree": "lov2",
+      "modifie_le": "2026-12-23T00:17:04.190000+00:00",
+      "nombre_ressources_rapportees": 3,
+      "page": "https://www.data.gouv.fr/datasets/prix-des-sites-internet-publics-dans-les-marches-publics-2019-2026",
+      "producteur": "Mathieu Mari",
+      "recherches": [
+        "marchés publics"
+      ],
+      "ressources": [
+        {
+          "format": "html",
+          "id": "c31fef85-844f-4367-986d-dcb78c0fa140",
+          "modifie_le": "2026-12-24T08:14:04.159554+00:00",
+          "titre": "Méthode, graphique et tableaux (page de l'étude)",
+          "url": "https://www.mathieumari.com/site-internet/prix-site-mairie?utm_source=data.gouv.fr&utm_medium=referral&utm_campaign=lien-profil"
+        },
+        {
+          "format": "csv",
+          "id": "ec653cf8-2dfa-49bd-91e7-93279f78ab6c",
+          "modifie_le": "2026-12-23T00:10:28.151000+00:00",
+          "titre": "Les 112 marchés publics de sites internet",
+          "url": "https://static.data.gouv.fr/resources/prix-des-sites-internet-publics-dans-les-marches-publics-2019-2026/ec653cf8-2dfa-49bd-91e7-93279f78ab6c/20261223-000805/prix-sites-internet-marches-publics-2026.csv"
+        },
+        {
+          "format": "csv",
+          "id": "015a1fcf-cdbe-40a4-90d6-282deb218b18",
+          "modifie_le": "2026-12-23T00:10:31.043000+00:00",
+          "titre": "Médianes et quartiles des prix, par groupe d'acheteurs",
+          "url": "https://static.data.gouv.fr/resources/prix-des-sites-internet-publics-dans-les-marches-publics-2019-2026/015a1fcf-cdbe-40a4-90d6-282deb218b18/20261223-000805/medianes-prix-sites-internet-marches-publics-2026.csv"
+        }
+      ],
+      "reutilisation_potentielle": true,
+      "source_deja_suivie": false,
+      "titre": "Prix des sites internet publics dans les marchés publics (2019-2026)"
+    },
+    {
+      "contenu_original_copie": false,
+      "donnees_actualisees_le": "2026-12-31T21:06:02.728000+00:00",
+      "examen_licence_et_vie_privee_a_faire": true,
+      "frequence_declaree": "irregular",
+      "id": "6b2d9dee91e5d51a1fa537b5",
+      "licence_declaree": "lov2",
+      "modifie_le": "2026-12-24T22:34:32.479000+00:00",
+      "nombre_ressources_rapportees": 2,
+      "page": "https://www.data.gouv.fr/datasets/marches-publics-de-travaux-publics-en-france-attributions-par-metier-territoire-et-annee",
+      "producteur": "Strukt",
+      "recherches": [
+        "marchés publics"
+      ],
+      "ressources": [
+        {
+          "format": "csv",
+          "id": "8a09d626-4e30-4cf4-bff4-9169a8beaac9",
+          "modifie_le": "2026-12-31T21:06:02.728526+00:00",
+          "titre": "Attributions par territoire, année et métier",
+          "url": "https://struktpro.fr/marches-publics/donnees/attributions.csv"
+        },
+        {
+          "format": "csv",
+          "id": "b4496847-a892-43a2-9fb3-a03f11bc02cb",
+          "modifie_le": "2026-12-24T22:34:23.188000+00:00",
+          "titre": "Étude 2025 : tous les chiffres des huit graphiques",
+          "url": "https://struktpro.fr/chiffres-marches-travaux-publics/2025/complet.csv"
+        }
+      ],
+      "reutilisation_potentielle": true,
+      "source_deja_suivie": false,
+      "titre": "Marchés publics de travaux publics en France : attributions par métier, territoire et année"
     }
   ],
   "version": "candidats-data-gouv-v1"

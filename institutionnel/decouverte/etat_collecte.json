@@ -1,15 +1,21 @@
 {
-  "collecte_complete": true,
-  "controle_le": "2026-12-21T07:14:07+00:00",
+  "collecte_complete": false,
+  "controle_le": "2027-01-01T09:34:32+00:00",
   "couverture_exhaustive_du_web": false,
-  "erreurs": [],
-  "fiches_recues_avec_doublons": 474,
+  "erreurs": [
+    {
+      "expression": "actualisations recentes",
+      "motif": "ErreurCollecte",
+      "page": 3
+    }
+  ],
+  "fiches_recues_avec_doublons": 464,
   "fichiers_sources_originaux_telecharges": 0,
-  "identifiants_distincts_conserves": 1517,
-  "nouveaux_identifiants": 16,
-  "pages_echouees": 0,
+  "identifiants_distincts_conserves": 1526,
+  "nouveaux_identifiants": 9,
+  "pages_echouees": 1,
   "pages_ignorees_sans_suite": 31,
-  "pages_reussies": 48,
+  "pages_reussies": 47,
   "pages_tentees": 48,
   "sources_deja_suivies_dans_le_resultat": 0,
   "version": "veille-catalogue-v1"

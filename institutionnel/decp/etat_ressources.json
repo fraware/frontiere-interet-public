@@ -1,23 +1,100 @@
 {
   "catalogues": [
     {
-      "actualise_le": "2026-12-20T01:30:00.878000+00:00",
+      "actualise_le": "2027-01-01T01:30:03.684000+00:00",
       "completude_des_marches_etablie": false,
       "contenu_des_fichiers_telecharge": false,
-      "empreinte_inventaire_complet": "f4caf45541f7332402cfd067462cb4aa0530d5aa001396cd898fe7c3a3c662ca",
+      "empreinte_inventaire_complet": "16ba1e6113fe5d5006337fd8335d512a21795ebbdd490b079917e50f3c472101",
       "formats": {
-        "json": 263,
+        "json": 274,
         "xml": 1550
       },
       "jeu_id": "5df410e86f44413a91d34be3",
       "licence_declaree": "lov2",
       "nombre_ressources_indexees": 150,
-      "nombre_ressources_non_detaillees": 1663,
-      "nombre_ressources_total": 1813,
+      "nombre_ressources_non_detaillees": 1674,
+      "nombre_ressources_total": 1824,
       "nouveaux_besoins_prospectifs_deduits": 0,
-      "observe_le": "2026-12-20T20:19:37+00:00",
+      "observe_le": "2027-01-01T09:40:03+00:00",
       "page": "https://www.data.gouv.fr/datasets/api-decp",
       "ressources_recentes": [
+        {
+          "format": "json",
+          "id": "3bfdc4a9-76ed-4358-bec4-f9d6ad8a4d10",
+          "modifie_le": "2027-01-01T01:30:03.684000+00:00",
+          "taille_octets_declaree": 290412,
+          "titre": "decp-01012027-011-0130.json"
+        },
+        {
+          "format": "json",
+          "id": "db730268-6ecd-4c8a-8fe5-53881d131225",
+          "modifie_le": "2026-12-31T01:30:11.865000+00:00",
+          "taille_octets_declaree": 341118,
+          "titre": "decp-31122026-010-0130.json"
+        },
+        {
+          "format": "json",
+          "id": "1191e9e0-03c5-47ad-9507-3245ea7be6f0",
+          "modifie_le": "2026-12-30T01:30:02.783000+00:00",
+          "taille_octets_declaree": 243807,
+          "titre": "decp-30122026-009-0130.json"
+        },
+        {
+          "format": "json",
+          "id": "53c86bc1-d9fd-4cf2-94ed-79a01c170224",
+          "modifie_le": "2026-12-29T01:30:04.743000+00:00",
+          "taille_octets_declaree": 239572,
+          "titre": "decp-29122026-008-0130.json"
+        },
+        {
+          "format": "json",
+          "id": "971c352e-253a-400b-a2c2-d58683dfbf49",
+          "modifie_le": "2026-12-28T01:30:00.953000+00:00",
+          "taille_octets_declaree": 2525,
+          "titre": "decp-28122026-007-0130.json"
+        },
+        {
+          "format": "json",
+          "id": "67c365eb-1e15-4339-959d-4c3b8db7455d",
+          "modifie_le": "2026-12-27T01:30:00.929000+00:00",
+          "taille_octets_declaree": 7002,
+          "titre": "decp-27122026-006-0130.json"
+        },
+        {
+          "format": "json",
+          "id": "8e10e15d-9bf2-46f8-aaf4-be3f6520aa10",
+          "modifie_le": "2026-12-26T01:30:00.866000+00:00",
+          "taille_octets_declaree": 3335,
+          "titre": "decp-26122026-005-0130.json"
+        },
+        {
+          "format": "json",
+          "id": "87debc6d-da55-45fa-9ea5-a242fd094066",
+          "modifie_le": "2026-12-25T01:30:02.126000+00:00",
+          "taille_octets_declaree": 151327,
+          "titre": "decp-25122026-004-0130.json"
+        },
+        {
+          "format": "json",
+          "id": "67519efc-10bd-44cf-bea0-9d1c6fef24dd",
+          "modifie_le": "2026-12-24T01:30:03.415000+00:00",
+          "taille_octets_declaree": 167672,
+          "titre": "decp-24122026-004-0130.json"
+        },
+        {
+          "format": "json",
+          "id": "1179338c-5648-4f0b-a69e-053beeb07140",
+          "modifie_le": "2026-12-23T01:30:04.552000+00:00",
+          "taille_octets_declaree": 270352,
+          "titre": "decp-23122026-003-0130.json"
+        },
+        {
+          "format": "json",
+          "id": "d5aff477-b462-4434-8dbd-b62666ce67be",
+          "modifie_le": "2026-12-22T01:30:03.800000+00:00",
+          "taille_octets_declaree": 339659,
+          "titre": "decp-22122026-003-0130.json"
+        },
         {
           "format": "json",
           "id": "f029b644-2bc3-4208-83ee-fea9a102817e",
@@ -990,83 +1067,6 @@
           "modifie_le": "2026-07-30T03:30:20.859000+00:00",
           "taille_octets_declaree": 249627,
           "titre": "decp-30072026-024-0130.json"
-        },
-        {
-          "format": "json",
-          "id": "31e0f708-a8cc-4c35-a9f0-d6d84f069b34",
-          "modifie_le": "2026-07-29T03:30:19.079000+00:00",
-          "taille_octets_declaree": 232992,
-          "titre": "decp-29072026-023-0130.json"
-        },
-        {
-          "format": "json",
-          "id": "490ca092-9406-4afd-9f06-4e5b617713a0",
-          "modifie_le": "2026-07-28T03:30:16.755000+00:00",
-          "taille_octets_declaree": 196247,
-          "titre": "decp-28072026-022-0130.json"
-        },
-        {
-          "format": "json",
-          "id": "167d0c75-bda8-4dfb-81a7-726a7e7a309e",
-          "modifie_le": "2026-07-27T03:30:05.739000+00:00",
-          "taille_octets_declaree": 2363,
-          "titre": "decp-27072026-021-0130.json"
-        },
-        {
-          "format": "json",
-          "id": "294ee558-1576-4946-8175-8507d9028c01",
-          "modifie_le": "2026-07-26T03:30:05.294000+00:00",
-          "taille_octets_declaree": 4632,
-          "titre": "decp-26072026-020-0130.json"
-        },
-        {
-          "format": "json",
-          "id": "dd38dd1d-bc2a-4c87-8914-cd4fbea58710",
-          "modifie_le": "2026-07-25T03:30:17.012000+00:00",
-          "taille_octets_declaree": 180431,
-          "titre": "decp-25072026-019-0130.json"
-        },
-        {
-          "format": "json",
-          "id": "4b004560-7a20-4a61-b641-19454975671f",
-          "modifie_le": "2026-07-24T03:30:14.381000+00:00",
-          "taille_octets_declaree": 166585,
-          "titre": "decp-24072026-028-0130.json"
-        },
-        {
-          "format": "json",
-          "id": "23cbb693-080a-4dd9-8463-bb5f65f1014a",
-          "modifie_le": "2026-07-23T03:30:12.090000+00:00",
-          "taille_octets_declaree": 141980,
-          "titre": "decp-23072026-027-0130.json"
-        },
-        {
-          "format": "json",
-          "id": "ac730226-3555-401b-b7b8-de16603419a5",
-          "modifie_le": "2026-07-22T03:30:19.522000+00:00",
-          "taille_octets_declaree": 235856,
-          "titre": "decp-22072026-018-0130.json"
-        },
-        {
-          "format": "json",
-          "id": "a81760db-fe33-4962-a5d4-59cedb372f6d",
-          "modifie_le": "2026-07-21T03:30:14.316000+00:00",
-          "taille_octets_declaree": 178946,
-          "titre": "decp-21072026-026-0130.json"
-        },
-        {
-          "format": "json",
-          "id": "496dd63c-2f60-4267-803e-ba599de68436",
-          "modifie_le": "2026-07-20T03:30:06.244000+00:00",
-          "taille_octets_declaree": 20445,
-          "titre": "decp-20072026-025-0130.json"
-        },
-        {
-          "format": "json",
-          "id": "9e3590bd-939b-4b45-b8ab-6454357ba152",
-          "modifie_le": "2026-07-19T03:30:05.866000+00:00",
-          "taille_octets_declaree": 2344,
-          "titre": "decp-19072026-024-0130.json"
         }
       ],
       "source_id": "aife_api_decp",
@@ -1074,22 +1074,582 @@
       "type_observation": "donnees_essentielles_transmises_via_api_decp_etat_et_autres_acheteurs"
     },
     {
-      "actualise_le": "2026-12-19T13:35:13.192000+00:00",
+      "actualise_le": "2027-01-01T08:15:07.267000+00:00",
       "completude_des_marches_etablie": false,
       "contenu_des_fichiers_telecharge": false,
-      "empreinte_inventaire_complet": "3ca4ccbc927bd15a6af45389656ca48f394dbebcbf86df2c3e8e9744202de0af",
+      "empreinte_inventaire_complet": "3cd4a6d49cb9a41a59b90f7707855e55985a5796edbb1c1fa43da0aa070f91a3",
       "formats": {
-        "xml": 5813
+        "xml": 5893
       },
       "jeu_id": "65cf3c55ec910b5a8e2fc084",
       "licence_declaree": "lov2",
       "nombre_ressources_indexees": 150,
-      "nombre_ressources_non_detaillees": 5663,
-      "nombre_ressources_total": 5813,
+      "nombre_ressources_non_detaillees": 5743,
+      "nombre_ressources_total": 5893,
       "nouveaux_besoins_prospectifs_deduits": 0,
-      "observe_le": "2026-12-20T20:19:37+00:00",
+      "observe_le": "2027-01-01T09:40:03+00:00",
       "page": "https://www.data.gouv.fr/datasets/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024",
       "ressources_recentes": [
+        {
+          "format": "xml",
+          "id": "628229ab-6a31-4339-a63e-a6e0991dec84",
+          "modifie_le": "2027-01-01T08:15:07.267000+00:00",
+          "taille_octets_declaree": 286495,
+          "titre": "decp-13000495500139-2027-01-04-01.xml"
+        },
+        {
+          "format": "xml",
+          "id": "6e2f8de5-2fdf-4df1-8375-1d41673e1f8c",
+          "modifie_le": "2027-01-01T08:15:04.340000+00:00",
+          "taille_octets_declaree": 380340,
+          "titre": "decp-13000495500139-2027-01-04-02.xml"
+        },
+        {
+          "format": "xml",
+          "id": "3e173b03-ac2f-45ad-bb1a-1701d165a7df",
+          "modifie_le": "2027-01-01T08:15:01.702000+00:00",
+          "taille_octets_declaree": 192739,
+          "titre": "decp-13000495500139-2027-01-04-03.xml"
+        },
+        {
+          "format": "xml",
+          "id": "698d9e39-6049-49d5-b2ba-43810da82399",
+          "modifie_le": "2027-01-01T08:14:59.019000+00:00",
+          "taille_octets_declaree": 303497,
+          "titre": "decp-13000495500139-2027-01-04-04.xml"
+        },
+        {
+          "format": "xml",
+          "id": "52941291-2b5d-421b-8e19-22aa50af6117",
+          "modifie_le": "2027-01-01T08:14:56.038000+00:00",
+          "taille_octets_declaree": 137781,
+          "titre": "decp-13000495500139-2027-01-04-05.xml"
+        },
+        {
+          "format": "xml",
+          "id": "1b6322a4-6cf9-457f-a57a-0d7a058e9da5",
+          "modifie_le": "2027-01-01T08:14:53.430000+00:00",
+          "taille_octets_declaree": 38937,
+          "titre": "decp-13000495500139-2027-01-04-06.xml"
+        },
+        {
+          "format": "xml",
+          "id": "99ae3b05-5689-4ebb-a8c8-b93878b945fa",
+          "modifie_le": "2027-01-01T08:14:50.888000+00:00",
+          "taille_octets_declaree": 22568,
+          "titre": "decp-13000495500139-2027-01-04-07.xml"
+        },
+        {
+          "format": "xml",
+          "id": "e5e27120-645a-4a39-8cff-3ba77ffcad83",
+          "modifie_le": "2027-01-01T08:14:48.696000+00:00",
+          "taille_octets_declaree": 182225,
+          "titre": "decp-13000495500139-2027-01-04-08.xml"
+        },
+        {
+          "format": "xml",
+          "id": "d95f3831-c416-4dfb-85ec-3ba5c4edb6ff",
+          "modifie_le": "2027-01-01T08:14:46.026000+00:00",
+          "taille_octets_declaree": 263640,
+          "titre": "decp-13000495500139-2027-01-04-09.xml"
+        },
+        {
+          "format": "xml",
+          "id": "55232715-445c-410f-89b3-ca7a2b6dd457",
+          "modifie_le": "2027-01-01T08:14:43.352000+00:00",
+          "taille_octets_declaree": 61828,
+          "titre": "decp-13000495500139-2027-01-04-10.xml"
+        },
+        {
+          "format": "xml",
+          "id": "6113aa40-f355-43b1-a616-0d2accbe36ad",
+          "modifie_le": "2026-12-31T04:13:16.950000+00:00",
+          "taille_octets_declaree": 226692,
+          "titre": "decp-13000495500139-2026-12-31-01.xml"
+        },
+        {
+          "format": "xml",
+          "id": "cdcce373-0885-4ca8-ada4-f86865094b4a",
+          "modifie_le": "2026-12-31T04:13:13.395000+00:00",
+          "taille_octets_declaree": 557649,
+          "titre": "decp-13000495500139-2026-12-31-02.xml"
+        },
+        {
+          "format": "xml",
+          "id": "82d2526b-19d5-4506-b7a4-f27dce728f1d",
+          "modifie_le": "2026-12-31T04:13:10.042000+00:00",
+          "taille_octets_declaree": 259375,
+          "titre": "decp-13000495500139-2026-12-31-03.xml"
+        },
+        {
+          "format": "xml",
+          "id": "01826206-875a-4490-8c4c-2ccdaf055b34",
+          "modifie_le": "2026-12-31T04:13:06.969000+00:00",
+          "taille_octets_declaree": 242094,
+          "titre": "decp-13000495500139-2026-12-31-04.xml"
+        },
+        {
+          "format": "xml",
+          "id": "e5882c9a-472b-4de9-b630-d541b3671db7",
+          "modifie_le": "2026-12-31T04:13:03.956000+00:00",
+          "taille_octets_declaree": 193253,
+          "titre": "decp-13000495500139-2026-12-31-05.xml"
+        },
+        {
+          "format": "xml",
+          "id": "67896170-add1-407b-81bc-ded4b40a0f01",
+          "modifie_le": "2026-12-31T04:13:00.484000+00:00",
+          "taille_octets_declaree": 36321,
+          "titre": "decp-13000495500139-2026-12-31-06.xml"
+        },
+        {
+          "format": "xml",
+          "id": "21b8545f-55e7-48b4-a979-a8b5a2380c1d",
+          "modifie_le": "2026-12-31T04:12:58.009000+00:00",
+          "taille_octets_declaree": 38461,
+          "titre": "decp-13000495500139-2026-12-31-07.xml"
+        },
+        {
+          "format": "xml",
+          "id": "73fad87d-d5a6-487b-8cc1-5a81b07333c5",
+          "modifie_le": "2026-12-31T04:12:55.028000+00:00",
+          "taille_octets_declaree": 104612,
+          "titre": "decp-13000495500139-2026-12-31-08.xml"
+        },
+        {
+          "format": "xml",
+          "id": "57e62e97-ea15-43d7-805f-626ccec968b8",
+          "modifie_le": "2026-12-31T04:12:52.630000+00:00",
+          "taille_octets_declaree": 549419,
+          "titre": "decp-13000495500139-2026-12-31-09.xml"
+        },
+        {
+          "format": "xml",
+          "id": "bcf17758-45ce-4925-89cd-a23e4c007b7b",
+          "modifie_le": "2026-12-31T04:12:48.246000+00:00",
+          "taille_octets_declaree": 185279,
+          "titre": "decp-13000495500139-2026-12-31-10.xml"
+        },
+        {
+          "format": "xml",
+          "id": "285b603b-d5df-4d74-97b5-073262feb7d1",
+          "modifie_le": "2026-12-30T04:12:57.459000+00:00",
+          "taille_octets_declaree": 217330,
+          "titre": "decp-13000495500139-2026-12-30-01.xml"
+        },
+        {
+          "format": "xml",
+          "id": "3cf4ba3d-c8e5-4712-9ce5-f231e6d83e78",
+          "modifie_le": "2026-12-30T04:12:54.545000+00:00",
+          "taille_octets_declaree": 532282,
+          "titre": "decp-13000495500139-2026-12-30-02.xml"
+        },
+        {
+          "format": "xml",
+          "id": "33a0a5e6-2ac8-463c-b5ac-6e1a54a737ea",
+          "modifie_le": "2026-12-30T04:12:50.890000+00:00",
+          "taille_octets_declaree": 413384,
+          "titre": "decp-13000495500139-2026-12-30-03.xml"
+        },
+        {
+          "format": "xml",
+          "id": "0d15f36b-5a5c-4aeb-a78e-e31e9d0c4862",
+          "modifie_le": "2026-12-30T04:12:48.206000+00:00",
+          "taille_octets_declaree": 228731,
+          "titre": "decp-13000495500139-2026-12-30-04.xml"
+        },
+        {
+          "format": "xml",
+          "id": "43d8d09d-5cf5-4c93-8f41-d51b32141c4c",
+          "modifie_le": "2026-12-30T04:12:45.558000+00:00",
+          "taille_octets_declaree": 321244,
+          "titre": "decp-13000495500139-2026-12-30-05.xml"
+        },
+        {
+          "format": "xml",
+          "id": "55c19318-998e-4766-a4d4-9249985965b2",
+          "modifie_le": "2026-12-30T04:12:42.949000+00:00",
+          "taille_octets_declaree": 95946,
+          "titre": "decp-13000495500139-2026-12-30-06.xml"
+        },
+        {
+          "format": "xml",
+          "id": "05af0c77-01a0-40d9-bc2b-c54d21338f4a",
+          "modifie_le": "2026-12-30T04:12:39.388000+00:00",
+          "taille_octets_declaree": 38228,
+          "titre": "decp-13000495500139-2026-12-30-07.xml"
+        },
+        {
+          "format": "xml",
+          "id": "6c107487-8612-4a19-81c3-393f6c0c9a8c",
+          "modifie_le": "2026-12-30T04:12:36.514000+00:00",
+          "taille_octets_declaree": 170182,
+          "titre": "decp-13000495500139-2026-12-30-08.xml"
+        },
+        {
+          "format": "xml",
+          "id": "ce57a98c-50b2-4ed3-8967-320f775a3ded",
+          "modifie_le": "2026-12-30T04:12:33.769000+00:00",
+          "taille_octets_declaree": 281278,
+          "titre": "decp-13000495500139-2026-12-30-09.xml"
+        },
+        {
+          "format": "xml",
+          "id": "4141717d-5cf6-482c-82ee-cfba29468437",
+          "modifie_le": "2026-12-30T04:12:30.348000+00:00",
+          "taille_octets_declaree": 93155,
+          "titre": "decp-13000495500139-2026-12-30-10.xml"
+        },
+        {
+          "format": "xml",
+          "id": "34290f7d-7ae4-4298-9b1e-9009dd3b65c9",
+          "modifie_le": "2026-12-29T06:41:52.238000+00:00",
+          "taille_octets_declaree": 135841,
+          "titre": "decp-13000495500139-2026-12-29-01.xml"
+        },
+        {
+          "format": "xml",
+          "id": "75f248b1-7bac-4b33-a8e8-2654d8ffbf71",
+          "modifie_le": "2026-12-29T06:41:48.362000+00:00",
+          "taille_octets_declaree": 317943,
+          "titre": "decp-13000495500139-2026-12-29-02.xml"
+        },
+        {
+          "format": "xml",
+          "id": "d9a95f4a-ce60-411b-898c-aef91cd8838c",
+          "modifie_le": "2026-12-29T06:41:45.118000+00:00",
+          "taille_octets_declaree": 293111,
+          "titre": "decp-13000495500139-2026-12-29-03.xml"
+        },
+        {
+          "format": "xml",
+          "id": "eae7081b-ab34-4fc0-bc95-c2ab618032b4",
+          "modifie_le": "2026-12-29T06:41:40.377000+00:00",
+          "taille_octets_declaree": 377629,
+          "titre": "decp-13000495500139-2026-12-29-04.xml"
+        },
+        {
+          "format": "xml",
+          "id": "53fc140a-1f85-4fd6-9ba4-253f5f1ab074",
+          "modifie_le": "2026-12-29T06:41:36.653000+00:00",
+          "taille_octets_declaree": 150578,
+          "titre": "decp-13000495500139-2026-12-29-05.xml"
+        },
+        {
+          "format": "xml",
+          "id": "36220c93-ba80-4f15-bd27-063cd03bb981",
+          "modifie_le": "2026-12-29T06:41:33.493000+00:00",
+          "taille_octets_declaree": 47058,
+          "titre": "decp-13000495500139-2026-12-29-06.xml"
+        },
+        {
+          "format": "xml",
+          "id": "d4329bb9-0203-4394-ae33-0caeb7d091c5",
+          "modifie_le": "2026-12-29T06:41:30.086000+00:00",
+          "taille_octets_declaree": 17887,
+          "titre": "decp-13000495500139-2026-12-29-07.xml"
+        },
+        {
+          "format": "xml",
+          "id": "7e57681e-9d3c-4ec3-86f7-6e8234cc87c8",
+          "modifie_le": "2026-12-29T06:41:27.178000+00:00",
+          "taille_octets_declaree": 81071,
+          "titre": "decp-13000495500139-2026-12-29-08.xml"
+        },
+        {
+          "format": "xml",
+          "id": "0d3f6824-d8bf-4e43-ad49-3906d5ec99c1",
+          "modifie_le": "2026-12-29T06:41:23.382000+00:00",
+          "taille_octets_declaree": 255062,
+          "titre": "decp-13000495500139-2026-12-29-09.xml"
+        },
+        {
+          "format": "xml",
+          "id": "baa4cd74-4297-4089-b541-bacbb2edea64",
+          "modifie_le": "2026-12-29T06:41:20.251000+00:00",
+          "taille_octets_declaree": 116510,
+          "titre": "decp-13000495500139-2026-12-29-10.xml"
+        },
+        {
+          "format": "xml",
+          "id": "17316362-daad-47e5-8e46-1216b63bcd59",
+          "modifie_le": "2026-12-26T09:09:17.744000+00:00",
+          "taille_octets_declaree": 279840,
+          "titre": "decp-13000495500139-2026-12-28-01.xml"
+        },
+        {
+          "format": "xml",
+          "id": "2bcef0c8-f2cc-48aa-92a4-7b3f09159f34",
+          "modifie_le": "2026-12-26T09:09:14.683000+00:00",
+          "taille_octets_declaree": 669624,
+          "titre": "decp-13000495500139-2026-12-28-02.xml"
+        },
+        {
+          "format": "xml",
+          "id": "c8271dd5-429b-4fea-a6a0-0a20b0ceac77",
+          "modifie_le": "2026-12-26T09:09:11.374000+00:00",
+          "taille_octets_declaree": 469306,
+          "titre": "decp-13000495500139-2026-12-28-03.xml"
+        },
+        {
+          "format": "xml",
+          "id": "00246caf-eaaf-46f3-bb95-7053ad4f2f22",
+          "modifie_le": "2026-12-26T09:09:07.352000+00:00",
+          "taille_octets_declaree": 506881,
+          "titre": "decp-13000495500139-2026-12-28-04.xml"
+        },
+        {
+          "format": "xml",
+          "id": "852e7fb6-915b-47ad-9783-c24677fb881c",
+          "modifie_le": "2026-12-26T09:09:04.236000+00:00",
+          "taille_octets_declaree": 243437,
+          "titre": "decp-13000495500139-2026-12-28-05.xml"
+        },
+        {
+          "format": "xml",
+          "id": "3afdb4c0-4261-4166-a37b-5b2b742569bd",
+          "modifie_le": "2026-12-26T09:09:01.454000+00:00",
+          "taille_octets_declaree": 99593,
+          "titre": "decp-13000495500139-2026-12-28-06.xml"
+        },
+        {
+          "format": "xml",
+          "id": "745e63c9-2ca7-40ec-8c28-bdd3f0c882b7",
+          "modifie_le": "2026-12-26T09:08:58.578000+00:00",
+          "taille_octets_declaree": 28477,
+          "titre": "decp-13000495500139-2026-12-28-07.xml"
+        },
+        {
+          "format": "xml",
+          "id": "703a5cb4-273b-40e5-a5c9-1a5cff8caa05",
+          "modifie_le": "2026-12-26T09:08:55.622000+00:00",
+          "taille_octets_declaree": 248999,
+          "titre": "decp-13000495500139-2026-12-28-08.xml"
+        },
+        {
+          "format": "xml",
+          "id": "636f51cd-31d4-4dd7-8b5c-0ff93aaf3708",
+          "modifie_le": "2026-12-26T09:08:53.144000+00:00",
+          "taille_octets_declaree": 448854,
+          "titre": "decp-13000495500139-2026-12-28-09.xml"
+        },
+        {
+          "format": "xml",
+          "id": "a1397e97-8f55-4665-a79e-b708566828d3",
+          "modifie_le": "2026-12-26T09:08:50.066000+00:00",
+          "taille_octets_declaree": 161243,
+          "titre": "decp-13000495500139-2026-12-28-10.xml"
+        },
+        {
+          "format": "xml",
+          "id": "4e9cebf4-3e76-4bb8-a87a-a7bf98e669c2",
+          "modifie_le": "2026-12-24T04:12:39.639000+00:00",
+          "taille_octets_declaree": 353392,
+          "titre": "decp-13000495500139-2026-12-24-01.xml"
+        },
+        {
+          "format": "xml",
+          "id": "5e540283-cbed-49f4-add4-a02079016c1e",
+          "modifie_le": "2026-12-24T04:12:36.803000+00:00",
+          "taille_octets_declaree": 647884,
+          "titre": "decp-13000495500139-2026-12-24-02.xml"
+        },
+        {
+          "format": "xml",
+          "id": "7f895979-ee59-4d7b-9caf-8fad27d58c37",
+          "modifie_le": "2026-12-24T04:12:33.882000+00:00",
+          "taille_octets_declaree": 435592,
+          "titre": "decp-13000495500139-2026-12-24-03.xml"
+        },
+        {
+          "format": "xml",
+          "id": "9df39cc7-db4c-4128-a220-f873d3c44362",
+          "modifie_le": "2026-12-24T04:12:31.098000+00:00",
+          "taille_octets_declaree": 575232,
+          "titre": "decp-13000495500139-2026-12-24-04.xml"
+        },
+        {
+          "format": "xml",
+          "id": "4aac8af8-03dd-4c66-9f34-665289710c7d",
+          "modifie_le": "2026-12-24T04:12:26.842000+00:00",
+          "taille_octets_declaree": 370414,
+          "titre": "decp-13000495500139-2026-12-24-05.xml"
+        },
+        {
+          "format": "xml",
+          "id": "371272dc-37a8-42d7-8758-b6dfe4d2df95",
+          "modifie_le": "2026-12-24T04:12:24.015000+00:00",
+          "taille_octets_declaree": 101463,
+          "titre": "decp-13000495500139-2026-12-24-06.xml"
+        },
+        {
+          "format": "xml",
+          "id": "6d62931b-57f5-442b-bbdd-97e2d8dda465",
+          "modifie_le": "2026-12-24T04:12:21.141000+00:00",
+          "taille_octets_declaree": 43750,
+          "titre": "decp-13000495500139-2026-12-24-07.xml"
+        },
+        {
+          "format": "xml",
+          "id": "a0dd90da-102e-4c41-82e3-5540a56f2c9c",
+          "modifie_le": "2026-12-24T04:12:16.926000+00:00",
+          "taille_octets_declaree": 165491,
+          "titre": "decp-13000495500139-2026-12-24-08.xml"
+        },
+        {
+          "format": "xml",
+          "id": "ba9225e9-9240-4cbc-aa00-643e49d91966",
+          "modifie_le": "2026-12-24T04:12:14.385000+00:00",
+          "taille_octets_declaree": 526216,
+          "titre": "decp-13000495500139-2026-12-24-09.xml"
+        },
+        {
+          "format": "xml",
+          "id": "cd8ae93e-5810-449d-8f86-1d025cbd922d",
+          "modifie_le": "2026-12-24T04:12:11.282000+00:00",
+          "taille_octets_declaree": 207289,
+          "titre": "decp-13000495500139-2026-12-24-10.xml"
+        },
+        {
+          "format": "xml",
+          "id": "b58bb76c-d3e4-400f-a01c-178ff5a2e7fc",
+          "modifie_le": "2026-12-23T04:12:25.028000+00:00",
+          "taille_octets_declaree": 283312,
+          "titre": "decp-13000495500139-2026-12-23-01.xml"
+        },
+        {
+          "format": "xml",
+          "id": "47b6f6e3-6740-4583-97a0-ecd8d31f2538",
+          "modifie_le": "2026-12-23T04:12:22.403000+00:00",
+          "taille_octets_declaree": 758632,
+          "titre": "decp-13000495500139-2026-12-23-02.xml"
+        },
+        {
+          "format": "xml",
+          "id": "fc046e29-e911-4b05-a937-e0e6ff319898",
+          "modifie_le": "2026-12-23T04:12:19.295000+00:00",
+          "taille_octets_declaree": 493115,
+          "titre": "decp-13000495500139-2026-12-23-03.xml"
+        },
+        {
+          "format": "xml",
+          "id": "5650c240-a241-4ed2-994a-fa1eea308caa",
+          "modifie_le": "2026-12-23T04:12:16.331000+00:00",
+          "taille_octets_declaree": 377036,
+          "titre": "decp-13000495500139-2026-12-23-04.xml"
+        },
+        {
+          "format": "xml",
+          "id": "5f48d747-d9d0-4e75-beae-d6ee44e5f2ec",
+          "modifie_le": "2026-12-23T04:12:13.420000+00:00",
+          "taille_octets_declaree": 336119,
+          "titre": "decp-13000495500139-2026-12-23-05.xml"
+        },
+        {
+          "format": "xml",
+          "id": "c2c7a962-6406-43b3-b3b2-fce425206875",
+          "modifie_le": "2026-12-23T04:12:10.957000+00:00",
+          "taille_octets_declaree": 104980,
+          "titre": "decp-13000495500139-2026-12-23-06.xml"
+        },
+        {
+          "format": "xml",
+          "id": "89559cdc-a47d-4f55-97a3-7703862e4f80",
+          "modifie_le": "2026-12-23T04:12:08.169000+00:00",
+          "taille_octets_declaree": 59885,
+          "titre": "decp-13000495500139-2026-12-23-07.xml"
+        },
+        {
+          "format": "xml",
+          "id": "f2d4800f-9aa2-46cf-a617-8eb74af0bd2c",
+          "modifie_le": "2026-12-23T04:12:05.529000+00:00",
+          "taille_octets_declaree": 118440,
+          "titre": "decp-13000495500139-2026-12-23-08.xml"
+        },
+        {
+          "format": "xml",
+          "id": "8f3bc73c-0d79-4b85-ba6f-12f5cd73afd1",
+          "modifie_le": "2026-12-23T04:12:02.513000+00:00",
+          "taille_octets_declaree": 392075,
+          "titre": "decp-13000495500139-2026-12-23-09.xml"
+        },
+        {
+          "format": "xml",
+          "id": "cd0041dc-325a-4e76-a7d5-69d4d34e6bd9",
+          "modifie_le": "2026-12-23T04:11:59.694000+00:00",
+          "taille_octets_declaree": 92058,
+          "titre": "decp-13000495500139-2026-12-23-10.xml"
+        },
+        {
+          "format": "xml",
+          "id": "2fe54106-5249-499e-ada2-3fbeab6ca142",
+          "modifie_le": "2026-12-22T04:12:56.410000+00:00",
+          "taille_octets_declaree": 517115,
+          "titre": "decp-13000495500139-2026-12-22-01.xml"
+        },
+        {
+          "format": "xml",
+          "id": "f7421b14-f2ea-4aa7-bbb4-8e17a033fc48",
+          "modifie_le": "2026-12-22T04:12:53.615000+00:00",
+          "taille_octets_declaree": 596177,
+          "titre": "decp-13000495500139-2026-12-22-02.xml"
+        },
+        {
+          "format": "xml",
+          "id": "0bf5260e-0b13-45ff-b161-17ad11019ee6",
+          "modifie_le": "2026-12-22T04:12:50.831000+00:00",
+          "taille_octets_declaree": 690134,
+          "titre": "decp-13000495500139-2026-12-22-03.xml"
+        },
+        {
+          "format": "xml",
+          "id": "b651f3f6-c484-4944-b044-f9213d555bf2",
+          "modifie_le": "2026-12-22T04:12:47.274000+00:00",
+          "taille_octets_declaree": 556261,
+          "titre": "decp-13000495500139-2026-12-22-04.xml"
+        },
+        {
+          "format": "xml",
+          "id": "e321b87c-0b23-4e3c-83dd-988ead4ed4f9",
+          "modifie_le": "2026-12-22T04:12:44.484000+00:00",
+          "taille_octets_declaree": 409152,
+          "titre": "decp-13000495500139-2026-12-22-05.xml"
+        },
+        {
+          "format": "xml",
+          "id": "aae5e501-065e-4b88-aaa0-1318f8bd5c33",
+          "modifie_le": "2026-12-22T04:12:41.569000+00:00",
+          "taille_octets_declaree": 78777,
+          "titre": "decp-13000495500139-2026-12-22-06.xml"
+        },
+        {
+          "format": "xml",
+          "id": "0f5a5442-2831-452f-96de-4bd73793d1fa",
+          "modifie_le": "2026-12-22T04:12:38.332000+00:00",
+          "taille_octets_declaree": 94452,
+          "titre": "decp-13000495500139-2026-12-22-07.xml"
+        },
+        {
+          "format": "xml",
+          "id": "390e7129-54c4-41a3-bb32-287858095372",
+          "modifie_le": "2026-12-22T04:12:35.946000+00:00",
+          "taille_octets_declaree": 245351,
+          "titre": "decp-13000495500139-2026-12-22-08.xml"
+        },
+        {
+          "format": "xml",
+          "id": "edeadc42-f6ac-48f7-b5e5-6dfebdb8d4ec",
+          "modifie_le": "2026-12-22T04:12:33.046000+00:00",
+          "taille_octets_declaree": 634052,
+          "titre": "decp-13000495500139-2026-12-22-09.xml"
+        },
+        {
+          "format": "xml",
+          "id": "5565db0e-2681-4abf-b90f-75b64bdae41c",
+          "modifie_le": "2026-12-22T04:12:30.638000+00:00",
+          "taille_octets_declaree": 241211,
+          "titre": "decp-13000495500139-2026-12-22-10.xml"
+        },
         {
           "format": "xml",
           "id": "f6742276-7da5-4ead-a8f4-a2446bad48fa",
@@ -1579,566 +2139,6 @@
           "modifie_le": "2026-12-11T04:12:37.449000+00:00",
           "taille_octets_declaree": 159667,
           "titre": "decp-13000495500139-2026-12-11-10.xml"
-        },
-        {
-          "format": "xml",
-          "id": "1f03c513-816d-49bf-9eff-84ebef572b8a",
-          "modifie_le": "2026-12-10T04:13:41.318000+00:00",
-          "taille_octets_declaree": 489029,
-          "titre": "decp-13000495500139-2026-12-10-01.xml"
-        },
-        {
-          "format": "xml",
-          "id": "ad535733-fedf-4668-a958-7f3d50e20db4",
-          "modifie_le": "2026-12-10T04:13:38.952000+00:00",
-          "taille_octets_declaree": 966083,
-          "titre": "decp-13000495500139-2026-12-10-02.xml"
-        },
-        {
-          "format": "xml",
-          "id": "d61ce3c1-ed0b-444f-a8ac-1c31641fa49f",
-          "modifie_le": "2026-12-10T04:13:26.592000+00:00",
-          "taille_octets_declaree": 792093,
-          "titre": "decp-13000495500139-2026-12-10-03.xml"
-        },
-        {
-          "format": "xml",
-          "id": "a07b9710-6cd1-4eea-85b9-23337cf4fbf3",
-          "modifie_le": "2026-12-10T04:13:23.651000+00:00",
-          "taille_octets_declaree": 795972,
-          "titre": "decp-13000495500139-2026-12-10-04.xml"
-        },
-        {
-          "format": "xml",
-          "id": "e9b21740-678c-4b18-bc74-f142cc8e2cb3",
-          "modifie_le": "2026-12-10T04:13:14.405000+00:00",
-          "taille_octets_declaree": 505385,
-          "titre": "decp-13000495500139-2026-12-10-05.xml"
-        },
-        {
-          "format": "xml",
-          "id": "b106c7c1-d2aa-4688-8802-c05db26157aa",
-          "modifie_le": "2026-12-10T04:13:05.352000+00:00",
-          "taille_octets_declaree": 56370,
-          "titre": "decp-13000495500139-2026-12-10-06.xml"
-        },
-        {
-          "format": "xml",
-          "id": "ebfcc9c4-cd16-47d2-a4da-ca2b8bed4848",
-          "modifie_le": "2026-12-10T04:13:02.678000+00:00",
-          "taille_octets_declaree": 261954,
-          "titre": "decp-13000495500139-2026-12-10-07.xml"
-        },
-        {
-          "format": "xml",
-          "id": "4b00b0ab-a4e8-4249-8505-b8dbac8eabe2",
-          "modifie_le": "2026-12-10T04:13:00.098000+00:00",
-          "taille_octets_declaree": 351262,
-          "titre": "decp-13000495500139-2026-12-10-08.xml"
-        },
-        {
-          "format": "xml",
-          "id": "0466e76f-66b9-42c3-bb35-826e5d42878b",
-          "modifie_le": "2026-12-10T04:12:57.501000+00:00",
-          "taille_octets_declaree": 1068997,
-          "titre": "decp-13000495500139-2026-12-10-09.xml"
-        },
-        {
-          "format": "xml",
-          "id": "57b7a608-2591-4783-b828-d8e69ca7ce13",
-          "modifie_le": "2026-12-10T04:12:54.328000+00:00",
-          "taille_octets_declaree": 186966,
-          "titre": "decp-13000495500139-2026-12-10-10.xml"
-        },
-        {
-          "format": "xml",
-          "id": "da13d8a4-2c0d-4a8d-acd4-e42f14bd27cf",
-          "modifie_le": "2026-12-09T04:18:12.144000+00:00",
-          "taille_octets_declaree": 388595,
-          "titre": "decp-13000495500139-2026-12-09-01.xml"
-        },
-        {
-          "format": "xml",
-          "id": "3974f7db-f1d0-418a-8eb4-cf2411966363",
-          "modifie_le": "2026-12-09T04:18:01.769000+00:00",
-          "taille_octets_declaree": 974761,
-          "titre": "decp-13000495500139-2026-12-09-02.xml"
-        },
-        {
-          "format": "xml",
-          "id": "53788c5a-8b9f-4526-838c-d6a1270423cc",
-          "modifie_le": "2026-12-09T04:17:58.228000+00:00",
-          "taille_octets_declaree": 696545,
-          "titre": "decp-13000495500139-2026-12-09-03.xml"
-        },
-        {
-          "format": "xml",
-          "id": "833a185b-0e60-4dd5-9a8a-7ebb44b4cf1d",
-          "modifie_le": "2026-12-09T04:17:55.490000+00:00",
-          "taille_octets_declaree": 768245,
-          "titre": "decp-13000495500139-2026-12-09-04.xml"
-        },
-        {
-          "format": "xml",
-          "id": "16e77bd4-b742-4a30-9a07-9c03f0549574",
-          "modifie_le": "2026-12-09T04:17:52.563000+00:00",
-          "taille_octets_declaree": 521498,
-          "titre": "decp-13000495500139-2026-12-09-05.xml"
-        },
-        {
-          "format": "xml",
-          "id": "7b975046-fbbd-4949-9862-4f8e87ab9ca5",
-          "modifie_le": "2026-12-09T04:17:42.812000+00:00",
-          "taille_octets_declaree": 101656,
-          "titre": "decp-13000495500139-2026-12-09-06.xml"
-        },
-        {
-          "format": "xml",
-          "id": "56490389-44c8-4342-8727-a0d1321b3bfd",
-          "modifie_le": "2026-12-09T04:17:33.809000+00:00",
-          "taille_octets_declaree": 418632,
-          "titre": "decp-13000495500139-2026-12-09-07.xml"
-        },
-        {
-          "format": "xml",
-          "id": "d8516357-51ab-4fe0-ab1e-e59f3ed73b9c",
-          "modifie_le": "2026-12-09T04:17:30.659000+00:00",
-          "taille_octets_declaree": 113119,
-          "titre": "decp-13000495500139-2026-12-09-08.xml"
-        },
-        {
-          "format": "xml",
-          "id": "f7412a4b-e830-4d63-9e20-42c49768370e",
-          "modifie_le": "2026-12-09T04:17:19.447000+00:00",
-          "taille_octets_declaree": 794105,
-          "titre": "decp-13000495500139-2026-12-09-09.xml"
-        },
-        {
-          "format": "xml",
-          "id": "fa5da94e-b6d0-4db7-8793-443a1dcbb1be",
-          "modifie_le": "2026-12-09T04:17:07.922000+00:00",
-          "taille_octets_declaree": 551256,
-          "titre": "decp-13000495500139-2026-12-09-10.xml"
-        },
-        {
-          "format": "xml",
-          "id": "a08fbccf-2dd9-49f2-a9bd-fb6f6af826f1",
-          "modifie_le": "2026-12-08T04:13:26.436000+00:00",
-          "taille_octets_declaree": 420369,
-          "titre": "decp-13000495500139-2026-12-08-01.xml"
-        },
-        {
-          "format": "xml",
-          "id": "f2f154ed-3aab-406f-9985-0b07fabe1278",
-          "modifie_le": "2026-12-08T04:13:14.708000+00:00",
-          "taille_octets_declaree": 944799,
-          "titre": "decp-13000495500139-2026-12-08-02.xml"
-        },
-        {
-          "format": "xml",
-          "id": "a6909509-0943-4dae-b1b4-70e1e9a256db",
-          "modifie_le": "2026-12-08T04:13:11.823000+00:00",
-          "taille_octets_declaree": 763561,
-          "titre": "decp-13000495500139-2026-12-08-03.xml"
-        },
-        {
-          "format": "xml",
-          "id": "343907cb-c34f-4aea-9b74-4ab37718257b",
-          "modifie_le": "2026-12-08T04:13:08.244000+00:00",
-          "taille_octets_declaree": 536471,
-          "titre": "decp-13000495500139-2026-12-08-04.xml"
-        },
-        {
-          "format": "xml",
-          "id": "0a933337-ab1f-4c27-b6f3-8b6fa96138f8",
-          "modifie_le": "2026-12-08T04:12:59.096000+00:00",
-          "taille_octets_declaree": 473541,
-          "titre": "decp-13000495500139-2026-12-08-05.xml"
-        },
-        {
-          "format": "xml",
-          "id": "2040f511-7e9f-49d9-bf65-fcc9d11f8bf5",
-          "modifie_le": "2026-12-08T04:12:50.166000+00:00",
-          "taille_octets_declaree": 104399,
-          "titre": "decp-13000495500139-2026-12-08-06.xml"
-        },
-        {
-          "format": "xml",
-          "id": "e4183a79-1138-43c6-960b-d37f3748d25b",
-          "modifie_le": "2026-12-08T04:12:38.853000+00:00",
-          "taille_octets_declaree": 80724,
-          "titre": "decp-13000495500139-2026-12-08-07.xml"
-        },
-        {
-          "format": "xml",
-          "id": "29e13f72-f138-490d-af9c-421d87f1aa64",
-          "modifie_le": "2026-12-08T04:12:27.884000+00:00",
-          "taille_octets_declaree": 96284,
-          "titre": "decp-13000495500139-2026-12-08-08.xml"
-        },
-        {
-          "format": "xml",
-          "id": "5be91431-2c99-455d-9136-42e3d895d9e9",
-          "modifie_le": "2026-12-08T04:12:18.616000+00:00",
-          "taille_octets_declaree": 610102,
-          "titre": "decp-13000495500139-2026-12-08-09.xml"
-        },
-        {
-          "format": "xml",
-          "id": "4f420a5d-a7d1-4d8c-812d-b558bce3adac",
-          "modifie_le": "2026-12-08T04:12:09.394000+00:00",
-          "taille_octets_declaree": 98625,
-          "titre": "decp-13000495500139-2026-12-08-10.xml"
-        },
-        {
-          "format": "xml",
-          "id": "c817ae01-848a-4c48-afc6-78f40d89b27e",
-          "modifie_le": "2026-12-07T12:46:01.813000+00:00",
-          "taille_octets_declaree": 570003,
-          "titre": "decp-13000495500139-2026-12-07-01.xml"
-        },
-        {
-          "format": "xml",
-          "id": "a14fefce-19db-40e2-ad30-612b145b877e",
-          "modifie_le": "2026-12-07T12:45:50.065000+00:00",
-          "taille_octets_declaree": 985866,
-          "titre": "decp-13000495500139-2026-12-07-02.xml"
-        },
-        {
-          "format": "xml",
-          "id": "dadb727b-8211-4571-860b-2327fb3a4f3a",
-          "modifie_le": "2026-12-07T12:45:40.517000+00:00",
-          "taille_octets_declaree": 810456,
-          "titre": "decp-13000495500139-2026-12-07-03.xml"
-        },
-        {
-          "format": "xml",
-          "id": "dafbd964-6f3f-4b93-acfa-013733fc586a",
-          "modifie_le": "2026-12-07T12:45:31.453000+00:00",
-          "taille_octets_declaree": 728019,
-          "titre": "decp-13000495500139-2026-12-07-04.xml"
-        },
-        {
-          "format": "xml",
-          "id": "9484f0ea-4825-49c1-b02b-7f442a8a591e",
-          "modifie_le": "2026-12-07T12:45:28.440000+00:00",
-          "taille_octets_declaree": 381800,
-          "titre": "decp-13000495500139-2026-12-07-05.xml"
-        },
-        {
-          "format": "xml",
-          "id": "58e5ae04-dfb0-4db7-a301-dbc8c45ebbd8",
-          "modifie_le": "2026-12-07T12:45:17.507000+00:00",
-          "taille_octets_declaree": 133474,
-          "titre": "decp-13000495500139-2026-12-07-06.xml"
-        },
-        {
-          "format": "xml",
-          "id": "a4e3507b-400a-40b5-8c39-232ae9055bd1",
-          "modifie_le": "2026-12-07T12:45:14.826000+00:00",
-          "taille_octets_declaree": 76509,
-          "titre": "decp-13000495500139-2026-12-07-07.xml"
-        },
-        {
-          "format": "xml",
-          "id": "aef6f4b0-921b-4dad-a3e3-627dbfa9c479",
-          "modifie_le": "2026-12-07T12:45:03.352000+00:00",
-          "taille_octets_declaree": 188292,
-          "titre": "decp-13000495500139-2026-12-07-08.xml"
-        },
-        {
-          "format": "xml",
-          "id": "6a1f0e67-1c5b-404a-828c-e0f6d3c08ad1",
-          "modifie_le": "2026-12-07T12:44:53.576000+00:00",
-          "taille_octets_declaree": 606530,
-          "titre": "decp-13000495500139-2026-12-07-09.xml"
-        },
-        {
-          "format": "xml",
-          "id": "7b49ac8b-cdc5-4b1f-8945-cee9660686f0",
-          "modifie_le": "2026-12-07T12:44:50.943000+00:00",
-          "taille_octets_declaree": 355776,
-          "titre": "decp-13000495500139-2026-12-07-10.xml"
-        },
-        {
-          "format": "xml",
-          "id": "2af7d012-53ef-4a0e-872e-7e63a7103d4a",
-          "modifie_le": "2026-12-04T04:13:21.237000+00:00",
-          "taille_octets_declaree": 380716,
-          "titre": "decp-13000495500139-2026-12-04-01.xml"
-        },
-        {
-          "format": "xml",
-          "id": "4d64507e-203a-4a70-8bcf-340281975255",
-          "modifie_le": "2026-12-04T04:13:10.551000+00:00",
-          "taille_octets_declaree": 786377,
-          "titre": "decp-13000495500139-2026-12-04-02.xml"
-        },
-        {
-          "format": "xml",
-          "id": "31df842e-efd8-458b-8425-2fc6bae6e7a3",
-          "modifie_le": "2026-12-04T04:13:04.703000+00:00",
-          "taille_octets_declaree": 847073,
-          "titre": "decp-13000495500139-2026-12-04-03.xml"
-        },
-        {
-          "format": "xml",
-          "id": "1299c94e-cfeb-4150-95c5-ac48b2cda88c",
-          "modifie_le": "2026-12-04T04:12:59.676000+00:00",
-          "taille_octets_declaree": 684006,
-          "titre": "decp-13000495500139-2026-12-04-04.xml"
-        },
-        {
-          "format": "xml",
-          "id": "d3c4f7f2-1453-426f-b8ff-a0f98995e939",
-          "modifie_le": "2026-12-04T04:12:55.387000+00:00",
-          "taille_octets_declaree": 346518,
-          "titre": "decp-13000495500139-2026-12-04-05.xml"
-        },
-        {
-          "format": "xml",
-          "id": "950445f3-95c0-47f9-8b62-17a403cf0fbc",
-          "modifie_le": "2026-12-04T04:12:45.791000+00:00",
-          "taille_octets_declaree": 76292,
-          "titre": "decp-13000495500139-2026-12-04-06.xml"
-        },
-        {
-          "format": "xml",
-          "id": "b2a7e06c-cda3-400b-b161-e2ab3183a7eb",
-          "modifie_le": "2026-12-04T04:12:32.983000+00:00",
-          "taille_octets_declaree": 69569,
-          "titre": "decp-13000495500139-2026-12-04-07.xml"
-        },
-        {
-          "format": "xml",
-          "id": "6337b658-2773-4055-a47d-3412639fabf6",
-          "modifie_le": "2026-12-04T04:12:30.184000+00:00",
-          "taille_octets_declaree": 147660,
-          "titre": "decp-13000495500139-2026-12-04-08.xml"
-        },
-        {
-          "format": "xml",
-          "id": "f1323d09-5058-484f-b076-b90abdb959b6",
-          "modifie_le": "2026-12-04T04:12:17.797000+00:00",
-          "taille_octets_declaree": 946687,
-          "titre": "decp-13000495500139-2026-12-04-09.xml"
-        },
-        {
-          "format": "xml",
-          "id": "09d62191-c313-4b58-a9ea-abf3bb5daaed",
-          "modifie_le": "2026-12-04T04:12:12.565000+00:00",
-          "taille_octets_declaree": 190912,
-          "titre": "decp-13000495500139-2026-12-04-10.xml"
-        },
-        {
-          "format": "xml",
-          "id": "31d2c7c2-4e30-485c-943c-31d4c5a7e15e",
-          "modifie_le": "2026-12-03T04:14:06.227000+00:00",
-          "taille_octets_declaree": 435641,
-          "titre": "decp-13000495500139-2026-12-03-01.xml"
-        },
-        {
-          "format": "xml",
-          "id": "d5b43939-44de-4b19-b049-ae9e47ca136b",
-          "modifie_le": "2026-12-03T04:13:57.004000+00:00",
-          "taille_octets_declaree": 781846,
-          "titre": "decp-13000495500139-2026-12-03-02.xml"
-        },
-        {
-          "format": "xml",
-          "id": "d6a59e7c-d985-4b3e-a2d8-08d2275c1769",
-          "modifie_le": "2026-12-03T04:13:50.080000+00:00",
-          "taille_octets_declaree": 831285,
-          "titre": "decp-13000495500139-2026-12-03-03.xml"
-        },
-        {
-          "format": "xml",
-          "id": "a9879a3f-1645-4f63-94aa-927db1c52115",
-          "modifie_le": "2026-12-03T04:13:38.528000+00:00",
-          "taille_octets_declaree": 785006,
-          "titre": "decp-13000495500139-2026-12-03-04.xml"
-        },
-        {
-          "format": "xml",
-          "id": "e35aa7cb-ef03-41bf-8a1f-653d53b4ef24",
-          "modifie_le": "2026-12-03T04:13:27.140000+00:00",
-          "taille_octets_declaree": 483147,
-          "titre": "decp-13000495500139-2026-12-03-05.xml"
-        },
-        {
-          "format": "xml",
-          "id": "94930d72-78b2-4aae-88e0-685881ceff37",
-          "modifie_le": "2026-12-03T04:13:24.429000+00:00",
-          "taille_octets_declaree": 111795,
-          "titre": "decp-13000495500139-2026-12-03-06.xml"
-        },
-        {
-          "format": "xml",
-          "id": "e59cc767-c756-4af6-9e91-d407e0c7656d",
-          "modifie_le": "2026-12-03T04:13:21.497000+00:00",
-          "taille_octets_declaree": 125908,
-          "titre": "decp-13000495500139-2026-12-03-07.xml"
-        },
-        {
-          "format": "xml",
-          "id": "f3e3a5ae-ec9a-4425-84c4-2ef75664219f",
-          "modifie_le": "2026-12-03T04:13:15.503000+00:00",
-          "taille_octets_declaree": 134416,
-          "titre": "decp-13000495500139-2026-12-03-08.xml"
-        },
-        {
-          "format": "xml",
-          "id": "dff5079d-c924-46e4-b540-834a62589354",
-          "modifie_le": "2026-12-03T04:13:06.364000+00:00",
-          "taille_octets_declaree": 673618,
-          "titre": "decp-13000495500139-2026-12-03-09.xml"
-        },
-        {
-          "format": "xml",
-          "id": "f3fc1da7-efc9-47cc-96e8-426699ebb944",
-          "modifie_le": "2026-12-03T04:12:53.174000+00:00",
-          "taille_octets_declaree": 322252,
-          "titre": "decp-13000495500139-2026-12-03-10.xml"
-        },
-        {
-          "format": "xml",
-          "id": "b57953d2-76f2-457c-b80a-b92dff34eb69",
-          "modifie_le": "2026-12-02T04:13:37.492000+00:00",
-          "taille_octets_declaree": 497912,
-          "titre": "decp-13000495500139-2026-12-02-01.xml"
-        },
-        {
-          "format": "xml",
-          "id": "8dd18f28-a4bc-49e3-84a5-0d16690c236c",
-          "modifie_le": "2026-12-02T04:13:26.115000+00:00",
-          "taille_octets_declaree": 989842,
-          "titre": "decp-13000495500139-2026-12-02-02.xml"
-        },
-        {
-          "format": "xml",
-          "id": "f93d2744-4b68-41ae-9da0-182885e0f585",
-          "modifie_le": "2026-12-02T04:13:23.286000+00:00",
-          "taille_octets_declaree": 741360,
-          "titre": "decp-13000495500139-2026-12-02-03.xml"
-        },
-        {
-          "format": "xml",
-          "id": "80a9411b-732a-49b4-a1ce-ca7ce9d6a3c5",
-          "modifie_le": "2026-12-02T04:13:20.596000+00:00",
-          "taille_octets_declaree": 556774,
-          "titre": "decp-13000495500139-2026-12-02-04.xml"
-        },
-        {
-          "format": "xml",
-          "id": "22d011f9-9830-4c9d-aafd-39a860552911",
-          "modifie_le": "2026-12-02T04:13:17.424000+00:00",
-          "taille_octets_declaree": 389790,
-          "titre": "decp-13000495500139-2026-12-02-05.xml"
-        },
-        {
-          "format": "xml",
-          "id": "6e813c22-9233-4a7f-a503-edb706b1f225",
-          "modifie_le": "2026-12-02T04:13:14.883000+00:00",
-          "taille_octets_declaree": 193522,
-          "titre": "decp-13000495500139-2026-12-02-06.xml"
-        },
-        {
-          "format": "xml",
-          "id": "6739faba-032a-42ff-b05c-e82d6ec2d181",
-          "modifie_le": "2026-12-02T04:13:12.257000+00:00",
-          "taille_octets_declaree": 100849,
-          "titre": "decp-13000495500139-2026-12-02-07.xml"
-        },
-        {
-          "format": "xml",
-          "id": "1babad07-e752-444e-a2be-4d457ad0fc28",
-          "modifie_le": "2026-12-02T04:13:00.531000+00:00",
-          "taille_octets_declaree": 193346,
-          "titre": "decp-13000495500139-2026-12-02-08.xml"
-        },
-        {
-          "format": "xml",
-          "id": "010fc89d-f1bb-4b0b-93aa-6ece47a2a0dd",
-          "modifie_le": "2026-12-02T04:12:51.114000+00:00",
-          "taille_octets_declaree": 716742,
-          "titre": "decp-13000495500139-2026-12-02-09.xml"
-        },
-        {
-          "format": "xml",
-          "id": "c2f28698-7aef-4209-a605-4c490f186939",
-          "modifie_le": "2026-12-02T04:12:47.852000+00:00",
-          "taille_octets_declaree": 275178,
-          "titre": "decp-13000495500139-2026-12-02-10.xml"
-        },
-        {
-          "format": "xml",
-          "id": "82b32806-fdec-44c9-a2f4-a9ec232f86d3",
-          "modifie_le": "2026-12-01T04:14:18.916000+00:00",
-          "taille_octets_declaree": 458957,
-          "titre": "decp-13000495500139-2026-12-01-01.xml"
-        },
-        {
-          "format": "xml",
-          "id": "b12e0ffd-9a80-41a3-88b5-c59596f5ef31",
-          "modifie_le": "2026-12-01T04:14:08.533000+00:00",
-          "taille_octets_declaree": 797647,
-          "titre": "decp-13000495500139-2026-12-01-02.xml"
-        },
-        {
-          "format": "xml",
-          "id": "48557a18-597c-41bb-8bbc-791fd48afc76",
-          "modifie_le": "2026-12-01T04:14:05.881000+00:00",
-          "taille_octets_declaree": 696968,
-          "titre": "decp-13000495500139-2026-12-01-03.xml"
-        },
-        {
-          "format": "xml",
-          "id": "42fce868-3111-452a-ae6d-fe9e56b83164",
-          "modifie_le": "2026-12-01T04:13:55.279000+00:00",
-          "taille_octets_declaree": 901456,
-          "titre": "decp-13000495500139-2026-12-01-04.xml"
-        },
-        {
-          "format": "xml",
-          "id": "50903425-82ce-4835-bc43-08f9b6b99de1",
-          "modifie_le": "2026-12-01T04:13:43.958000+00:00",
-          "taille_octets_declaree": 375013,
-          "titre": "decp-13000495500139-2026-12-01-05.xml"
-        },
-        {
-          "format": "xml",
-          "id": "c2bfa89e-6722-4b68-bd71-3343790701b3",
-          "modifie_le": "2026-12-01T04:13:34.224000+00:00",
-          "taille_octets_declaree": 78222,
-          "titre": "decp-13000495500139-2026-12-01-06.xml"
-        },
-        {
-          "format": "xml",
-          "id": "0b82dcef-b06e-49c9-a385-560103efbec1",
-          "modifie_le": "2026-12-01T04:13:24.691000+00:00",
-          "taille_octets_declaree": 78443,
-          "titre": "decp-13000495500139-2026-12-01-07.xml"
-        },
-        {
-          "format": "xml",
-          "id": "4ade686a-ad2c-4a55-a139-0be22f6073a1",
-          "modifie_le": "2026-12-01T04:13:15.407000+00:00",
-          "taille_octets_declaree": 111117,
-          "titre": "decp-13000495500139-2026-12-01-08.xml"
-        },
-        {
-          "format": "xml",
-          "id": "647a9be5-c0bc-4e0b-a41c-87860620be23",
-          "modifie_le": "2026-12-01T04:13:06.406000+00:00",
-          "taille_octets_declaree": 618621,
-          "titre": "decp-13000495500139-2026-12-01-09.xml"
-        },
-        {
-          "format": "xml",
-          "id": "1b25316d-9f33-4f0b-98f9-b987e908d09b",
-          "modifie_le": "2026-12-01T04:12:56.689000+00:00",
-          "taille_octets_declaree": 452674,
-          "titre": "decp-13000495500139-2026-12-01-10.xml"
         }
       ],
       "source_id": "dgfip_pes_marche",
@@ -2146,10 +2146,10 @@
       "type_observation": "marches_collectivites_et_etablissements_publics_locaux_hors_etat"
     },
     {
-      "actualise_le": "2026-12-14T13:27:27.727000+00:00",
+      "actualise_le": "2026-12-29T00:10:46.248000+00:00",
       "completude_des_marches_etablie": false,
       "contenu_des_fichiers_telecharge": false,
-      "empreinte_inventaire_complet": "143f3e84b4abb5211566fc86180b8f474cb132f44986db7378f98a78a2ac618c",
+      "empreinte_inventaire_complet": "ba9de7f7ff7dfec969f2d7ee7fdb5f6b65b11e41af923e64283a32976b082c7f",
       "formats": {
         "json": 43,
         "xml": 1
@@ -2160,71 +2160,78 @@
       "nombre_ressources_non_detaillees": 0,
       "nombre_ressources_total": 44,
       "nouveaux_besoins_prospectifs_deduits": 0,
-      "observe_le": "2026-12-20T20:19:37+00:00",
+      "observe_le": "2027-01-01T09:40:03+00:00",
       "page": "https://www.data.gouv.fr/datasets/donnees-essentielles-de-la-commande-publique-fichiers-consolides",
       "ressources_recentes": [
         {
           "format": "json",
           "id": "2551ad40-584a-42fd-b3cc-e8906183287e",
-          "modifie_le": "2026-12-14T13:27:27.727000+00:00",
-          "taille_octets_declaree": 750958888,
+          "modifie_le": "2026-12-29T00:10:46.248000+00:00",
+          "taille_octets_declaree": 775678722,
           "titre": "decp-2026.json"
         },
         {
           "format": "json",
           "id": "d00a6a5a-beef-442e-8aee-5867f47a87d0",
-          "modifie_le": "2026-12-14T13:23:24.046000+00:00",
-          "taille_octets_declaree": 701391994,
+          "modifie_le": "2026-12-29T00:03:53.235000+00:00",
+          "taille_octets_declaree": 701393883,
           "titre": "decp-2025.json"
         },
         {
           "format": "json",
           "id": "4fafdaff-b697-4494-9523-e9f56916fea8",
-          "modifie_le": "2026-12-14T13:19:12.634000+00:00",
+          "modifie_le": "2026-12-28T23:57:41.208000+00:00",
           "taille_octets_declaree": 552972156,
           "titre": "decp-2024.json"
         },
         {
           "format": "json",
           "id": "0e3ec0f6-82e3-4968-9b1b-88361fb5e75e",
-          "modifie_le": "2026-12-14T13:16:12.484000+00:00",
-          "taille_octets_declaree": 202202333,
+          "modifie_le": "2026-12-28T23:53:39.802000+00:00",
+          "taille_octets_declaree": 239970194,
           "titre": "decp-2026-12.json"
         },
         {
           "format": "json",
-          "id": "7b3ff863-57dd-4039-a7b3-ffd80925106f",
-          "modifie_le": "2026-12-14T13:14:39.906000+00:00",
-          "taille_octets_declaree": 152285457,
-          "titre": "decp-2025-12.json"
-        },
-        {
-          "format": "json",
-          "id": "67614c69-f8b7-4df3-adf5-2b29c16643b1",
-          "modifie_le": "2026-12-14T13:13:28.303000+00:00",
-          "taille_octets_declaree": 201153397,
-          "titre": "decp-2024-12.json"
-        },
-        {
-          "format": "json",
           "id": "9e3b4968-19b0-4feb-9ad4-570d093b8891",
-          "modifie_le": "2026-12-08T12:25:36.685000+00:00",
-          "taille_octets_declaree": 225121649,
+          "modifie_le": "2026-12-28T23:51:33.496000+00:00",
+          "taille_octets_declaree": 225125504,
           "titre": "decp-2026-11.json"
         },
         {
           "format": "json",
           "id": "9cd07cc6-736a-423f-aeea-0f2c0726f65d",
-          "modifie_le": "2026-12-08T12:24:05.246000+00:00",
-          "taille_octets_declaree": 223890306,
+          "modifie_le": "2026-12-28T23:49:43.502000+00:00",
+          "taille_octets_declaree": 223892095,
           "titre": "decp-2026-10.json"
         },
         {
           "format": "json",
           "id": "f0839416-6fee-4a88-85d0-137361c39eec",
-          "modifie_le": "2026-12-03T15:39:45.009000+00:00",
-          "taille_octets_declaree": 144164914,
+          "modifie_le": "2026-12-28T23:47:49.645000+00:00",
+          "taille_octets_declaree": 144166704,
           "titre": "decp-2026-09.json"
+        },
+        {
+          "format": "json",
+          "id": "7b3ff863-57dd-4039-a7b3-ffd80925106f",
+          "modifie_le": "2026-12-28T23:46:29.057000+00:00",
+          "taille_octets_declaree": 152285457,
+          "titre": "decp-2025-12.json"
+        },
+        {
+          "format": "json",
+          "id": "e0c3eb36-dd4f-4aa3-a0ec-b2736a903cd9",
+          "modifie_le": "2026-12-28T23:45:08.925000+00:00",
+          "taille_octets_declaree": 81115891,
+          "titre": "decp-2025-11.json"
+        },
+        {
+          "format": "json",
+          "id": "67614c69-f8b7-4df3-adf5-2b29c16643b1",
+          "modifie_le": "2026-12-28T23:44:53.042000+00:00",
+          "taille_octets_declaree": 201153397,
+          "titre": "decp-2024-12.json"
         },
         {
           "format": "json",
@@ -2302,13 +2309,6 @@
           "modifie_le": "2026-11-02T20:38:59.401000+00:00",
           "taille_octets_declaree": 75725614,
           "titre": "decp-2026-04.json"
-        },
-        {
-          "format": "json",
-          "id": "e0c3eb36-dd4f-4aa3-a0ec-b2736a903cd9",
-          "modifie_le": "2026-10-12T14:41:03.331000+00:00",
-          "taille_octets_declaree": 81114002,
-          "titre": "decp-2025-11.json"
         },
         {
           "format": "json",
@@ -2477,9 +2477,9 @@
       "type_observation": "marches_attribues_et_concessions"
     }
   ],
-  "controle_le": "2026-12-20T20:19:37+00:00",
+  "controle_le": "2027-01-01T09:40:03+00:00",
   "inventaires_complets_telecharges": 0,
-  "nombre_catalogues_avec_modifications": 3,
+  "nombre_catalogues_avec_modifications": 1,
   "qualifie_des_besoins_actuels": false,
   "sources_echouees": [],
   "sources_reussies": 3,
