@@ -405,7 +405,7 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T22:45:15.529000+00:00",
+      "donnees_actualisees_le": "2026-12-31T19:48:19.767000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "annual",
       "id": "53699373a3a729239d2041c5",
@@ -421,7 +421,7 @@
         {
           "format": "csv",
           "id": "40477c50-4b7b-4f28-ae5b-c9302fabb9ef",
-          "modifie_le": "2026-12-20T20:33:40.433407+00:00",
+          "modifie_le": "2026-12-31T16:35:53.410168+00:00",
           "titre": "Fichier CSV",
           "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-atlas_regional-effectifs-d-etudiants-inscrits/download?format=csv"
         },
@@ -449,7 +449,7 @@
         {
           "format": "api",
           "id": "2a5d8165-589d-44d9-9c1b-0e6cd0c8cd11",
-          "modifie_le": "2026-12-20T22:45:15.529630+00:00",
+          "modifie_le": "2026-12-31T19:48:19.767390+00:00",
           "titre": "API",
           "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-atlas_regional-effectifs-d-etudiants-inscrits/?tab=api"
         }
@@ -11688,6 +11688,201 @@
     },
     {
       "contenu_original_copie": false,
+      "donnees_actualisees_le": "2027-01-01T08:03:53.930000+00:00",
+      "examen_licence_et_vie_privee_a_faire": true,
+      "frequence_declaree": "monthly",
+      "id": "5b7ffc618b4c4169d30727e0",
+      "licence_declaree": "lov2",
+      "modifie_le": "2027-01-01T08:03:53.931000+00:00",
+      "nombre_ressources_rapportees": 25,
+      "page": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret",
+      "producteur": "Institut national de la statistique et des études économiques (Insee)",
+      "recherches": [
+        "actualisations recentes"
+      ],
+      "ressources": [
+        {
+          "format": "pdf",
+          "id": "0c2f9e76-7e6a-4737-acb3-1a8c05e7d8d1",
+          "modifie_le": "2026-12-02T14:43:58.449000+00:00",
+          "titre": "Presentation_fichiers_Parquet - 27-11-2026.pdf",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20261202-144346/presentation-fichiers-parquet-27-11-2026.pdf"
+        },
+        {
+          "format": "zip",
+          "id": "825f4199-cadd-486c-ac46-a65a8ea1a047",
+          "modifie_le": "2027-01-01T08:00:57.546000+00:00",
+          "titre": "Sirene : Fichier StockUniteLegale - 01 janvier 2027",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/825f4199-cadd-486c-ac46-a65a8ea1a047/20270101-080040/stock-stockunitelegale-csv.zip"
+        },
+        {
+          "format": "parquet",
+          "id": "350182c9-148a-46e0-8389-76c2ec1374a3",
+          "modifie_le": "2027-01-01T08:02:25.334000+00:00",
+          "titre": "Sirene : Fichier StockUniteLegale - 01 janvier 2027 (format parquet)",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/350182c9-148a-46e0-8389-76c2ec1374a3/20270101-080211/stock-stockunitelegale-parquet.parquet"
+        },
+        {
+          "format": "zip",
+          "id": "0651fb76-bcf3-4f6a-a38d-bc04fa708576",
+          "modifie_le": "2027-01-01T08:02:24.504000+00:00",
+          "titre": "Sirene : Fichier StockEtablissement - 01 janvier 2027",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/0651fb76-bcf3-4f6a-a38d-bc04fa708576/20270101-080139/stock-stocketablissement-csv.zip"
+        },
+        {
+          "format": "parquet",
+          "id": "a29c1297-1f92-4e2a-8f6b-8c902ce96c5f",
+          "modifie_le": "2027-01-01T08:03:53.930000+00:00",
+          "titre": "Sirene : Fichier StockEtablissement - 01 janvier 2027 (format parquet)",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/a29c1297-1f92-4e2a-8f6b-8c902ce96c5f/20270101-080320/stock-stocketablissement-parquet.parquet"
+        },
+        {
+          "format": "zip",
+          "id": "88fbb6b4-0320-443e-b739-b4376a012c32",
+          "modifie_le": "2027-01-01T08:01:59.901000+00:00",
+          "titre": "Sirene : Fichier StockEtablissementHistorique - 01 janvier 2027",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/88fbb6b4-0320-443e-b739-b4376a012c32/20270101-080135/stock-stocketablissementhistorique-csv.zip"
+        },
+        {
+          "format": "parquet",
+          "id": "2b3a0c79-f97b-46b8-ac02-8be6c1f01a8c",
+          "modifie_le": "2027-01-01T08:03:37.247000+00:00",
+          "titre": "Sirene : Fichier StockEtablissementHistorique - 01 janvier 2027 (format parquet)",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/2b3a0c79-f97b-46b8-ac02-8be6c1f01a8c/20270101-080320/stock-stocketablissementhistorique-parquet.parquet"
+        },
+        {
+          "format": "zip",
+          "id": "0835cd60-2c2a-497b-bc64-404de704ce89",
+          "modifie_le": "2027-01-01T08:01:09.747000+00:00",
+          "titre": "Sirene : Fichier StockUniteLegaleHistorique - 01 janvier 2027",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/0835cd60-2c2a-497b-bc64-404de704ce89/20270101-080051/stock-stockunitelegalehistorique-csv.zip"
+        },
+        {
+          "format": "parquet",
+          "id": "1b9290ed-d0bc-461f-ba31-0250a99cc140",
+          "modifie_le": "2027-01-01T08:02:47.019000+00:00",
+          "titre": "Sirene : Fichier StockUniteLegaleHistorique - 01 janvier 2027 (format parquet)",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/1b9290ed-d0bc-461f-ba31-0250a99cc140/20270101-080232/stock-stockunitelegalehistorique-parquet.parquet"
+        },
+        {
+          "format": "zip",
+          "id": "9c4d5d9c-4bbb-4b9c-837a-6155cb589e26",
+          "modifie_le": "2027-01-01T08:01:37.779000+00:00",
+          "titre": "Sirene : Fichier StockEtablissementLiensSuccession - 01 janvier 2027",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/9c4d5d9c-4bbb-4b9c-837a-6155cb589e26/20270101-080133/stock-stocketablissementlienssuccession-csv.zip"
+        },
+        {
+          "format": "parquet",
+          "id": "6ea8c0d2-a4b9-4ea2-ba63-7ec89c2dd4f4",
+          "modifie_le": "2027-01-01T08:03:16.966000+00:00",
+          "titre": "Sirene : Fichier StockEtablissementLiensSuccession - 01 janvier 2027 (format parquet)",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/6ea8c0d2-a4b9-4ea2-ba63-7ec89c2dd4f4/20270101-080312/stock-stocketablissementlienssuccession-parquet.parquet"
+        },
+        {
+          "format": "zip",
+          "id": "d8c31348-8630-4918-b6d1-5dd689b05f29",
+          "modifie_le": "2027-01-01T08:00:29.351000+00:00",
+          "titre": "Sirene : Fichier StockDoublons - 01 janvier 2027",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/d8c31348-8630-4918-b6d1-5dd689b05f29/20270101-080028/stock-stockdoublons-csv.zip"
+        },
+        {
+          "format": "parquet",
+          "id": "ec0a0d5f-5d52-4603-a712-b6821076abf0",
+          "modifie_le": "2027-01-01T08:02:40.355000+00:00",
+          "titre": "Sirene : Fichier StockDoublons - 01 janvier 2027 (format parquet)",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/ec0a0d5f-5d52-4603-a712-b6821076abf0/20270101-080238/stock-stockdoublons-parquet.parquet"
+        },
+        {
+          "format": "pdf",
+          "id": "269ca056-4132-4b7a-9b90-b1a65fb7d259",
+          "modifie_le": "2026-01-29T10:47:35.461000+00:00",
+          "titre": "Description-fichier-stockdoublons-311.pdf",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20260129-104735/stockdoublons-311-description-fichier-29-01-2026.pdf"
+        },
+        {
+          "format": "csv",
+          "id": "e01dfa84-51e7-41ae-9828-3823d4c887a5",
+          "modifie_le": "2024-06-06T11:11:04.606000+00:00",
+          "titre": "Liste-csv-des-variables-du-dessin-du-fichier-stockdoublons-311.csv",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20240606-111058/stockdoublons-311-dessin-de-fichier.csv"
+        },
+        {
+          "format": "pdf",
+          "id": "e089a8d3-61d6-464a-a241-9cc11bbca618",
+          "modifie_le": "2026-01-29T10:48:15.382000+00:00",
+          "titre": "description-fichier-stocketablissementhistorique-311.pdf",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20260129-104815/stocketablissementhistorique-311-description-fichier-29-01-2026.pdf"
+        },
+        {
+          "format": "pdf",
+          "id": "cd90dc24-72cf-4850-b04b-2bff3ba6f734",
+          "modifie_le": "2026-01-29T10:48:28.833000+00:00",
+          "titre": "description-fichier-stockunitelegalehistorique-311.pdf",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20260129-104828/stockunitelegalehistorique-311-description-fichier-29-01-2026.pdf"
+        },
+        {
+          "format": "pdf",
+          "id": "65946639-3150-4492-a988-944e2633531e",
+          "modifie_le": "2026-01-29T10:48:41.134000+00:00",
+          "titre": "description-fichier-stocketablissement-311.pdf",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20260129-104840/stocketablissement-311-description-fichier-29-01-2026.pdf"
+        },
+        {
+          "format": "pdf",
+          "id": "48e55481-82cf-4d90-9db0-49612e15c36c",
+          "modifie_le": "2026-01-29T10:49:28.485000+00:00",
+          "titre": "description-fichier-stockunitelegale-311.pdf",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20260129-104927/stockunitelegale-311-description-fichier-29-01-2026.pdf"
+        },
+        {
+          "format": "pdf",
+          "id": "c813daa5-a259-4a7f-b7dc-7f438a90f08e",
+          "modifie_le": "2026-01-29T10:49:40.417000+00:00",
+          "titre": "description-fichier-stocketablissementlienssuccession-311.pdf",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20260129-104940/stocketablissementlienssuccession-311-description-fichier-29-01-2026.pdf"
+        },
+        {
+          "format": "csv",
+          "id": "cda1eed1-b83b-49aa-8a2a-28d5b400e307",
+          "modifie_le": "2026-01-13T14:34:38.764000+00:00",
+          "titre": "liste-csv-des-variables-du-dessin-du-fichier-stockunitelegale-311.csv",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20260113-143438/stockunitelegale-311-dessin-de-fichier.csv"
+        },
+        {
+          "format": "csv",
+          "id": "68033408-e1c6-4e0d-8eb9-c74be82b3467",
+          "modifie_le": "2024-09-12T15:50:50.164000+00:00",
+          "titre": "liste-csv-des-variables-du-dessin-du-fichier-stockunitelegalehistorique-311.csv",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20240912-155042/stockunitelegalehistorique-311-dessin-de-fichier.csv"
+        },
+        {
+          "format": "csv",
+          "id": "d9f2cd00-4507-465f-be6c-e699f2fd8888",
+          "modifie_le": "2026-01-13T14:35:13.523000+00:00",
+          "titre": "liste-csv-des-variables-du-dessin-du-fichier-stocketablissement-311.csv",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20260113-143513/stocketablissement-311-dessin-de-fichier.csv"
+        },
+        {
+          "format": "csv",
+          "id": "5a4673d7-0b22-4a0c-b3f2-475e4017f32e",
+          "modifie_le": "2024-03-26T12:24:30.046000+00:00",
+          "titre": "liste-csv-des-variables-du-dessin-du-fichier-stocketablissementhistorique-311.csv",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20240326-122426/liste-csv-des-variables-du-dessin-du-fichier-stocketablissementhistorique-311.csv"
+        },
+        {
+          "format": "csv",
+          "id": "97d3125e-0c21-457f-8975-1b2045b47248",
+          "modifie_le": "2024-03-26T12:25:19.152000+00:00",
+          "titre": "liste-csv-des-variables-du-dessin-du-fichier-stocketablissementlienssuccession-311.csv",
+          "url": "https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20240326-122516/liste-csv-des-variables-du-dessin-du-fichier-stocketablissementlienssuccession-311.csv"
+        }
+      ],
+      "reutilisation_potentielle": true,
+      "source_deja_suivie": false,
+      "titre": "Base Sirene des entreprises et de leurs établissements (SIREN, SIRET)"
+    },
+    {
+      "contenu_original_copie": false,
       "donnees_actualisees_le": "2018-04-25T08:16:43+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "unknown",
@@ -21444,12 +21639,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-10-20T22:01:27.984000+00:00",
+      "donnees_actualisees_le": "2027-01-01T08:00:50.533000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "severalTimesADay",
       "id": "61556e1e9d6adb2df86eb0fc",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-10-20T22:01:27.984000+00:00",
+      "modifie_le": "2027-01-01T08:00:50.535000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/geodae-base-nationale-des-defibrillateurs",
       "producteur": "Atlasanté",
@@ -21460,16 +21655,16 @@
         {
           "format": "csv",
           "id": "edb6a9e1-2f16-4bbf-99e7-c3eb6b90794c",
-          "modifie_le": "2026-10-20T22:00:20.805000+00:00",
+          "modifie_le": "2027-01-01T08:00:13.826000+00:00",
           "titre": "geodae.csv",
-          "url": "https://static.data.gouv.fr/resources/geodae-base-nationale-des-defibrillateurs/20261020-220011/geodae.csv"
+          "url": "https://static.data.gouv.fr/resources/geodae-base-nationale-des-defibrillateurs/edb6a9e1-2f16-4bbf-99e7-c3eb6b90794c/20270101-080011/geodae.csv"
         },
         {
           "format": "json",
           "id": "86ea48a0-dd94-4a23-b71c-80d3041d7db2",
-          "modifie_le": "2026-10-20T22:01:27.984000+00:00",
+          "modifie_le": "2027-01-01T08:00:50.533000+00:00",
           "titre": "geodae.json",
-          "url": "https://static.data.gouv.fr/resources/geodae-base-nationale-des-defibrillateurs/20261020-220059/geodae.json"
+          "url": "https://static.data.gouv.fr/resources/geodae-base-nationale-des-defibrillateurs/86ea48a0-dd94-4a23-b71c-80d3041d7db2/20270101-080045/geodae.json"
         }
       ],
       "reutilisation_potentielle": true,
@@ -26816,12 +27011,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2027-01-01T09:34:03.707000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:48:04.522000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "monthly",
       "id": "64060c2ac773dcf3fabbe5d2",
       "licence_declaree": "notspecified",
-      "modifie_le": "2027-01-01T09:34:03.720000+00:00",
+      "modifie_le": "2027-01-01T09:48:04.537000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/public-charging-stations-for-electric-cars-from-several-cpos",
       "producteur": "Eco-Movement",
@@ -26832,9 +27027,9 @@
         {
           "format": "csv",
           "id": "b20d2793-db42-4d6d-a0b4-e94bf5ee4279",
-          "modifie_le": "2027-01-01T09:34:03.707000+00:00",
+          "modifie_le": "2027-01-01T09:48:04.522000+00:00",
           "titre": "irve-dynamique.csv",
-          "url": "https://static.data.gouv.fr/resources/public-charging-stations-for-electric-cars-from-several-cpos/b20d2793-db42-4d6d-a0b4-e94bf5ee4279/20270101-093403/irve-dynamique.csv"
+          "url": "https://static.data.gouv.fr/resources/public-charging-stations-for-electric-cars-from-several-cpos/b20d2793-db42-4d6d-a0b4-e94bf5ee4279/20270101-094804/irve-dynamique.csv"
         },
         {
           "format": "csv",
@@ -28573,12 +28768,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-21T04:34:42.203000+00:00",
+      "donnees_actualisees_le": "2026-12-25T07:26:46.115000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "continuous",
       "id": "648095a9ce7de8cc2409271a",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-21T05:13:19.511000+00:00",
+      "modifie_le": "2026-12-28T05:08:13.675000+00:00",
       "nombre_ressources_rapportees": 3,
       "page": "https://www.data.gouv.fr/datasets/nomenclature-de-reference-de-la-donnee-services-et-equipements-publics",
       "producteur": "Brest métropole",
@@ -28596,7 +28791,7 @@
         {
           "format": "wfs",
           "id": "0687f72b-eb16-4843-86c2-a2da9025cae8",
-          "modifie_le": "2026-05-25T04:09:12.084719+00:00",
+          "modifie_le": "2026-12-25T07:26:46.115415+00:00",
           "titre": "Accès WFS",
           "url": "https://geo.brest-metropole.fr/arcgis/services/public/GPB_EQU/MapServer/WFSServer?request=GetCapabilities&service=WFS"
         },
@@ -31640,6 +31835,201 @@
     },
     {
       "contenu_original_copie": false,
+      "donnees_actualisees_le": "2027-01-01T08:03:21+00:00",
+      "examen_licence_et_vie_privee_a_faire": true,
+      "frequence_declaree": "daily",
+      "id": "6569b27598256cc583c917a7",
+      "licence_declaree": "lov2",
+      "modifie_le": "2027-01-01T08:03:24.288000+00:00",
+      "nombre_ressources_rapportees": 84,
+      "page": "https://www.data.gouv.fr/datasets/donnees-changement-climatique-sim-quotidienne",
+      "producteur": "Météo-France",
+      "recherches": [
+        "actualisations recentes"
+      ],
+      "ressources": [
+        {
+          "format": "pdf",
+          "id": "c0df1077-79fb-4247-ac0b-b0b94e69d274",
+          "modifie_le": "2026-11-05T16:07:36.291000+00:00",
+          "titre": "CLIMATOLOGIE_Presentation_SPI_SSWI_20261105.pdf",
+          "url": "https://static.data.gouv.fr/resources/donnees-changement-climatique-sim-quotidienne/20261105-160056/donnees-climatologiques-presentation-spi-sswi-20261105.pdf"
+        },
+        {
+          "format": "csv.gz",
+          "id": "aa3dac55-39e3-4308-b0ed-e03eec59cc6b",
+          "modifie_le": "2027-01-01T08:03:21+00:00",
+          "titre": "QUOT_SIM2_latest",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_latest.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "563f154d-ede8-42af-a353-02161bf2165f",
+          "modifie_le": "2026-12-27T11:47:42+00:00",
+          "titre": "QUOT_SIM2_2026",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2026.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "cbbede6e-bc09-4fbd-81e7-51f297d1e4a8",
+          "modifie_le": "2026-12-27T11:43:18+00:00",
+          "titre": "QUOT_SIM2_2025",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2025.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "cbdcbb68-109d-40fd-822e-99fb589afbc0",
+          "modifie_le": "2026-12-27T11:38:47+00:00",
+          "titre": "QUOT_SIM2_2024",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2024.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "250fd7ec-34f7-4cfa-80a5-ce5a9406ac89",
+          "modifie_le": "2026-12-27T11:34:31+00:00",
+          "titre": "QUOT_SIM2_2023",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2023.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "b3683c22-37b8-4b96-a337-7b55c5568827",
+          "modifie_le": "2026-07-31T08:14:29+00:00",
+          "titre": "QUOT_SIM2_2022",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2022.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "6eedc294-d802-445c-993a-96f9f16e20d0",
+          "modifie_le": "2026-07-31T08:14:20+00:00",
+          "titre": "QUOT_SIM2_2021",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2021.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "1d6af590-bcc7-4131-9385-b524736ff3f2",
+          "modifie_le": "2026-07-31T08:14:11+00:00",
+          "titre": "QUOT_SIM2_2020",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2020.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "ed835ea7-ce74-488f-b9bc-6908f6f12300",
+          "modifie_le": "2026-07-31T08:14:03+00:00",
+          "titre": "QUOT_SIM2_2019",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2019.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "b871abfd-96e1-4a09-aac6-42606ab909e0",
+          "modifie_le": "2026-07-31T08:13:52+00:00",
+          "titre": "QUOT_SIM2_2018",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2018.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "030ac74a-98c7-4fe2-a8b5-fe45154eddeb",
+          "modifie_le": "2026-07-31T08:13:43+00:00",
+          "titre": "QUOT_SIM2_2017",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2017.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "dcc396a9-f2dd-49c2-ac77-98a3a8053da1",
+          "modifie_le": "2026-07-31T08:13:34+00:00",
+          "titre": "QUOT_SIM2_2016",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2016.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "2254f8ee-af11-49e1-8ba5-233db11a2bb4",
+          "modifie_le": "2026-07-31T08:13:25+00:00",
+          "titre": "QUOT_SIM2_2015",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2015.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "5f41c176-d7f4-4fc3-bece-505167086347",
+          "modifie_le": "2026-07-31T08:13:16+00:00",
+          "titre": "QUOT_SIM2_2014",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2014.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "a111de44-54b4-4281-9ace-7c5a5c17f41b",
+          "modifie_le": "2026-07-31T08:13:07+00:00",
+          "titre": "QUOT_SIM2_2013",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2013.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "a700892c-f6a8-40f8-b2d6-35abe14ca99c",
+          "modifie_le": "2026-07-31T08:12:58+00:00",
+          "titre": "QUOT_SIM2_2012",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2012.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "6e9d6114-ef90-4d4f-ae24-9cc7b2cc1c54",
+          "modifie_le": "2026-07-31T08:12:49+00:00",
+          "titre": "QUOT_SIM2_2011",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2011.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "717b0ac2-c6a4-47aa-84ef-22a3205794be",
+          "modifie_le": "2026-07-31T08:12:40+00:00",
+          "titre": "QUOT_SIM2_2010",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2010.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "2d2035a5-64b5-4c75-8c5a-a25cfbac22c7",
+          "modifie_le": "2026-07-31T08:12:29+00:00",
+          "titre": "QUOT_SIM2_2009",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2009.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "2afdd4a3-997d-462f-b697-d625428406e4",
+          "modifie_le": "2026-07-31T08:12:20+00:00",
+          "titre": "QUOT_SIM2_2008",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2008.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "fe4b2c2b-9026-4359-b328-1b806ea0edc2",
+          "modifie_le": "2026-07-31T08:12:10+00:00",
+          "titre": "QUOT_SIM2_2007",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2007.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "840cb6b0-7605-4cc6-8ecb-cbe85284a730",
+          "modifie_le": "2026-07-31T08:12:02+00:00",
+          "titre": "QUOT_SIM2_2006",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2006.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "2bf077ce-6a30-4da0-a59e-2f89b63f49cd",
+          "modifie_le": "2026-07-31T08:11:53+00:00",
+          "titre": "QUOT_SIM2_2005",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2005.csv.gz"
+        },
+        {
+          "format": "csv.gz",
+          "id": "27011e33-b0d5-4f66-968e-cb0acab8ef46",
+          "modifie_le": "2026-07-31T08:11:43+00:00",
+          "titre": "QUOT_SIM2_2004",
+          "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/QUOT_SIM2_2004.csv.gz"
+        }
+      ],
+      "reutilisation_potentielle": true,
+      "source_deja_suivie": false,
+      "titre": "Données changement climatique - SIM quotidienne"
+    },
+    {
+      "contenu_original_copie": false,
       "donnees_actualisees_le": "2027-01-01T09:15:01+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
@@ -33603,14 +33993,14 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-10-14T12:50:51+00:00",
+      "donnees_actualisees_le": "2027-01-01T08:22:42+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "continuous",
       "id": "65bd12d7bfd26e26804204cb",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-10-14T12:51:06.375000+00:00",
+      "modifie_le": "2027-01-01T08:22:47.983000+00:00",
       "nombre_ressources_rapportees": 102,
-      "page": "https://www.data.gouv.fr/datasets/paquets-arome-resolution-0-025deg",
+      "page": "https://www.data.gouv.fr/datasets/donnees-arome-resolution-0-025deg",
       "producteur": "Météo-France",
       "recherches": [
         "actualisations recentes"
@@ -33619,191 +34009,191 @@
         {
           "format": "grib2",
           "id": "169e582f-e2f4-4c2f-9e1f-f62d4d638d6b",
-          "modifie_le": "2025-02-17T09:07:02+00:00",
+          "modifie_le": "2026-10-19T21:00:09+00:00",
           "titre": "Champs CONSTANT EURW1S40",
           "url": "https://www.data.gouv.fr/fr/datasets/r/2ea15b4c-36e1-47ba-98d3-43c09c9aef65"
         },
         {
           "format": "grib2",
           "id": "6214fedd-7762-4e84-b126-47538e0080d0",
-          "modifie_le": "2026-10-14T12:29:26+00:00",
-          "titre": "arome__0025__HP1__00H06H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP1/arome__0025__HP1__00H06H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:16:28+00:00",
+          "titre": "arome__0025__HP1__00H06H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP1/arome__0025__HP1__00H06H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "976711c8-f0b0-4bee-897b-2405ec31c530",
-          "modifie_le": "2026-10-14T10:39:47+00:00",
-          "titre": "arome__0025__HP1__07H12H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP1/arome__0025__HP1__07H12H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:17:18+00:00",
+          "titre": "arome__0025__HP1__07H12H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP1/arome__0025__HP1__07H12H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "7c4246a4-fce1-4eef-9fee-ec733bae8cf7",
-          "modifie_le": "2026-10-14T10:45:59+00:00",
-          "titre": "arome__0025__HP1__13H18H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP1/arome__0025__HP1__13H18H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:25:55+00:00",
+          "titre": "arome__0025__HP1__13H18H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP1/arome__0025__HP1__13H18H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "82c8ab2b-7ae1-4440-ae35-f66108b65644",
-          "modifie_le": "2026-10-14T12:50:17+00:00",
-          "titre": "arome__0025__HP1__19H24H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP1/arome__0025__HP1__19H24H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:26:32+00:00",
+          "titre": "arome__0025__HP1__19H24H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP1/arome__0025__HP1__19H24H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "134f6556-0987-4cd1-ba68-b6306935a025",
-          "modifie_le": "2026-10-14T10:58:12+00:00",
-          "titre": "arome__0025__HP1__25H30H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP1/arome__0025__HP1__25H30H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:32:00+00:00",
+          "titre": "arome__0025__HP1__25H30H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP1/arome__0025__HP1__25H30H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "16b4ba6e-74a3-41e1-8455-a1d572ddaf10",
-          "modifie_le": "2026-10-14T11:05:41+00:00",
-          "titre": "arome__0025__HP1__31H36H__2026-10-14T06:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T06:00:00Z/arome/0025/HP1/arome__0025__HP1__31H36H__2026-10-14T06:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:39:18+00:00",
+          "titre": "arome__0025__HP1__31H36H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP1/arome__0025__HP1__31H36H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "2195b6d2-cc25-4f2b-8279-1f10604fc834",
-          "modifie_le": "2026-10-14T11:10:19+00:00",
-          "titre": "arome__0025__HP1__37H42H__2026-10-14T06:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T06:00:00Z/arome/0025/HP1/arome__0025__HP1__37H42H__2026-10-14T06:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:47:06+00:00",
+          "titre": "arome__0025__HP1__37H42H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP1/arome__0025__HP1__37H42H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "090f83c4-826e-48ae-954d-01420b7c6f53",
-          "modifie_le": "2026-10-14T11:15:18+00:00",
-          "titre": "arome__0025__HP1__43H48H__2026-10-14T06:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T06:00:00Z/arome/0025/HP1/arome__0025__HP1__43H48H__2026-10-14T06:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:53:19+00:00",
+          "titre": "arome__0025__HP1__43H48H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP1/arome__0025__HP1__43H48H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "27b90fb9-4cb4-4c9e-b76a-b31b60a583c4",
-          "modifie_le": "2026-10-14T11:17:54+00:00",
-          "titre": "arome__0025__HP1__49H51H__2026-10-14T06:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T06:00:00Z/arome/0025/HP1/arome__0025__HP1__49H51H__2026-10-14T06:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:53:34+00:00",
+          "titre": "arome__0025__HP1__49H51H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP1/arome__0025__HP1__49H51H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "e9901f9b-417a-4e7f-ba4a-857fb9ceda42",
-          "modifie_le": "2026-10-14T12:29:01+00:00",
-          "titre": "arome__0025__HP2__00H06H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP2/arome__0025__HP2__00H06H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:17:05+00:00",
+          "titre": "arome__0025__HP2__00H06H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP2/arome__0025__HP2__00H06H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "1e1a7642-5ea2-4c8f-a4d2-232574691041",
-          "modifie_le": "2026-10-14T12:29:24+00:00",
-          "titre": "arome__0025__HP2__07H12H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP2/arome__0025__HP2__07H12H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:17:39+00:00",
+          "titre": "arome__0025__HP2__07H12H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP2/arome__0025__HP2__07H12H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "966fbeca-54b5-47d3-b339-716c831a5353",
-          "modifie_le": "2026-10-14T12:41:58+00:00",
-          "titre": "arome__0025__HP2__13H18H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP2/arome__0025__HP2__13H18H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:26:25+00:00",
+          "titre": "arome__0025__HP2__13H18H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP2/arome__0025__HP2__13H18H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "0c45af4b-305b-4fa8-b1bb-aa1a0a25ca5c",
-          "modifie_le": "2026-10-14T11:12:40+00:00",
-          "titre": "arome__0025__HP2__19H24H__2026-10-14T06:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T06:00:00Z/arome/0025/HP2/arome__0025__HP2__19H24H__2026-10-14T06:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:27:31+00:00",
+          "titre": "arome__0025__HP2__19H24H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP2/arome__0025__HP2__19H24H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "f39f0815-3cd3-452e-b4f9-341fd8528091",
-          "modifie_le": "2026-10-14T11:16:07+00:00",
-          "titre": "arome__0025__HP2__25H30H__2026-10-14T06:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T06:00:00Z/arome/0025/HP2/arome__0025__HP2__25H30H__2026-10-14T06:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:33:30+00:00",
+          "titre": "arome__0025__HP2__25H30H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP2/arome__0025__HP2__25H30H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "97372448-ecf5-438f-af82-688311aa6f5b",
-          "modifie_le": "2026-10-14T11:19:16+00:00",
-          "titre": "arome__0025__HP2__31H36H__2026-10-14T06:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T06:00:00Z/arome/0025/HP2/arome__0025__HP2__31H36H__2026-10-14T06:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:39:51+00:00",
+          "titre": "arome__0025__HP2__31H36H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP2/arome__0025__HP2__31H36H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "279d1403-84db-4990-9092-db3ea9d011e5",
-          "modifie_le": "2026-10-14T11:21:23+00:00",
-          "titre": "arome__0025__HP2__37H42H__2026-10-14T06:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T06:00:00Z/arome/0025/HP2/arome__0025__HP2__37H42H__2026-10-14T06:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:47:46+00:00",
+          "titre": "arome__0025__HP2__37H42H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP2/arome__0025__HP2__37H42H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "72636c97-a721-4ce9-b439-09d834885dc8",
-          "modifie_le": "2026-10-14T11:22:55+00:00",
-          "titre": "arome__0025__HP2__43H48H__2026-10-14T06:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T06:00:00Z/arome/0025/HP2/arome__0025__HP2__43H48H__2026-10-14T06:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:54:06+00:00",
+          "titre": "arome__0025__HP2__43H48H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP2/arome__0025__HP2__43H48H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "0918dce2-9cf9-44f1-b336-3e348e08b34f",
-          "modifie_le": "2026-10-14T11:23:56+00:00",
-          "titre": "arome__0025__HP2__49H51H__2026-10-14T06:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T06:00:00Z/arome/0025/HP2/arome__0025__HP2__49H51H__2026-10-14T06:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:54:14+00:00",
+          "titre": "arome__0025__HP2__49H51H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP2/arome__0025__HP2__49H51H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "41b97bb6-4d90-4b21-96de-c3df5dad24a0",
-          "modifie_le": "2026-10-14T12:29:26+00:00",
-          "titre": "arome__0025__HP3__00H06H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP3/arome__0025__HP3__00H06H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:17:21+00:00",
+          "titre": "arome__0025__HP3__00H06H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP3/arome__0025__HP3__00H06H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "4a37af9e-4208-4229-a98d-6272be1243a5",
-          "modifie_le": "2026-10-14T12:29:27+00:00",
-          "titre": "arome__0025__HP3__07H12H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP3/arome__0025__HP3__07H12H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:17:23+00:00",
+          "titre": "arome__0025__HP3__07H12H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP3/arome__0025__HP3__07H12H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "14d5114e-f00b-494e-a4e6-11a736dfc256",
-          "modifie_le": "2026-10-14T11:18:01+00:00",
-          "titre": "arome__0025__HP3__13H18H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP3/arome__0025__HP3__13H18H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:27:37+00:00",
+          "titre": "arome__0025__HP3__13H18H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP3/arome__0025__HP3__13H18H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "c8bdbb71-655d-41c9-91b0-89d6d3d7bcf6",
-          "modifie_le": "2026-10-14T11:18:04+00:00",
-          "titre": "arome__0025__HP3__19H24H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP3/arome__0025__HP3__19H24H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:27:12+00:00",
+          "titre": "arome__0025__HP3__19H24H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP3/arome__0025__HP3__19H24H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "0d798459-af4b-4440-9506-b0e47b64c97b",
-          "modifie_le": "2026-10-14T12:50:51+00:00",
-          "titre": "arome__0025__HP3__25H30H__2026-10-14T09:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T09:00:00Z/arome/0025/HP3/arome__0025__HP3__25H30H__2026-10-14T09:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:32:03+00:00",
+          "titre": "arome__0025__HP3__25H30H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP3/arome__0025__HP3__25H30H__2027-01-01T03:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "8cb6fcb3-5b14-4aa3-b1cf-0c4d6deb800c",
-          "modifie_le": "2026-10-14T11:18:09+00:00",
-          "titre": "arome__0025__HP3__31H36H__2026-10-14T06:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-14T06:00:00Z/arome/0025/HP3/arome__0025__HP3__31H36H__2026-10-14T06:00:00Z.grib2"
+          "modifie_le": "2027-01-01T05:39:59+00:00",
+          "titre": "arome__0025__HP3__31H36H__2027-01-01T03:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T03:00:00Z/arome/0025/HP3/arome__0025__HP3__31H36H__2027-01-01T03:00:00Z.grib2"
         }
       ],
       "reutilisation_potentielle": true,
       "source_deja_suivie": false,
-      "titre": "Paquets Arome - Résolution 0,025°"
+      "titre": "Données Arome - Résolution 0,025°"
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T22:18:48+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:46:28+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "continuous",
       "id": "65bd13b2eb9e79ab309f6e63",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-20T22:18:55.888000+00:00",
+      "modifie_le": "2027-01-01T09:47:00.014000+00:00",
       "nombre_ressources_rapportees": 74,
       "page": "https://www.data.gouv.fr/datasets/donnees-modele-arpege-resolution-0-1deg",
       "producteur": "Météo-France",
@@ -33821,170 +34211,170 @@
         {
           "format": "grib2",
           "id": "f6381f71-5289-467e-b706-3e1db0438d39",
-          "modifie_le": "2026-12-20T21:52:56+00:00",
-          "titre": "arpege__01__HP1__000H012H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/HP1/arpege__01__HP1__000H012H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T09:46:51+00:00",
+          "titre": "arpege__01__HP1__000H012H__2027-01-01T06:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T06:00:00Z/arpege/01/HP1/arpege__01__HP1__000H012H__2027-01-01T06:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "a0b252b6-287c-4a79-accc-934f379c6ab2",
-          "modifie_le": "2026-12-20T21:53:17+00:00",
-          "titre": "arpege__01__HP1__013H024H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/HP1/arpege__01__HP1__013H024H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:16:42+00:00",
+          "titre": "arpege__01__HP1__013H024H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP1/arpege__01__HP1__013H024H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "fbac5676-cc69-4bd1-b4e0-ec5a3ff7d32f",
-          "modifie_le": "2026-12-20T21:59:26+00:00",
-          "titre": "arpege__01__HP1__025H036H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/HP1/arpege__01__HP1__025H036H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:19:04+00:00",
+          "titre": "arpege__01__HP1__025H036H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP1/arpege__01__HP1__025H036H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "cdd477e8-2990-4010-b7f7-b511b1706c52",
-          "modifie_le": "2026-12-20T22:06:19+00:00",
-          "titre": "arpege__01__HP1__037H048H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/HP1/arpege__01__HP1__037H048H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:21:42+00:00",
+          "titre": "arpege__01__HP1__037H048H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP1/arpege__01__HP1__037H048H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "07aba653-9e10-418e-9abc-d7951530af12",
-          "modifie_le": "2026-12-20T22:11:28+00:00",
-          "titre": "arpege__01__HP1__049H060H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/HP1/arpege__01__HP1__049H060H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:23:18+00:00",
+          "titre": "arpege__01__HP1__049H060H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP1/arpege__01__HP1__049H060H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "c3246182-938d-48db-90c2-a8784ce676a0",
-          "modifie_le": "2026-12-20T22:18:16+00:00",
-          "titre": "arpege__01__HP1__061H072H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/HP1/arpege__01__HP1__061H072H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:24:45+00:00",
+          "titre": "arpege__01__HP1__061H072H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP1/arpege__01__HP1__061H072H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "d70f11b4-449b-4704-aa43-21872b9b3950",
-          "modifie_le": "2026-12-20T22:18:48+00:00",
-          "titre": "arpege__01__HP1__073H084H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/HP1/arpege__01__HP1__073H084H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:38:51+00:00",
+          "titre": "arpege__01__HP1__073H084H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP1/arpege__01__HP1__073H084H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "d3a3e9ff-2cd7-4a17-b41e-c1c4d0e80467",
-          "modifie_le": "2026-12-20T15:16:53+00:00",
-          "titre": "arpege__01__HP1__085H096H__2026-12-20T12:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T12:00:00Z/arpege/01/HP1/arpege__01__HP1__085H096H__2026-12-20T12:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:40:03+00:00",
+          "titre": "arpege__01__HP1__085H096H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP1/arpege__01__HP1__085H096H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "23f915b0-1c99-4683-bd73-806d82128658",
-          "modifie_le": "2026-12-20T15:17:17+00:00",
-          "titre": "arpege__01__HP1__097H102H__2026-12-20T12:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T12:00:00Z/arpege/01/HP1/arpege__01__HP1__097H102H__2026-12-20T12:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:41:08+00:00",
+          "titre": "arpege__01__HP1__097H102H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP1/arpege__01__HP1__097H102H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "29713dfb-259a-4338-a63b-d4625ba4b4d2",
-          "modifie_le": "2026-12-20T21:53:12+00:00",
-          "titre": "arpege__01__HP2__000H012H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/HP2/arpege__01__HP2__000H012H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:14:28+00:00",
+          "titre": "arpege__01__HP2__000H012H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP2/arpege__01__HP2__000H012H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "336b1644-9441-4650-b0c9-a30d7884bed0",
-          "modifie_le": "2026-12-20T21:54:08+00:00",
-          "titre": "arpege__01__HP2__013H024H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/HP2/arpege__01__HP2__013H024H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:18:20+00:00",
+          "titre": "arpege__01__HP2__013H024H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP2/arpege__01__HP2__013H024H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "28b2ecdb-1214-40bb-b2a4-92407e252a9a",
-          "modifie_le": "2026-12-20T21:59:53+00:00",
-          "titre": "arpege__01__HP2__025H036H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/HP2/arpege__01__HP2__025H036H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:22:41+00:00",
+          "titre": "arpege__01__HP2__025H036H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP2/arpege__01__HP2__025H036H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "9884674f-fc82-44c9-8e16-64e4330e5404",
-          "modifie_le": "2026-12-20T22:07:14+00:00",
-          "titre": "arpege__01__HP2__037H048H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/HP2/arpege__01__HP2__037H048H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:26:28+00:00",
+          "titre": "arpege__01__HP2__037H048H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP2/arpege__01__HP2__037H048H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "f259dde4-6adb-4919-a480-5d728eaced92",
-          "modifie_le": "2026-12-20T22:12:59+00:00",
-          "titre": "arpege__01__HP2__049H060H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/HP2/arpege__01__HP2__049H060H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:27:29+00:00",
+          "titre": "arpege__01__HP2__049H060H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP2/arpege__01__HP2__049H060H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "1d58390d-40b3-4fbf-82dd-204a24a6e26d",
-          "modifie_le": "2026-12-20T15:03:18+00:00",
-          "titre": "arpege__01__HP2__061H072H__2026-12-20T12:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T12:00:00Z/arpege/01/HP2/arpege__01__HP2__061H072H__2026-12-20T12:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:28:27+00:00",
+          "titre": "arpege__01__HP2__061H072H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP2/arpege__01__HP2__061H072H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "f213c881-d4d2-44b9-973e-f56a6afff55b",
-          "modifie_le": "2026-12-20T15:08:25+00:00",
-          "titre": "arpege__01__HP2__073H084H__2026-12-20T12:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T12:00:00Z/arpege/01/HP2/arpege__01__HP2__073H084H__2026-12-20T12:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:29:28+00:00",
+          "titre": "arpege__01__HP2__073H084H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP2/arpege__01__HP2__073H084H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "8b7247d3-d2d8-4dc3-acc2-dc03537e99b5",
-          "modifie_le": "2026-12-20T15:16:52+00:00",
-          "titre": "arpege__01__HP2__085H096H__2026-12-20T12:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T12:00:00Z/arpege/01/HP2/arpege__01__HP2__085H096H__2026-12-20T12:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:38:29+00:00",
+          "titre": "arpege__01__HP2__085H096H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP2/arpege__01__HP2__085H096H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "50e09840-5b56-495d-8b2c-94f81309d159",
-          "modifie_le": "2026-12-20T15:17:18+00:00",
-          "titre": "arpege__01__HP2__097H102H__2026-12-20T12:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T12:00:00Z/arpege/01/HP2/arpege__01__HP2__097H102H__2026-12-20T12:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:38:36+00:00",
+          "titre": "arpege__01__HP2__097H102H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/HP2/arpege__01__HP2__097H102H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "66492657-b3fd-43e0-9aa3-0e4a6230b64e",
-          "modifie_le": "2026-12-20T21:49:04+00:00",
-          "titre": "arpege__01__IP1__000H012H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/IP1/arpege__01__IP1__000H012H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T09:46:00+00:00",
+          "titre": "arpege__01__IP1__000H012H__2027-01-01T06:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T06:00:00Z/arpege/01/IP1/arpege__01__IP1__000H012H__2027-01-01T06:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "a82120ca-2957-43a8-bcaf-2c8a7e7904fc",
-          "modifie_le": "2026-12-20T21:55:08+00:00",
-          "titre": "arpege__01__IP1__013H024H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/IP1/arpege__01__IP1__013H024H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:02:04+00:00",
+          "titre": "arpege__01__IP1__013H024H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/IP1/arpege__01__IP1__013H024H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "00d2ec7e-2929-4c37-9328-6b82256ac589",
-          "modifie_le": "2026-12-20T21:58:17+00:00",
-          "titre": "arpege__01__IP1__025H036H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/IP1/arpege__01__IP1__025H036H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:28:35+00:00",
+          "titre": "arpege__01__IP1__025H036H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/IP1/arpege__01__IP1__025H036H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "4a015083-f835-48a0-908c-639479ae00ff",
-          "modifie_le": "2026-12-20T22:04:13+00:00",
-          "titre": "arpege__01__IP1__037H048H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/IP1/arpege__01__IP1__037H048H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:30:32+00:00",
+          "titre": "arpege__01__IP1__037H048H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/IP1/arpege__01__IP1__037H048H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "cc782f68-390d-45f0-a086-516df6160f9b",
-          "modifie_le": "2026-12-20T22:09:57+00:00",
-          "titre": "arpege__01__IP1__049H060H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/IP1/arpege__01__IP1__049H060H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:31:20+00:00",
+          "titre": "arpege__01__IP1__049H060H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/IP1/arpege__01__IP1__049H060H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "ddb7a1f3-7ea6-41f0-a5fe-b1b1de6a785d",
-          "modifie_le": "2026-12-20T22:16:14+00:00",
-          "titre": "arpege__01__IP1__061H072H__2026-12-20T18:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-12-20T18:00:00Z/arpege/01/IP1/arpege__01__IP1__061H072H__2026-12-20T18:00:00Z.grib2"
+          "modifie_le": "2027-01-01T03:32:03+00:00",
+          "titre": "arpege__01__IP1__061H072H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/arpege/01/IP1/arpege__01__IP1__061H072H__2027-01-01T00:00:00Z.grib2"
         }
       ],
       "reutilisation_potentielle": true,
@@ -35635,6 +36025,201 @@
     },
     {
       "contenu_original_copie": false,
+      "donnees_actualisees_le": "2027-01-01T08:15:07.267000+00:00",
+      "examen_licence_et_vie_privee_a_faire": true,
+      "frequence_declaree": "daily",
+      "id": "65cf3c55ec910b5a8e2fc084",
+      "licence_declaree": "lov2",
+      "modifie_le": "2027-01-01T08:15:07.441000+00:00",
+      "nombre_ressources_rapportees": 5893,
+      "page": "https://www.data.gouv.fr/datasets/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024",
+      "producteur": "Ministères économiques et financiers",
+      "recherches": [
+        "actualisations recentes"
+      ],
+      "ressources": [
+        {
+          "format": "xml",
+          "id": "628229ab-6a31-4339-a63e-a6e0991dec84",
+          "modifie_le": "2027-01-01T08:15:07.267000+00:00",
+          "titre": "decp-13000495500139-2027-01-04-01.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/628229ab-6a31-4339-a63e-a6e0991dec84/20270101-081506/decp-13000495500139-2027-01-04-01.xml"
+        },
+        {
+          "format": "xml",
+          "id": "6e2f8de5-2fdf-4df1-8375-1d41673e1f8c",
+          "modifie_le": "2027-01-01T08:15:04.340000+00:00",
+          "titre": "decp-13000495500139-2027-01-04-02.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/6e2f8de5-2fdf-4df1-8375-1d41673e1f8c/20270101-081504/decp-13000495500139-2027-01-04-02.xml"
+        },
+        {
+          "format": "xml",
+          "id": "3e173b03-ac2f-45ad-bb1a-1701d165a7df",
+          "modifie_le": "2027-01-01T08:15:01.702000+00:00",
+          "titre": "decp-13000495500139-2027-01-04-03.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/3e173b03-ac2f-45ad-bb1a-1701d165a7df/20270101-081501/decp-13000495500139-2027-01-04-03.xml"
+        },
+        {
+          "format": "xml",
+          "id": "698d9e39-6049-49d5-b2ba-43810da82399",
+          "modifie_le": "2027-01-01T08:14:59.019000+00:00",
+          "titre": "decp-13000495500139-2027-01-04-04.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/698d9e39-6049-49d5-b2ba-43810da82399/20270101-081458/decp-13000495500139-2027-01-04-04.xml"
+        },
+        {
+          "format": "xml",
+          "id": "52941291-2b5d-421b-8e19-22aa50af6117",
+          "modifie_le": "2027-01-01T08:14:56.038000+00:00",
+          "titre": "decp-13000495500139-2027-01-04-05.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/52941291-2b5d-421b-8e19-22aa50af6117/20270101-081455/decp-13000495500139-2027-01-04-05.xml"
+        },
+        {
+          "format": "xml",
+          "id": "1b6322a4-6cf9-457f-a57a-0d7a058e9da5",
+          "modifie_le": "2027-01-01T08:14:53.430000+00:00",
+          "titre": "decp-13000495500139-2027-01-04-06.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/1b6322a4-6cf9-457f-a57a-0d7a058e9da5/20270101-081453/decp-13000495500139-2027-01-04-06.xml"
+        },
+        {
+          "format": "xml",
+          "id": "99ae3b05-5689-4ebb-a8c8-b93878b945fa",
+          "modifie_le": "2027-01-01T08:14:50.888000+00:00",
+          "titre": "decp-13000495500139-2027-01-04-07.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/99ae3b05-5689-4ebb-a8c8-b93878b945fa/20270101-081450/decp-13000495500139-2027-01-04-07.xml"
+        },
+        {
+          "format": "xml",
+          "id": "e5e27120-645a-4a39-8cff-3ba77ffcad83",
+          "modifie_le": "2027-01-01T08:14:48.696000+00:00",
+          "titre": "decp-13000495500139-2027-01-04-08.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/e5e27120-645a-4a39-8cff-3ba77ffcad83/20270101-081448/decp-13000495500139-2027-01-04-08.xml"
+        },
+        {
+          "format": "xml",
+          "id": "d95f3831-c416-4dfb-85ec-3ba5c4edb6ff",
+          "modifie_le": "2027-01-01T08:14:46.026000+00:00",
+          "titre": "decp-13000495500139-2027-01-04-09.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/d95f3831-c416-4dfb-85ec-3ba5c4edb6ff/20270101-081445/decp-13000495500139-2027-01-04-09.xml"
+        },
+        {
+          "format": "xml",
+          "id": "55232715-445c-410f-89b3-ca7a2b6dd457",
+          "modifie_le": "2027-01-01T08:14:43.352000+00:00",
+          "titre": "decp-13000495500139-2027-01-04-10.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/55232715-445c-410f-89b3-ca7a2b6dd457/20270101-081443/decp-13000495500139-2027-01-04-10.xml"
+        },
+        {
+          "format": "xml",
+          "id": "6113aa40-f355-43b1-a616-0d2accbe36ad",
+          "modifie_le": "2026-12-31T04:13:16.950000+00:00",
+          "titre": "decp-13000495500139-2026-12-31-01.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/6113aa40-f355-43b1-a616-0d2accbe36ad/20261231-041315/decp-13000495500139-2026-12-31-01.xml"
+        },
+        {
+          "format": "xml",
+          "id": "cdcce373-0885-4ca8-ada4-f86865094b4a",
+          "modifie_le": "2026-12-31T04:13:13.395000+00:00",
+          "titre": "decp-13000495500139-2026-12-31-02.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/cdcce373-0885-4ca8-ada4-f86865094b4a/20261231-041312/decp-13000495500139-2026-12-31-02.xml"
+        },
+        {
+          "format": "xml",
+          "id": "82d2526b-19d5-4506-b7a4-f27dce728f1d",
+          "modifie_le": "2026-12-31T04:13:10.042000+00:00",
+          "titre": "decp-13000495500139-2026-12-31-03.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/82d2526b-19d5-4506-b7a4-f27dce728f1d/20261231-041309/decp-13000495500139-2026-12-31-03.xml"
+        },
+        {
+          "format": "xml",
+          "id": "01826206-875a-4490-8c4c-2ccdaf055b34",
+          "modifie_le": "2026-12-31T04:13:06.969000+00:00",
+          "titre": "decp-13000495500139-2026-12-31-04.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/01826206-875a-4490-8c4c-2ccdaf055b34/20261231-041306/decp-13000495500139-2026-12-31-04.xml"
+        },
+        {
+          "format": "xml",
+          "id": "e5882c9a-472b-4de9-b630-d541b3671db7",
+          "modifie_le": "2026-12-31T04:13:03.956000+00:00",
+          "titre": "decp-13000495500139-2026-12-31-05.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/e5882c9a-472b-4de9-b630-d541b3671db7/20261231-041303/decp-13000495500139-2026-12-31-05.xml"
+        },
+        {
+          "format": "xml",
+          "id": "67896170-add1-407b-81bc-ded4b40a0f01",
+          "modifie_le": "2026-12-31T04:13:00.484000+00:00",
+          "titre": "decp-13000495500139-2026-12-31-06.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/67896170-add1-407b-81bc-ded4b40a0f01/20261231-041259/decp-13000495500139-2026-12-31-06.xml"
+        },
+        {
+          "format": "xml",
+          "id": "21b8545f-55e7-48b4-a979-a8b5a2380c1d",
+          "modifie_le": "2026-12-31T04:12:58.009000+00:00",
+          "titre": "decp-13000495500139-2026-12-31-07.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/21b8545f-55e7-48b4-a979-a8b5a2380c1d/20261231-041257/decp-13000495500139-2026-12-31-07.xml"
+        },
+        {
+          "format": "xml",
+          "id": "73fad87d-d5a6-487b-8cc1-5a81b07333c5",
+          "modifie_le": "2026-12-31T04:12:55.028000+00:00",
+          "titre": "decp-13000495500139-2026-12-31-08.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/73fad87d-d5a6-487b-8cc1-5a81b07333c5/20261231-041254/decp-13000495500139-2026-12-31-08.xml"
+        },
+        {
+          "format": "xml",
+          "id": "57e62e97-ea15-43d7-805f-626ccec968b8",
+          "modifie_le": "2026-12-31T04:12:52.630000+00:00",
+          "titre": "decp-13000495500139-2026-12-31-09.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/57e62e97-ea15-43d7-805f-626ccec968b8/20261231-041250/decp-13000495500139-2026-12-31-09.xml"
+        },
+        {
+          "format": "xml",
+          "id": "bcf17758-45ce-4925-89cd-a23e4c007b7b",
+          "modifie_le": "2026-12-31T04:12:48.246000+00:00",
+          "titre": "decp-13000495500139-2026-12-31-10.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/bcf17758-45ce-4925-89cd-a23e4c007b7b/20261231-041247/decp-13000495500139-2026-12-31-10.xml"
+        },
+        {
+          "format": "xml",
+          "id": "285b603b-d5df-4d74-97b5-073262feb7d1",
+          "modifie_le": "2026-12-30T04:12:57.459000+00:00",
+          "titre": "decp-13000495500139-2026-12-30-01.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/285b603b-d5df-4d74-97b5-073262feb7d1/20261230-041256/decp-13000495500139-2026-12-30-01.xml"
+        },
+        {
+          "format": "xml",
+          "id": "3cf4ba3d-c8e5-4712-9ce5-f231e6d83e78",
+          "modifie_le": "2026-12-30T04:12:54.545000+00:00",
+          "titre": "decp-13000495500139-2026-12-30-02.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/3cf4ba3d-c8e5-4712-9ce5-f231e6d83e78/20261230-041253/decp-13000495500139-2026-12-30-02.xml"
+        },
+        {
+          "format": "xml",
+          "id": "33a0a5e6-2ac8-463c-b5ac-6e1a54a737ea",
+          "modifie_le": "2026-12-30T04:12:50.890000+00:00",
+          "titre": "decp-13000495500139-2026-12-30-03.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/33a0a5e6-2ac8-463c-b5ac-6e1a54a737ea/20261230-041250/decp-13000495500139-2026-12-30-03.xml"
+        },
+        {
+          "format": "xml",
+          "id": "0d15f36b-5a5c-4aeb-a78e-e31e9d0c4862",
+          "modifie_le": "2026-12-30T04:12:48.206000+00:00",
+          "titre": "decp-13000495500139-2026-12-30-04.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/0d15f36b-5a5c-4aeb-a78e-e31e9d0c4862/20261230-041247/decp-13000495500139-2026-12-30-04.xml"
+        },
+        {
+          "format": "xml",
+          "id": "43d8d09d-5cf5-4c93-8f41-d51b32141c4c",
+          "modifie_le": "2026-12-30T04:12:45.558000+00:00",
+          "titre": "decp-13000495500139-2026-12-30-05.xml",
+          "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-transmises-via-le-pes-marche-depuis-2024/43d8d09d-5cf5-4c93-8f41-d51b32141c4c/20261230-041245/decp-13000495500139-2026-12-30-05.xml"
+        }
+      ],
+      "reutilisation_potentielle": true,
+      "source_deja_suivie": false,
+      "titre": "Données essentielles de la commande publique transmises via le PES Marché depuis 2024"
+    },
+    {
+      "contenu_original_copie": false,
       "donnees_actualisees_le": "2026-10-16T05:49:35.781000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
@@ -35757,12 +36342,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2027-01-01T09:30:00.269000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:45:01.177000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "hourly",
       "id": "65e092e4009f18f050b14216",
       "licence_declaree": "notspecified",
-      "modifie_le": "2027-01-01T09:30:00.271000+00:00",
+      "modifie_le": "2027-01-01T09:45:01.179000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/bornes-de-recharge-pour-vehicules-electriques-wattzhub-1",
       "producteur": "WattzHub",
@@ -35773,9 +36358,9 @@
         {
           "format": "csv",
           "id": "1f59da06-130f-4f04-bbfc-9339c13990b1",
-          "modifie_le": "2027-01-01T09:30:00.269000+00:00",
-          "titre": "consolidation-wattzhub-schema-irve-dynamic-20270101-093000.csv",
-          "url": "https://static.data.gouv.fr/resources/bornes-de-recharge-pour-vehicules-electriques-wattzhub-1/1f59da06-130f-4f04-bbfc-9339c13990b1/20270101-093000/consolidation-wattzhub-schema-irve-dynamic-20270101-093000.csv"
+          "modifie_le": "2027-01-01T09:45:01.177000+00:00",
+          "titre": "consolidation-wattzhub-schema-irve-dynamic-20270101-094500.csv",
+          "url": "https://static.data.gouv.fr/resources/bornes-de-recharge-pour-vehicules-electriques-wattzhub-1/1f59da06-130f-4f04-bbfc-9339c13990b1/20270101-094501/consolidation-wattzhub-schema-irve-dynamic-20270101-094500.csv"
         },
         {
           "format": "csv",
@@ -41360,12 +41945,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-10-20T22:00:44.913000+00:00",
+      "donnees_actualisees_le": "2027-01-01T08:02:19.879000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "punctual",
       "id": "66d02b7174375550d7b10f3f",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-10-20T22:00:45.010000+00:00",
+      "modifie_le": "2027-01-01T08:02:19.996000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/donnees-pnt-retention-14-jours",
       "producteur": "Météo-France",
@@ -41376,14 +41961,14 @@
         {
           "format": "json",
           "id": "ab77c9d0-3db4-4c2f-ae56-5a52ae824eeb",
-          "modifie_le": "2026-10-20T22:00:44.913000+00:00",
+          "modifie_le": "2027-01-01T08:02:19.879000+00:00",
           "titre": "Arborescence des dossiers sur le dépôt",
-          "url": "https://static.data.gouv.fr/resources/donnees-pnt-retention-14-jours/20261020-220042/pnt-tree.json"
+          "url": "https://static.data.gouv.fr/resources/donnees-pnt-retention-14-jours/ab77c9d0-3db4-4c2f-ae56-5a52ae824eeb/20270101-080217/pnt-tree.json"
         },
         {
           "format": "url",
           "id": "96d719d8-f69f-42c0-b00b-574da4ff6d5b",
-          "modifie_le": "2026-10-20T17:38:19.654757+00:00",
+          "modifie_le": "2026-12-31T17:43:40.577291+00:00",
           "titre": "Dépôt des archives PNT",
           "url": "https://files.data.gouv.fr/meteofrance-pnt/pnt/"
         }
@@ -50192,12 +50777,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-12-20T22:16:36+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:46:54+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "severalTimesADay",
       "id": "67ac5e277e258045630bf687",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-12-20T22:16:59.453000+00:00",
+      "modifie_le": "2027-01-01T09:48:03.619000+00:00",
       "nombre_ressources_rapportees": 103,
       "page": "https://www.data.gouv.fr/datasets/pe-arpege-eurat01",
       "producteur": "Météo-France",
@@ -50208,177 +50793,177 @@
         {
           "format": "grib",
           "id": "cb88a680-fb85-4bdf-9657-e5974223c4ca",
-          "modifie_le": "2026-12-20T21:47:29+00:00",
-          "titre": "pearp_eurat01_202612201800_00:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_00:00.grib"
+          "modifie_le": "2027-01-01T09:47:24+00:00",
+          "titre": "pearp_eurat01_202701010600_00:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010600/arpege_eurat01_202701010600_00:00.grib"
         },
         {
           "format": "grib",
           "id": "a3ae7bd7-f818-4fde-b90a-2c3453648bb8",
-          "modifie_le": "2026-12-20T21:46:30+00:00",
-          "titre": "pearp_eurat01_202612201800_01:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_01:00.grib"
+          "modifie_le": "2027-01-01T09:46:19+00:00",
+          "titre": "pearp_eurat01_202701010600_01:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010600/arpege_eurat01_202701010600_01:00.grib"
         },
         {
           "format": "grib",
           "id": "94aedd7b-2ab5-452d-914b-34413a9643d7",
-          "modifie_le": "2026-12-20T21:49:49+00:00",
-          "titre": "pearp_eurat01_202612201800_02:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_02:00.grib"
+          "modifie_le": "2027-01-01T09:46:54+00:00",
+          "titre": "pearp_eurat01_202701010600_02:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010600/arpege_eurat01_202701010600_02:00.grib"
         },
         {
           "format": "grib",
           "id": "1e7e014c-24cb-40c4-ad63-b7a913055be7",
-          "modifie_le": "2026-12-20T21:51:09+00:00",
-          "titre": "pearp_eurat01_202612201800_03:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_03:00.grib"
+          "modifie_le": "2027-01-01T03:01:34+00:00",
+          "titre": "pearp_eurat01_202701010000_03:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_03:00.grib"
         },
         {
           "format": "grib",
           "id": "98d62ddf-4e07-47c6-aaaf-bf253e2160d6",
-          "modifie_le": "2026-12-20T21:52:38+00:00",
-          "titre": "pearp_eurat01_202612201800_04:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_04:00.grib"
+          "modifie_le": "2027-01-01T03:04:16+00:00",
+          "titre": "pearp_eurat01_202701010000_04:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_04:00.grib"
         },
         {
           "format": "grib",
           "id": "ff63c84a-f9fc-448d-9735-696a0369dd96",
-          "modifie_le": "2026-12-20T21:53:33+00:00",
-          "titre": "pearp_eurat01_202612201800_05:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_05:00.grib"
+          "modifie_le": "2027-01-01T03:04:57+00:00",
+          "titre": "pearp_eurat01_202701010000_05:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_05:00.grib"
         },
         {
           "format": "grib",
           "id": "c87d55c4-32c5-4d99-a9e8-02e856036e96",
-          "modifie_le": "2026-12-20T21:57:21+00:00",
-          "titre": "pearp_eurat01_202612201800_06:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_06:00.grib"
+          "modifie_le": "2027-01-01T03:07:20+00:00",
+          "titre": "pearp_eurat01_202701010000_06:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_06:00.grib"
         },
         {
           "format": "grib",
           "id": "f4c88860-9517-4828-b064-3efa5c4cc980",
-          "modifie_le": "2026-12-20T21:55:16+00:00",
-          "titre": "pearp_eurat01_202612201800_07:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_07:00.grib"
+          "modifie_le": "2027-01-01T03:10:24+00:00",
+          "titre": "pearp_eurat01_202701010000_07:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_07:00.grib"
         },
         {
           "format": "grib",
           "id": "16495b56-fc9e-4190-9f20-9463c761263e",
-          "modifie_le": "2026-12-20T21:58:26+00:00",
-          "titre": "pearp_eurat01_202612201800_08:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_08:00.grib"
+          "modifie_le": "2027-01-01T03:11:00+00:00",
+          "titre": "pearp_eurat01_202701010000_08:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_08:00.grib"
         },
         {
           "format": "grib",
           "id": "38a4ea09-ee43-4d5c-adf5-bc9a8727a8fb",
-          "modifie_le": "2026-12-20T22:01:43+00:00",
-          "titre": "pearp_eurat01_202612201800_09:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_09:00.grib"
+          "modifie_le": "2027-01-01T03:13:27+00:00",
+          "titre": "pearp_eurat01_202701010000_09:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_09:00.grib"
         },
         {
           "format": "grib",
           "id": "f79d9cb7-06ba-42fd-95ec-332a8cf9de28",
-          "modifie_le": "2026-12-20T22:02:41+00:00",
-          "titre": "pearp_eurat01_202612201800_10:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_10:00.grib"
+          "modifie_le": "2027-01-01T03:14:01+00:00",
+          "titre": "pearp_eurat01_202701010000_10:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_10:00.grib"
         },
         {
           "format": "grib",
           "id": "293d50f9-9634-4db4-a216-94e0d43bba8c",
-          "modifie_le": "2026-12-20T22:04:34+00:00",
-          "titre": "pearp_eurat01_202612201800_11:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_11:00.grib"
+          "modifie_le": "2027-01-01T03:16:19+00:00",
+          "titre": "pearp_eurat01_202701010000_11:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_11:00.grib"
         },
         {
           "format": "grib",
           "id": "1ee218c9-ef04-445b-9d31-f95f12bb1617",
-          "modifie_le": "2026-12-20T22:07:43+00:00",
-          "titre": "pearp_eurat01_202612201800_12:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_12:00.grib"
+          "modifie_le": "2027-01-01T03:16:56+00:00",
+          "titre": "pearp_eurat01_202701010000_12:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_12:00.grib"
         },
         {
           "format": "grib",
           "id": "049e43a5-5be3-429d-a708-15af209ebffb",
-          "modifie_le": "2026-12-20T22:08:39+00:00",
-          "titre": "pearp_eurat01_202612201800_13:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_13:00.grib"
+          "modifie_le": "2027-01-01T03:19:13+00:00",
+          "titre": "pearp_eurat01_202701010000_13:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_13:00.grib"
         },
         {
           "format": "grib",
           "id": "50b62fad-7620-4f74-901e-2e07e99aa970",
-          "modifie_le": "2026-12-20T22:11:58+00:00",
-          "titre": "pearp_eurat01_202612201800_14:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_14:00.grib"
+          "modifie_le": "2027-01-01T03:22:18+00:00",
+          "titre": "pearp_eurat01_202701010000_14:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_14:00.grib"
         },
         {
           "format": "grib",
           "id": "167f294a-d6ac-49e5-b4d0-b9ad9a5ec54a",
-          "modifie_le": "2026-12-20T22:10:55+00:00",
-          "titre": "pearp_eurat01_202612201800_15:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_15:00.grib"
+          "modifie_le": "2027-01-01T03:25:58+00:00",
+          "titre": "pearp_eurat01_202701010000_15:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_15:00.grib"
         },
         {
           "format": "grib",
           "id": "be552b02-c071-4b23-861f-e5a793f4b63a",
-          "modifie_le": "2026-12-20T22:14:21+00:00",
-          "titre": "pearp_eurat01_202612201800_16:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_16:00.grib"
+          "modifie_le": "2027-01-01T03:25:18+00:00",
+          "titre": "pearp_eurat01_202701010000_16:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_16:00.grib"
         },
         {
           "format": "grib",
           "id": "b3880f61-92bf-4f79-99c6-d55ce91e3925",
-          "modifie_le": "2026-12-20T22:15:23+00:00",
-          "titre": "pearp_eurat01_202612201800_17:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_17:00.grib"
+          "modifie_le": "2027-01-01T03:28:19+00:00",
+          "titre": "pearp_eurat01_202701010000_17:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_17:00.grib"
         },
         {
           "format": "grib",
           "id": "3cff8b29-e975-4761-a970-d1ab6b058ede",
-          "modifie_le": "2026-12-20T22:16:36+00:00",
-          "titre": "pearp_eurat01_202612201800_18:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201800/arpege_eurat01_202612201800_18:00.grib"
+          "modifie_le": "2027-01-01T03:31:34+00:00",
+          "titre": "pearp_eurat01_202701010000_18:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_18:00.grib"
         },
         {
           "format": "grib",
           "id": "02ca4a4d-69f3-4708-9a0d-be3530457769",
-          "modifie_le": "2026-12-20T15:13:23+00:00",
-          "titre": "pearp_eurat01_202612201200_19:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201200/arpege_eurat01_202612201200_19:00.grib"
+          "modifie_le": "2027-01-01T03:32:28+00:00",
+          "titre": "pearp_eurat01_202701010000_19:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_19:00.grib"
         },
         {
           "format": "grib",
           "id": "f96809a9-61c4-4235-a8b7-1ebf1588d231",
-          "modifie_le": "2026-12-20T15:16:05+00:00",
-          "titre": "pearp_eurat01_202612201200_20:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201200/arpege_eurat01_202612201200_20:00.grib"
+          "modifie_le": "2027-01-01T03:34:11+00:00",
+          "titre": "pearp_eurat01_202701010000_20:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_20:00.grib"
         },
         {
           "format": "grib",
           "id": "d57aae68-b460-442a-8c1b-052aeebf3353",
-          "modifie_le": "2026-12-20T15:19:16+00:00",
-          "titre": "pearp_eurat01_202612201200_21:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201200/arpege_eurat01_202612201200_21:00.grib"
+          "modifie_le": "2027-01-01T03:38:01+00:00",
+          "titre": "pearp_eurat01_202701010000_21:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_21:00.grib"
         },
         {
           "format": "grib",
           "id": "71f9bc75-c5e6-4479-961e-0b57d3791e77",
-          "modifie_le": "2026-12-20T15:22:26+00:00",
-          "titre": "pearp_eurat01_202612201200_22:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201200/arpege_eurat01_202612201200_22:00.grib"
+          "modifie_le": "2027-01-01T03:37:02+00:00",
+          "titre": "pearp_eurat01_202701010000_22:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_22:00.grib"
         },
         {
           "format": "grib",
           "id": "e99650b4-9e44-4824-951c-3791f7139507",
-          "modifie_le": "2026-12-20T15:23:20+00:00",
-          "titre": "pearp_eurat01_202612201200_23:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201200/arpege_eurat01_202612201200_23:00.grib"
+          "modifie_le": "2027-01-01T03:38:38+00:00",
+          "titre": "pearp_eurat01_202701010000_23:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_23:00.grib"
         },
         {
           "format": "grib",
           "id": "001b0674-ebe5-4acc-9a44-8b712198baa1",
-          "modifie_le": "2026-12-20T15:25:52+00:00",
-          "titre": "pearp_eurat01_202612201200_24:00.grib",
-          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202612201200/arpege_eurat01_202612201200_24:00.grib"
+          "modifie_le": "2027-01-01T03:40:49+00:00",
+          "titre": "pearp_eurat01_202701010000_24:00.grib",
+          "url": "https://meteofrance-pe.s3.rbx.io.cloud.ovh.net/prod/data/arpege/eurat01/202701010000/arpege_eurat01_202701010000_24:00.grib"
         }
       ],
       "reutilisation_potentielle": true,
@@ -65749,12 +66334,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-10-12T20:17:33.517000+00:00",
+      "donnees_actualisees_le": "2027-01-01T08:06:40.178000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "68b0a2a1117b75b1b09edc6b",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-10-12T20:17:33.517000+00:00",
+      "modifie_le": "2027-01-01T08:06:40.182000+00:00",
       "nombre_ressources_rapportees": 5,
       "page": "https://www.data.gouv.fr/datasets/deploiement-des-services-de-lincubateur-des-territoires",
       "producteur": "Agence nationale de la cohésion des territoires",
@@ -65765,37 +66350,37 @@
         {
           "format": "csv.gz",
           "id": "ffc74be0-fb88-40cf-9048-f53e955eac28",
-          "modifie_le": "2026-10-12T20:17:11.293000+00:00",
+          "modifie_le": "2027-01-01T08:06:10.210000+00:00",
           "titre": "adherents-quotidien.csv.gz",
-          "url": "https://static.data.gouv.fr/resources/deploiement-des-services-de-lincubateur-des-territoires/20261012-201709/adherents-quotidien.csv.gz"
+          "url": "https://static.data.gouv.fr/resources/deploiement-des-services-de-lincubateur-des-territoires/ffc74be0-fb88-40cf-9048-f53e955eac28/20270101-080609/adherents-quotidien.csv.gz"
         },
         {
           "format": "csv.gz",
           "id": "873dab81-45a1-463f-a297-54f5d466c325",
-          "modifie_le": "2026-10-12T20:17:24.114000+00:00",
+          "modifie_le": "2027-01-01T08:06:30.115000+00:00",
           "titre": "souscriptions-quotidien.csv.gz",
-          "url": "https://static.data.gouv.fr/resources/deploiement-des-services-de-lincubateur-des-territoires/20261012-201723/souscriptions-quotidien.csv.gz"
+          "url": "https://static.data.gouv.fr/resources/deploiement-des-services-de-lincubateur-des-territoires/873dab81-45a1-463f-a297-54f5d466c325/20270101-080629/souscriptions-quotidien.csv.gz"
         },
         {
           "format": "csv",
           "id": "902bb360-0b60-46d2-8169-4207a01caed1",
-          "modifie_le": "2026-10-12T20:17:03.171000+00:00",
+          "modifie_le": "2027-01-01T08:06:03.827000+00:00",
           "titre": "operateurs-quotidien.csv",
-          "url": "https://static.data.gouv.fr/resources/deploiement-des-services-de-lincubateur-des-territoires/20261012-201703/operateurs-quotidien.csv"
+          "url": "https://static.data.gouv.fr/resources/deploiement-des-services-de-lincubateur-des-territoires/902bb360-0b60-46d2-8169-4207a01caed1/20270101-080603/operateurs-quotidien.csv"
         },
         {
           "format": "csv",
           "id": "610560cf-5893-4a53-b4d3-03e17d877e1c",
-          "modifie_le": "2026-10-12T20:17:01.874000+00:00",
+          "modifie_le": "2027-01-01T08:06:02.549000+00:00",
           "titre": "services-quotidien.csv",
-          "url": "https://static.data.gouv.fr/resources/deploiement-des-services-de-lincubateur-des-territoires/20261012-201701/services-quotidien.csv"
+          "url": "https://static.data.gouv.fr/resources/deploiement-des-services-de-lincubateur-des-territoires/610560cf-5893-4a53-b4d3-03e17d877e1c/20270101-080602/services-quotidien.csv"
         },
         {
           "format": "csv.gz",
           "id": "8f100b83-73c5-49ce-90ce-03d5c6a1783d",
-          "modifie_le": "2026-10-12T20:17:33.517000+00:00",
+          "modifie_le": "2027-01-01T08:06:40.178000+00:00",
           "titre": "deploiement-quotidien.csv.gz",
-          "url": "https://static.data.gouv.fr/resources/deploiement-des-services-de-lincubateur-des-territoires/20261012-201731/deploiement-quotidien.csv.gz"
+          "url": "https://static.data.gouv.fr/resources/deploiement-des-services-de-lincubateur-des-territoires/8f100b83-73c5-49ce-90ce-03d5c6a1783d/20270101-080639/deploiement-quotidien.csv.gz"
         }
       ],
       "reutilisation_potentielle": true,
@@ -69874,12 +70459,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2027-01-01T09:30:00.814000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:45:00.823000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "fiveMinutes",
       "id": "691467f0f5dd0286d55bdd48",
       "licence_declaree": "lov2",
-      "modifie_le": "2027-01-01T09:30:00.818000+00:00",
+      "modifie_le": "2027-01-01T09:45:00.836000+00:00",
       "nombre_ressources_rapportees": 1,
       "page": "https://www.data.gouv.fr/datasets/irve-dynamique-organisation-parera-mobilite",
       "producteur": "PARERA MOBILITE",
@@ -69890,9 +70475,9 @@
         {
           "format": "csv",
           "id": "eea29849-4ee1-4e38-aa0a-49843ad30dfa",
-          "modifie_le": "2027-01-01T09:30:00.814000+00:00",
+          "modifie_le": "2027-01-01T09:45:00.823000+00:00",
           "titre": "data-gouv-dynamique.csv",
-          "url": "https://static.data.gouv.fr/resources/irve-dynamique-organisation-parera-mobilite/eea29849-4ee1-4e38-aa0a-49843ad30dfa/20270101-093000/data-gouv-dynamique.csv"
+          "url": "https://static.data.gouv.fr/resources/irve-dynamique-organisation-parera-mobilite/eea29849-4ee1-4e38-aa0a-49843ad30dfa/20270101-094500/data-gouv-dynamique.csv"
         }
       ],
       "reutilisation_potentielle": true,
@@ -79312,12 +79897,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2026-10-13T19:45:30+00:00",
+      "donnees_actualisees_le": "2027-01-01T08:18:39+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "daily",
       "id": "6a329577bebe7e84fb8fb689",
       "licence_declaree": "lov2",
-      "modifie_le": "2026-10-13T19:45:37.138000+00:00",
+      "modifie_le": "2027-01-01T08:18:48.310000+00:00",
       "nombre_ressources_rapportees": 7,
       "page": "https://www.data.gouv.fr/datasets/produits-dindices-biometeorologiques-uv",
       "producteur": "Météo-France",
@@ -79328,51 +79913,51 @@
         {
           "format": "grib2",
           "id": "5be61652-9502-4f13-b7b6-2b74a9ee2e3e",
-          "modifie_le": "2026-10-13T19:27:30+00:00",
-          "titre": "phealth__GUYANE0025__UVQ__001H048H__2026-10-13T12:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-13T12:00:00Z/phealth/GUYANE0025/UVQ/phealth__GUYANE0025__UVQ__001H048H__2026-10-13T12:00:00Z.grib2"
+          "modifie_le": "2027-01-01T07:12:30+00:00",
+          "titre": "phealth__GUYANE0025__UVQ__001H048H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/phealth/GUYANE0025/UVQ/phealth__GUYANE0025__UVQ__001H048H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "0b03e8ee-92a2-44f6-8f28-42de19926b2a",
-          "modifie_le": "2026-10-13T19:30:30+00:00",
-          "titre": "phealth__NCALED0025__UVQ__001H048H__2026-10-13T12:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-13T12:00:00Z/phealth/NCALED0025/UVQ/phealth__NCALED0025__UVQ__001H048H__2026-10-13T12:00:00Z.grib2"
+          "modifie_le": "2027-01-01T07:15:37+00:00",
+          "titre": "phealth__NCALED0025__UVQ__001H048H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/phealth/NCALED0025/UVQ/phealth__NCALED0025__UVQ__001H048H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "c417fa19-3f2a-4696-9000-febe24102f70",
-          "modifie_le": "2026-10-13T19:45:30+00:00",
-          "titre": "phealth__CARAIB0025__UVQ__001H048H__2026-10-13T12:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-13T12:00:00Z/phealth/CARAIB0025/UVQ/phealth__CARAIB0025__UVQ__001H048H__2026-10-13T12:00:00Z.grib2"
+          "modifie_le": "2027-01-01T07:24:45+00:00",
+          "titre": "phealth__CARAIB0025__UVQ__001H048H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/phealth/CARAIB0025/UVQ/phealth__CARAIB0025__UVQ__001H048H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "ed0eb1e0-993c-4ce2-a5ab-3a25a6aabce3",
-          "modifie_le": "2026-10-13T14:15:31+00:00",
-          "titre": "phealth__INDIEN0025__UVQ__001H048H__2026-10-13T06:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-13T06:00:00Z/phealth/INDIEN0025/UVQ/phealth__INDIEN0025__UVQ__001H048H__2026-10-13T06:00:00Z.grib2"
+          "modifie_le": "2027-01-01T08:18:39+00:00",
+          "titre": "phealth__INDIEN0025__UVQ__001H048H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/phealth/INDIEN0025/UVQ/phealth__INDIEN0025__UVQ__001H048H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "faa2b0ee-f699-4baf-a004-5493d8415bf0",
-          "modifie_le": "2026-10-13T19:27:24+00:00",
-          "titre": "phealth__GLOBE025__UVQ__001H102H__2026-10-13T12:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-13T12:00:00Z/phealth/GLOBE025/UVQ/phealth__GLOBE025__UVQ__001H102H__2026-10-13T12:00:00Z.grib2"
+          "modifie_le": "2027-01-01T07:12:35+00:00",
+          "titre": "phealth__GLOBE025__UVQ__001H102H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/phealth/GLOBE025/UVQ/phealth__GLOBE025__UVQ__001H102H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "5352ed3b-da8c-4124-8155-569795739d31",
-          "modifie_le": "2026-10-13T19:39:29+00:00",
-          "titre": "phealth__POLYN0025__UVQ__001H048H__2026-10-13T12:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-13T12:00:00Z/phealth/POLYN0025/UVQ/phealth__POLYN0025__UVQ__001H048H__2026-10-13T12:00:00Z.grib2"
+          "modifie_le": "2027-01-01T07:15:43+00:00",
+          "titre": "phealth__POLYN0025__UVQ__001H048H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/phealth/POLYN0025/UVQ/phealth__POLYN0025__UVQ__001H048H__2027-01-01T00:00:00Z.grib2"
         },
         {
           "format": "grib2",
           "id": "87dc4775-1f91-4cbd-8b33-b4909b0d67eb",
-          "modifie_le": "2026-10-13T16:09:25+00:00",
-          "titre": "phealth__EURW1S40__UVQ__001H051H__2026-10-13T12:00:00Z.grib2",
-          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2026-10-13T12:00:00Z/phealth/EURW1S40/UVQ/phealth__EURW1S40__UVQ__001H051H__2026-10-13T12:00:00Z.grib2"
+          "modifie_le": "2026-12-31T23:30:43+00:00",
+          "titre": "phealth__EURW1S40__UVQ__001H051H__2027-01-01T00:00:00Z.grib2",
+          "url": "https://meteofrance-pnt.s3.rbx.io.cloud.ovh.net/pnt/2027-01-01T00:00:00Z/phealth/EURW1S40/UVQ/phealth__EURW1S40__UVQ__001H051H__2027-01-01T00:00:00Z.grib2"
         }
       ],
       "reutilisation_potentielle": true,
@@ -80628,12 +81213,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2027-01-01T09:33:42.645000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:47:49.219000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "oneMinute",
       "id": "6a75a5620dcff06bc7800727",
       "licence_declaree": "notspecified",
-      "modifie_le": "2027-01-01T09:33:42.657000+00:00",
+      "modifie_le": "2027-01-01T09:47:49.286000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/irve-statique-dynamique-e-clearing-net",
       "producteur": "e-clearing.net",
@@ -80651,9 +81236,9 @@
         {
           "format": "csv",
           "id": "f6f2469e-542f-46a9-998a-46238010a8e7",
-          "modifie_le": "2027-01-01T09:33:42.645000+00:00",
+          "modifie_le": "2027-01-01T09:47:49.219000+00:00",
           "titre": "donnes-schema-irve-dynamique.csv",
-          "url": "https://static.data.gouv.fr/resources/irve-statique-dynamique-e-clearing-net/f6f2469e-542f-46a9-998a-46238010a8e7/20270101-093342/donnes-schema-irve-dynamique.csv"
+          "url": "https://static.data.gouv.fr/resources/irve-statique-dynamique-e-clearing-net/f6f2469e-542f-46a9-998a-46238010a8e7/20270101-094749/donnes-schema-irve-dynamique.csv"
         }
       ],
       "reutilisation_potentielle": false,
@@ -81874,12 +82459,12 @@
     },
     {
       "contenu_original_copie": false,
-      "donnees_actualisees_le": "2027-01-01T09:30:01.948000+00:00",
+      "donnees_actualisees_le": "2027-01-01T09:45:02.480000+00:00",
       "examen_licence_et_vie_privee_a_faire": true,
       "frequence_declaree": "continuous",
       "id": "6ac7affa6bb0f2237411d605",
       "licence_declaree": "lov2",
-      "modifie_le": "2027-01-01T09:30:01.950000+00:00",
+      "modifie_le": "2027-01-01T09:45:02.482000+00:00",
       "nombre_ressources_rapportees": 2,
       "page": "https://www.data.gouv.fr/datasets/reseau-de-balises-meteo-de-la-ffvl-federation-francaise-de-vol-libre",
       "producteur": "Fédération Française de Vol Libre",
@@ -81897,9 +82482,9 @@
         {
           "format": "json",
           "id": "047b2ab9-627f-4e5f-9d68-5b948433c61d",
-          "modifie_le": "2027-01-01T09:30:01.948000+00:00",
+          "modifie_le": "2027-01-01T09:45:02.480000+00:00",
           "titre": "releves.json",
-          "url": "https://static.data.gouv.fr/resources/reseau-de-balises-meteo-de-la-ffvl-federation-francaise-de-vol-libre/047b2ab9-627f-4e5f-9d68-5b948433c61d/20270101-093001/releves.json"
+          "url": "https://static.data.gouv.fr/resources/reseau-de-balises-meteo-de-la-ffvl-federation-francaise-de-vol-libre/047b2ab9-627f-4e5f-9d68-5b948433c61d/20270101-094502/releves.json"
         }
       ],
       "reutilisation_potentielle": true,

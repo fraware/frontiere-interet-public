@@ -95,6 +95,14 @@ def telecharger_page(url: str, *, legere: bool = False) -> dict:
         # Le catalogue général ne conserve que les notices. Éviter le transfert
         # de ressources, de descriptions longues et de champs privés sans usage.
         entetes["X-Fields"] = "data{id,title,organization{name},license,last_update},page,page_size,total,next_page"
+    else:
+        # Conserver tous les champs consommés par la réduction, sans les longues
+        # descriptions. La limite de trois millions d’octets reste applicable.
+        entetes["X-Fields"] = (
+            "data{id,title,organization{name},license,page,last_modified,last_update,"
+            "frequency,resources{id,title,format,url,last_modified}},"
+            "page,page_size,total,next_page"
+        )
     requete = Request(url, headers=entetes)
     with build_opener(RefuserRedirection).open(requete, timeout=25) as reponse:
         if reponse.status != 200:

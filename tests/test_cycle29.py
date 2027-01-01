@@ -71,8 +71,8 @@ def test_essais():
             x["etat"] == ("ENOTCACHED" if m == "sans_cache" else "succès") for x in a
         )
     assert Counter(x["etat"] for x in lire("parcours29.csv")) == {
-        "réussi": 13,
-        "discordant": 2,
+        "réussi": 20,
+        "discordant": 4,
     }
 
 

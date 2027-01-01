@@ -85,6 +85,16 @@
   ],
   "procedures": [
     {
+      "fichier": "parcours29.yml",
+      "retard_max_heures": 15,
+      "criticite": "haute"
+    },
+    {
+      "fichier": "veille29.yml",
+      "retard_max_heures": 36,
+      "criticite": "haute"
+    },
+    {
       "fichier": "captures-notices-pilotes.yml",
       "retard_max_heures": 240,
       "criticite": "moyenne"
