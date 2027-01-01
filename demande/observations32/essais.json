@@ -1,0 +1,323 @@
+{
+ "164548918812": [
+  {
+   "application": "suite.territoriale",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "temoin",
+   "versions": [
+    "3.1.3",
+    "2.1.0"
+   ],
+   "id": "suite.territoriale",
+   "archive": "b135d7f15d658116f3b9622ddaff0160d94a58b25e3bb6bf40ea849a4d5ff231",
+   "preparation_s": 0.43,
+   "installation_s": 10.66,
+   "construction_et_base_s": 17.71,
+   "controle_s": 2.46,
+   "total_s": 31.27,
+   "code": 0,
+   "fin": "2027-01-01T12:24:32.6548155Z"
+  },
+  {
+   "application": "suite.territoriale",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "rupture_A",
+   "versions": [
+    "3.1.3",
+    "2.1.0"
+   ],
+   "code": "ENOTCACHED",
+   "fin": "2027-01-01T12:24:44.8768350Z"
+  },
+  {
+   "application": "suite.territoriale",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "rupture_B",
+   "versions": [
+    "3.1.3",
+    "2.1.0"
+   ],
+   "code": "ENOTCACHED",
+   "fin": "2027-01-01T12:24:56.6483774Z"
+  },
+  {
+   "application": "suite.territoriale",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "rupture_AB",
+   "versions": [
+    "3.1.3",
+    "2.1.0"
+   ],
+   "code": "ENOTCACHED",
+   "fin": "2027-01-01T12:25:08.7096820Z"
+  },
+  {
+   "application": "suite.territoriale",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "version_A",
+   "versions": [
+    "3.1.5",
+    "2.1.0"
+   ],
+   "id": "suite.territoriale",
+   "archive": "b135d7f15d658116f3b9622ddaff0160d94a58b25e3bb6bf40ea849a4d5ff231",
+   "preparation_s": 0.44,
+   "installation_s": 9.47,
+   "construction_et_base_s": 17.55,
+   "controle_s": 2.47,
+   "total_s": 29.93,
+   "code": 0,
+   "fin": "2027-01-01T12:25:40.1350179Z"
+  },
+  {
+   "application": "suite.territoriale",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "version_B",
+   "versions": [
+    "3.1.3",
+    "2.0.0"
+   ],
+   "id": "suite.territoriale",
+   "archive": "b135d7f15d658116f3b9622ddaff0160d94a58b25e3bb6bf40ea849a4d5ff231",
+   "preparation_s": 0.43,
+   "installation_s": 10.03,
+   "construction_et_base_s": 18.47,
+   "controle_s": 2.46,
+   "total_s": 31.39,
+   "code": 0,
+   "fin": "2027-01-01T12:26:12.9740560Z"
+  },
+  {
+   "application": "suite.territoriale",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "versions_AB",
+   "versions": [
+    "3.1.5",
+    "2.0.0"
+   ],
+   "id": "suite.territoriale",
+   "archive": "b135d7f15d658116f3b9622ddaff0160d94a58b25e3bb6bf40ea849a4d5ff231",
+   "preparation_s": 0.44,
+   "installation_s": 10.45,
+   "construction_et_base_s": 18.06,
+   "controle_s": 2.47,
+   "total_s": 31.41,
+   "code": 0,
+   "fin": "2027-01-01T12:26:45.8707319Z"
+  }
+ ],
+ "164548918829": [
+  {
+   "application": "estime",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "temoin",
+   "versions": [
+    "3.1.3",
+    "2.1.0"
+   ],
+   "id": "estime",
+   "archive": "4bf9eb17931ba7d4f6b47f2d1c5d4c43ae01264cf0d815d261bc0993a6973fab",
+   "preparation_s": 0.17,
+   "installation_s": 13.3,
+   "construction_et_base_s": 43.23,
+   "controle_s": 0.25,
+   "total_s": 56.95,
+   "code": 0,
+   "fin": "2027-01-01T12:25:07.9417457Z"
+  },
+  {
+   "application": "estime",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "rupture_A",
+   "versions": [
+    "3.1.3",
+    "2.1.0"
+   ],
+   "code": "ENOTCACHED",
+   "fin": "2027-01-01T12:25:23.6558689Z"
+  },
+  {
+   "application": "estime",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "rupture_B",
+   "versions": [
+    "3.1.3",
+    "2.1.0"
+   ],
+   "code": "ENOTCACHED",
+   "fin": "2027-01-01T12:25:40.0978658Z"
+  },
+  {
+   "application": "estime",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "rupture_AB",
+   "versions": [
+    "3.1.3",
+    "2.1.0"
+   ],
+   "code": "ENOTCACHED",
+   "fin": "2027-01-01T12:25:55.2663181Z"
+  },
+  {
+   "application": "estime",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "version_A",
+   "versions": [
+    "3.1.5",
+    "2.1.0"
+   ],
+   "id": "estime",
+   "archive": "4bf9eb17931ba7d4f6b47f2d1c5d4c43ae01264cf0d815d261bc0993a6973fab",
+   "preparation_s": 0.18,
+   "installation_s": 12.19,
+   "construction_et_base_s": 42.31,
+   "controle_s": 0.25,
+   "total_s": 54.93,
+   "code": 0,
+   "fin": "2027-01-01T12:27:01.6240567Z"
+  },
+  {
+   "application": "estime",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "version_B",
+   "versions": [
+    "3.1.3",
+    "2.0.0"
+   ],
+   "id": "estime",
+   "archive": "4bf9eb17931ba7d4f6b47f2d1c5d4c43ae01264cf0d815d261bc0993a6973fab",
+   "preparation_s": 0.17,
+   "installation_s": 12.06,
+   "construction_et_base_s": 42.97,
+   "controle_s": 0.25,
+   "total_s": 55.45,
+   "code": 0,
+   "fin": "2027-01-01T12:28:08.8647732Z"
+  },
+  {
+   "application": "estime",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "versions_AB",
+   "versions": [
+    "3.1.5",
+    "2.0.0"
+   ],
+   "id": "estime",
+   "archive": "4bf9eb17931ba7d4f6b47f2d1c5d4c43ae01264cf0d815d261bc0993a6973fab",
+   "preparation_s": 0.17,
+   "installation_s": 12.78,
+   "construction_et_base_s": 42.93,
+   "controle_s": 0.25,
+   "total_s": 56.13,
+   "code": 0,
+   "fin": "2027-01-01T12:29:16.6933737Z"
+  }
+ ],
+ "164548918834": [
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "temoin",
+   "versions": [
+    "3.1.3",
+    "2.1.0"
+   ],
+   "id": "agrements-assistants-maternels-et-familiaux",
+   "archive": "25893fa9fdba61d98d6e4ede6fdbcb3d3542862f72b69fc6491c46e69b5b55a6",
+   "preparation_s": 0.01,
+   "installation_s": 2.77,
+   "construction_et_base_s": "",
+   "controle_s": 3.83,
+   "total_s": 6.61,
+   "code": 0,
+   "fin": "2027-01-01T12:24:32.4494659Z"
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "rupture_A",
+   "versions": [
+    "3.1.3",
+    "2.1.0"
+   ],
+   "code": "ENOTCACHED",
+   "fin": "2027-01-01T12:24:35.4861700Z"
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "rupture_B",
+   "versions": [
+    "3.1.3",
+    "2.1.0"
+   ],
+   "code": "ENOTCACHED",
+   "fin": "2027-01-01T12:24:38.5279022Z"
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "rupture_AB",
+   "versions": [
+    "3.1.3",
+    "2.1.0"
+   ],
+   "code": "ENOTCACHED",
+   "fin": "2027-01-01T12:24:41.5852085Z"
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "version_A",
+   "versions": [
+    "3.1.5",
+    "2.1.0"
+   ],
+   "id": "agrements-assistants-maternels-et-familiaux",
+   "archive": "25893fa9fdba61d98d6e4ede6fdbcb3d3542862f72b69fc6491c46e69b5b55a6",
+   "preparation_s": 0.01,
+   "installation_s": 2.48,
+   "construction_et_base_s": "",
+   "controle_s": 3,
+   "total_s": 5.5,
+   "code": 0,
+   "fin": "2027-01-01T12:24:47.6333780Z"
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "version_B",
+   "versions": [
+    "3.1.3",
+    "2.0.0"
+   ],
+   "id": "agrements-assistants-maternels-et-familiaux",
+   "archive": "25893fa9fdba61d98d6e4ede6fdbcb3d3542862f72b69fc6491c46e69b5b55a6",
+   "preparation_s": 0.01,
+   "installation_s": 2.47,
+   "construction_et_base_s": "",
+   "controle_s": 2.95,
+   "total_s": 5.44,
+   "code": 0,
+   "fin": "2027-01-01T12:24:53.6178492Z"
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "archive_ressources": "3e462963e298cb1df05e769311ecb0e31ae77dcaeabbc911d838ea0920b732cf",
+   "mode": "versions_AB",
+   "versions": [
+    "3.1.5",
+    "2.0.0"
+   ],
+   "id": "agrements-assistants-maternels-et-familiaux",
+   "archive": "25893fa9fdba61d98d6e4ede6fdbcb3d3542862f72b69fc6491c46e69b5b55a6",
+   "preparation_s": 0.01,
+   "installation_s": 2.52,
+   "construction_et_base_s": "",
+   "controle_s": 2.97,
+   "total_s": 5.51,
+   "code": 0,
+   "fin": "2027-01-01T12:24:59.6840816Z"
+  }
+ ]
+}

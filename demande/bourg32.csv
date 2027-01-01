@@ -1,0 +1,32 @@
+edition;rang;reference;notification;objet;centimes;mois;titulaires
+decp-2019.json;385586;20191814700;2019-01-08;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 3: Fromage crèmerie;16030900;36;95752175000100
+decp-2019.json;385587;20191814800;2019-01-03;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 4: Épicerie;9146900;36;38500623400137
+decp-2019.json;385588;20191814900;2019-01-03;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 5: Pain;4285600;36;44436448300016
+decp-2019.json;385589;20191815000;2019-01-08;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 6: Pâtisseries sucrées surgelées;6969800;36;34067077700036
+decp-2019.json;385590;20191815100;2019-01-03;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 7: Pâtisseries salées fraîches;2554200;36;33934164600034
+decp-2019.json;385591;20191815200;2019-01-09;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 8: Surgelés;8893700;36;55204499201921
+decp-2019.json;385592;20191815300;2019-01-09;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 9: Porc frais;3531300;36;76020158200011
+decp-2019.json;385593;20191815400;2019-01-03;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 10: Bovins et ovins;13142700;36;50851378500123
+decp-2019.json;385594;20191814500;2019-01-07;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 1: Boissons;1603700;36;30528960500027
+decp-2019.json;385596;20191815700;2019-01-08;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 13: Laitages;7018000;36;95752175000100
+decp-2019.json;385597;20191815800;2019-01-03;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 14: Conserves;7454400;36;43392733200604
+decp-2019.json;385598;20191815900;2019-01-09;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 15: Légumes surgelés;8705400;36;41990148300034
+decp-2019.json;385599;20191816000;2019-01-08;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 16: Dinde fraîche;7787600;36;31039150300029
+decp-2019.json;385601;20191816200;2019-01-03;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 18: Légumes 4 et 5ème gamme;5519700;36;31927959200046
+decp-2019.json;385602;20191816300;2019-01-08;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 19: Ovo produits;1832000;36;95752175000100
+decp-2019.json;385603;20191816400;2019-01-08;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 20: Produits spécifiques cafétéria;1410600;36;31680701501142
+decp-2019.json;385604;20191816500;2019-01-09;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 21: Poissons surgelés;18362100;36;31680701501142
+decp-2019.json;385721;20191816600;2019-01-03;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 22: Légumes bio;1235500;36;31927959200046
+decp-2019.json;385818;20191816700;2019-01-03;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 23: Fromage bio;3851700;36;38500623400137
+decp-2019.json;385843;20191816900;2019-01-03;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 25: Épicerie bio;2542800;36;52786937400027
+decp-2019.json;385844;20191817000;2019-01-08;Fourniture de denrées alimentaires pour l'unité de production culinaire flexible (upcf): Lot 26: Produits alternatifs;7914300;36;95752175000100
+decp-2025.json;70976;2025T00010;2025-03-12;Travaux d’entretien, de rénovation et d’extension de l’éclairage public, des feux tricolores et fibre optique et de remplacement systématique des lampes et retrofit des luminaires - Rénovation éclairage public, signalisation lumineuse et fibre optique;30000000;50;70378024700770
+decp-2025.json;70977;2025T00011;2025-03-12;Travaux d’entretien, de rénovation et d’extension de l’éclairage public, des feux tricolores et fibre optique et de remplacement systématique des lampes et retrofit des luminaires - Remplacement systématique des lampes et retrofit des luminaires;6000000;50;75620026700026
+decp-2026.json;135415;2026F00033;2026-02-25;Fourniture de lampes d'éclairage public et de bâtiments;10000000;24;82448465300012
+decp-2026.json;361083;2019T00084;2019-08-09;Aménagement du lotissement communal « Domaine du Lac » Secteur Bouvent-Curtafray (Secteurs 1-2-3) - Terrassement, voirie;128973625;36;43388867400168
+decp-2026.json;361084;2019T00086;2019-08-26;Aménagement du lotissement communal « Domaine du Lac » Secteur Bouvent-Curtafray (Secteurs 1-2-3) - Réseaux secs;32876150;9;70378024700440
+decp-global.json;369345;2026F00033;2026-02-25;Fourniture de lampes d'éclairage public et de bâtiments;10000000;24;82448465300012
+decp-global.json;670262;2019T00084;2019-08-09;Aménagement du lotissement communal « Domaine du Lac » Secteur Bouvent-Curtafray (Secteurs 1-2-3) - Terrassement, voirie;128973625;36;43388867400168
+decp-global.json;676111;2019T00086;2019-08-26;Aménagement du lotissement communal « Domaine du Lac » Secteur Bouvent-Curtafray (Secteurs 1-2-3) - Réseaux secs;32876150;9;70378024700440
+decp-global.json;698100;2025T00010;2025-03-12;Travaux d’entretien, de rénovation et d’extension de l’éclairage public, des feux tricolores et fibre optique et de remplacement systématique des lampes et retrofit des luminaires - Rénovation éclairage public, signalisation lumineuse et fibre optique;30000000;50;70378024700770
+decp-global.json;698101;2025T00011;2025-03-12;Travaux d’entretien, de rénovation et d’extension de l’éclairage public, des feux tricolores et fibre optique et de remplacement systématique des lampes et retrofit des luminaires - Remplacement systématique des lampes et retrofit des luminaires;6000000;50;75620026700026

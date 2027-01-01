@@ -1,0 +1,38 @@
+[
+  {
+    "application": "agrements-assistants-maternels-et-familiaux",
+    "archive_ressources": "2f12532389a8e190b860fa3987a1b83ff1509e68a55bde1b16e014a51b6b9e23",
+    "mode": "rupture_AB",
+    "versions": [
+      "3.1.3",
+      "2.1.0"
+    ],
+    "code": "ENOTCACHED",
+    "debut_ns": 1825092293903,
+    "fin_ns": 1830812511209
+  },
+  {
+    "application": "estime",
+    "archive_ressources": "2f12532389a8e190b860fa3987a1b83ff1509e68a55bde1b16e014a51b6b9e23",
+    "mode": "rupture_AB",
+    "versions": [
+      "3.1.3",
+      "2.1.0"
+    ],
+    "code": "ENOTCACHED",
+    "debut_ns": 1825092323070,
+    "fin_ns": 1841048098897
+  },
+  {
+    "application": "suite.territoriale",
+    "archive_ressources": "2f12532389a8e190b860fa3987a1b83ff1509e68a55bde1b16e014a51b6b9e23",
+    "mode": "rupture_AB",
+    "versions": [
+      "3.1.3",
+      "2.1.0"
+    ],
+    "code": "ENOTCACHED",
+    "debut_ns": 1825092256188,
+    "fin_ns": 1842764826419
+  }
+]
