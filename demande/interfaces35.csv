@@ -1,0 +1,11 @@
+nom;anciens;nouveaux;divergences
+escape-string-regexp;11;0;0
+has-flag;5;0;0
+path-exists;6;0;0
+path-parse;8;8;0
+path-key;3;0;0
+ms;8;10;0
+fast-deep-equal;7;5;0
+fast-json-stable-stringify;6;5;0
+shebang-regex;6;0;0
+xtend;5;0;0

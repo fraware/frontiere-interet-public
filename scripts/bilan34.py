@@ -4,6 +4,7 @@ import hashlib, io, json, re, subprocess, sys, zipfile
 from pathlib import Path
 from datetime import datetime, timezone
 from scripts.campagne34 import analyser
+from scripts.fenetres35 import analyser as fenetres
 
 
 def gh(route):
@@ -43,6 +44,8 @@ if __name__ == "__main__":
     d = Path(sys.argv[1])
     d.mkdir(parents=True, exist_ok=True)
     restaurer(d)
-    x = analyser(d, datetime.now(timezone.utc))
+    fin = datetime.now(timezone.utc)
+    x = analyser(d, fin)
     print(json.dumps(x["jours"]))
     (d / "bilan.json").write_text(json.dumps(x, indent=2))
+    (d / "fenetres35.json").write_text(json.dumps(fenetres(d, fin), indent=2))
