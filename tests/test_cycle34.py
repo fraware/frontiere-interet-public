@@ -146,3 +146,40 @@ def test_choix():
         ).strip()
         == b"1440"
     )
+
+
+def test_controle_temporaire():
+    from scripts.auditer_fraicheur_veille import (
+        lire_politique,
+        produire_bilan,
+        POLITIQUE,
+        RACINE,
+    )
+
+    procedures = [
+        x
+        for x in lire_politique(RACINE / POLITIQUE)["procedures"]
+        if x["fichier"] in ("campagne34.yml", "bilan34.yml")
+    ]
+    for heure, attendu in [
+        (0, []),
+        (1, ["campagne34.yml"]),
+        (167, ["campagne34.yml"]),
+        (168, []),
+        (172, ["bilan34.yml"]),
+        (192, []),
+    ]:
+        appels = []
+
+        def interroger(repo, fichier):
+            appels.append(fichier)
+            return {"workflow_runs": []}
+
+        bilan = produire_bilan(
+            RACINE,
+            dict(collectes=[], procedures=procedures),
+            DEBUT + 4 * PAS * heure,
+            repertoire="fraware/frontiere-interet-public",
+            interroger=interroger,
+        )
+        assert appels == attendu and bilan["statuts"]["attention"] == len(attendu)
