@@ -1,0 +1,13 @@
+collectivite;procedure;cout_complet_euros;part_pct;cout_signal_centimes;instructions;abstentions;retours;net_centimes
+Mulhouse;MAPA;3476;1;3476;637;1;11;3285788
+Mulhouse;MAPA;3476;2;6952;542;96;8;232016
+Mulhouse;MAPA;3476;5;17380;65;185;1;-629700
+Ardenne Métropole;MAPA;6750;1;6750;548;90;8;301000
+Ardenne Métropole;MAPA;6750;2;13500;104;443;1;-904000
+Ardenne Métropole;MAPA;6750;5;33750;6;103;0;-202500
+Mulhouse;formalisée;11100;1;11100;219;413;1;-1930900
+Mulhouse;formalisée;11100;2;22200;27;171;0;-599400
+Mulhouse;formalisée;11100;5;55500;2;56;0;-111000
+Mulhouse;formalisée restreinte;12385;1;12385;129;473;1;-1097665
+Mulhouse;formalisée restreinte;12385;2;24770;18;148;0;-445860
+Mulhouse;formalisée restreinte;12385;5;61925;2;53;0;-123850
