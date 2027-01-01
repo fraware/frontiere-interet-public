@@ -2,8 +2,8 @@ name: Surveillance institutionnelle
 
 on:
   push:
-    branches: [programme/observations-30, main]
-    paths: [.github/workflows/surveillance-institutionnelle.yml, scripts/proposition30.py]
+    branches: [programme/observations-31, main]
+    paths: [.github/workflows/surveillance-institutionnelle.yml, scripts/proposition30.py, scripts/integration31.py]
   workflow_dispatch:
   schedule:
     - cron: "17 5 * * *"
@@ -57,12 +57,13 @@ jobs:
         run: |
           python scripts/publier_mise_a_jour_institutionnelle.py --source surveillance
           python -m scripts.proposition30 surveillance "$RUNNER_TEMP/proposition"
-      - uses: actions/upload-artifact@v4
+          python -m scripts.integration31 surveillance "$RUNNER_TEMP/proposition"
+      - uses: actions/upload-artifact@v7
         with:
           name: proposition-surveillance
           path: ${{ runner.temp }}/proposition
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 90
 
       - name: Signaler une source critique indisponible
         if: steps.surveillance.outputs.code == '2'

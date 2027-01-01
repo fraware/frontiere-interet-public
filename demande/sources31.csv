@@ -1,0 +1,7 @@
+fichier;sha256;source
+sta31;ced3b971496b19d852b848fa693c78e94bb3d8daecab24625a1490bd672f7e4b;https://proxy.transport.data.gouv.fr/resource/consolidation-transport-irve-statique
+qstatique;8cfe3d7ab06078b466b85d1974dcf9d6d39191f549f4cb6c30949ee239689a92;https://proxy.transport.data.gouv.fr/resource/qualicharge-irve-statique
+dyn31;496841e3c5375f494c39eb0dd60cc21ac2da3740c681a66ccb67cd91dfb04d1a;https://proxy.transport.data.gouv.fr/resource/consolidation-nationale-irve-dynamique
+qdynamique;dbf4763d1f3c261df0b7a5391bcbe9330e56c801bc5965a4908b9581c44ff1eb;https://proxy.transport.data.gouv.fr/resource/qualicharge-irve-dynamique
+bnational;9bf34b33ab1711dff1db2b84211138fc05254822d343792b64c112999ec37835;https://proxy.transport.data.gouv.fr/resource/consolidation-nationale-irve-dynamique
+bdynamique;975bb6b87c3ef3b9cb4323f7e6a60c0b3fbd6025f6f22c7855ead8804394f386;https://proxy.transport.data.gouv.fr/resource/qualicharge-irve-dynamique

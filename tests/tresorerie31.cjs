@@ -1,0 +1,14 @@
+"use strict";
+const assert=require("node:assert/strict");
+const calcul=require("../demande/tresorerie31.js");
+const x={depart:0,equipe:180,maintien:0,delai:0,double:0,risque:0};
+const cfg={prix:[120],credits:[400],stock:400,flux:0,mois:6,taux:0,proba:50,hausse:100,modes:[x,{...x,equipe:360}]};
+const r=calcul(cfg);
+assert.deepEqual(r.scenarios.map(s=>s.meilleur.nom),["Contrat","Interne"]);
+assert.equal(r.adaptatif,135);
+assert.equal(r.gain,15);
+assert.equal(calcul({...cfg,stock:0,flux:0}).adaptatif,undefined);
+assert.equal(calcul({...cfg,credits:[120],proba:0}).adaptatif,120);
+assert.equal(calcul({...cfg,credits:[150],modes:[{...x,risque:1},cfg.modes[1]]}).adaptatif,undefined);
+assert.equal(calcul({...cfg,mois:0,stock:0,flux:100,modes:[{...x,depart:1},x]}).scenarios[0].plans[1].obstacle,"trésorerie");
+assert.throws(()=>calcul({...cfg,mois:12}),RangeError);

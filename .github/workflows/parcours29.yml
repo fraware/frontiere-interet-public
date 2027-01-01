@@ -1,11 +1,11 @@
-name: Parcours publics observés depuis deux machines
+name: Parcours publics observés depuis trois machines
 on:
   workflow_dispatch:
   schedule:
     - cron: '17 */6 * * *'
   push:
-    branches: [programme/observations-30, main]
-    paths: [.github/workflows/parcours29.yml, scripts/sonder29.py, scripts/sondes30.py]
+    branches: [programme/observations-31, main]
+    paths: [.github/workflows/parcours29.yml, scripts/sonder29.py, scripts/sondes30.py, scripts/historique31.py]
 permissions:
   contents: read
 jobs:
@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-22.04, ubuntu-24.04]
+        os: [ubuntu-22.04, ubuntu-24.04, macos-15]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 8
     steps:
@@ -25,7 +25,10 @@ jobs:
             scripts
             demande
       - name: Installer le lecteur de documents
+        if: runner.os == 'Linux'
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils
+      - if: runner.os == 'macOS'
+        run: command -v pdftotext || HOMEBREW_NO_AUTO_UPDATE=1 brew install poppler
       - run: python3 -m scripts.sonder29 | tee parcours.json
         shell: bash
       - uses: actions/upload-artifact@v7
@@ -44,6 +47,9 @@ jobs:
               sys.exit("Contrôle incomplet, comparer les postes avant de conclure")
           PY
   rapprochement:
+    permissions:
+      contents: read
+      actions: read
     needs: lecture
     if: always() && github.repository == 'fraware/frontiere-interet-public'
     runs-on: ubuntu-latest
@@ -63,5 +69,32 @@ jobs:
         with:
           name: bilan-parcours
           path: rapprochement.json
+          retention-days: 90
+          if-no-files-found: error
+      - name: Reconstituer les vagues antérieures de la branche principale
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p historique/courante
+          cp rapprochement.json historique/courante/
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/artifacts?name=bilan-parcours&per_page=100" --jq '.artifacts[] | select(.expired==false and .workflow_run.head_branch=="main") | [.id,.workflow_run.id,.digest] | @tsv' > vagues.tsv
+          while read -r id run digest; do
+            [[ "$run" != "$GITHUB_RUN_ID" ]] || continue
+            [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ && "$id" =~ ^[0-9]+$ ]]
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > vague.zip
+            echo "${digest#sha256:}  vague.zip" | sha256sum -c -
+            mkdir -p "historique/$id"
+            unzip -p vague.zip rapprochement.json > "historique/$id/rapprochement.json"
+          done < vagues.tsv
+          python3 -m scripts.historique31 historique > historique.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: historique-parcours
+          path: |
+            historique.json
+            vagues.tsv
           retention-days: 90
           if-no-files-found: error
