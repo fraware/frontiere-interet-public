@@ -1,0 +1,11 @@
+nom;contrat;essais;divergences;cas
+escape-string-regexp;expression littérale Unicode;11;0;
+has-flag;option longue avant séparateur;5;0;
+path-exists;existence synchrone;6;0;
+path-parse;chemin POSIX;8;4;1,2,7,8
+path-key;clé PATH POSIX;3;0;
+ms;conversion en millisecondes;8;1;8
+fast-deep-equal;égalité de valeurs;7;1;6
+fast-json-stable-stringify;objets JSON;6;1;6
+shebang-regex;première ligne interpréteur;6;0;
+xtend;fusion superficielle;5;0;

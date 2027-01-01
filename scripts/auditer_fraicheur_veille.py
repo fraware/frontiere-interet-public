@@ -93,6 +93,9 @@ def lire_politique(fichier: Path) -> dict:
         if not isinstance(nom, str) or not NOM_PROCEDURE.fullmatch(nom) or nom in procedures_vues:
             raise PolitiqueInvalide("Nom de procédure invalide ou répété")
         procedures_vues.add(nom)
+        if "debut_controle" in item or "fin_controle" in item:
+            if date_utc(item.get("debut_controle")) >= date_utc(item.get("fin_controle")):
+                raise PolitiqueInvalide("Fenêtre de contrôle vide ou inversée")
         seuil = item.get("retard_max_heures")
         if type(seuil) is not int or not 1 <= seuil <= 8760:
             raise PolitiqueInvalide("Délai de procédure invalide")
@@ -255,6 +258,11 @@ def produire_bilan(racine: Path, politique: dict, maintenant: datetime,
         if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repertoire):
             raise PolitiqueInvalide("Identité GitHub invalide")
         for entree in politique["procedures"]:
+            # Une campagne bornée cesse de produire des relevés à sa clôture.
+            if "debut_controle" in entree and not (
+                date_utc(entree["debut_controle"]) <= maintenant < date_utc(entree["fin_controle"])
+            ):
+                continue
             try:
                 objet = interroger(repertoire, entree["fichier"])
                 resultat = auditer_procedure(entree, objet, maintenant)

@@ -1,0 +1,55 @@
+pays;cle;acheteur;entreprise;identifiant;source;cadre;nature;devise;centimes;lignes;premier;dernier
+FR;TA75-2514863;Ville de Paris;Sogethec;;justice33.csv;décision juridictionnelle;facture actualisée;EUR;1782400;1;2024-05-27;2024-05-27
+FR;TA14-2300504;Etat;Vinci construction terrassement;;justice33.csv;décision juridictionnelle;acomptes TTC de tout le groupement;EUR;1826878758;1;;
+FR;TA30-2301771;Alès-Cévennes;Com Network;;justice33.csv;décision juridictionnelle;règlement partiel;EUR;17425313;1;2023-10-13;2023-10-13
+FR;TA38-2203922;Romans-sur-Isère;Stop amiante;;justice33.csv;décision juridictionnelle;acompte 1;EUR;2934767;1;2021-07-09;2021-07-09
+FR;TA64-2302327;Lesgor;Nottelet Plâtrerie;;justice33.csv;décision juridictionnelle;acompte TTC;EUR;1193848;1;;
+FR;TA69-2303231;Vaulx-en-Velin;Coveris;;justice33.csv;décision juridictionnelle;acomptes;EUR;189229573;1;;
+FR;TA75-2107001;IDFM;UNISOL;;justice33.csv;décision juridictionnelle;paiement direct HT;EUR;34000000;1;;
+FR;TA75-2217394;Syctom;Néos;;justice33.csv;décision juridictionnelle;facture HT mandat du 24 mai 2023;EUR;46697487;1;;
+FR;TA45-2502490;Syndicat des Mobilités de Touraine;Tokheim Services France;;justice33.csv;décision juridictionnelle;solde TTC;EUR;4239434;1;2025-06-02;2025-06-02
+FR;TA107-2401775;Acoua;entreprise A;;justice33.csv;décision juridictionnelle;acompte septembre 2017 société anonymisée;EUR;2349877;1;;
+FR;TA38-2506474;Etat;Chanut;;justice33.csv;décision juridictionnelle;versement en cours de différend;EUR;4226652;1;;
+FR;TA35-2203525;GHBS;Artbat System;;justice33.csv;décision juridictionnelle;montant HT porté au décompte;EUR;150077006;1;;
+FR;TA45-2506668;Châteaudun;Guintoli SAS;;justice33.csv;décision juridictionnelle;indemnité de résiliation du mandataire;EUR;1901977;1;2024-07-29;2024-07-29
+FR;TA59-2204151;Busigny;BFM Construction;;justice33.csv;décision juridictionnelle;décompte mensuel et garantie après pénalités;EUR;1882560;1;2022-04-19;2022-04-19
+FR;TA76-2303055;Eure;Poullain-Sepi;;justice33.csv;décision juridictionnelle;révision de prix HT;EUR;3222338;1;;
+FR;TA107-2500766;Mayotte;Bureau Veritas Construction;;justice33.csv;décision juridictionnelle;facture après requête;EUR;538000;1;2025-12-18;2025-12-18
+FR;TA20-2600142;Bastia;Bureau Veritas Exploitation;;justice33.csv;décision juridictionnelle;facture TTC;EUR;660600;1;2026-01-29;2026-01-29
+FR;TA33-2302450;Bordeaux Métropole;Verdi Conseil Midi-Atlantique;;justice33.csv;décision juridictionnelle;règlement partiel TTC;EUR;809856;1;;
+FR;TA101-2300701;ILEVA;CIMON CONSORTIUM;;justice33.csv;décision juridictionnelle;règlement invoqué non contesté;EUR;32195438;1;;
+FR;TA80-2301738;Mortefontaine;Artisal;;justice33.csv;décision juridictionnelle;six situations;EUR;9803967;1;;
+US;CT|6100|09051901445;Austin;HARUTUNIAN ENGINEERING INC;HUR2455500;austin27.csv;comptable municipal;Paid · litige inconnu;USD;13561336;1;2025-09-04;2025-09-04
+US;CT|6100|09060501513;Austin;CH2M HILL INC;CHM7087490;austin27.csv;comptable municipal;Paid · litige inconnu;USD;8855039;13;2025-03-10;2025-12-23
+US;CT|6100|16080400825;Austin;T MORALES COMPANY ELECTRIC & CONTROLS LTD;TMO8320608;austin27.csv;comptable municipal;Paid · litige inconnu;USD;4511123;2;2025-01-23;2025-06-23
+US;CT|6100|19071800626;Austin;SANTA CLARA CONSTRUCTION LTD;SAN8316404;austin27.csv;comptable municipal;Paid · litige inconnu;USD;69358240;3;2025-05-14;2025-05-14
+US;CT|6100|20042700606;Austin;T MORALES COMPANY ELECTRIC & CONTROLS LTD;TMO8320608;austin27.csv;comptable municipal;Paid · litige inconnu;USD;82350413;8;2025-02-28;2025-11-25
+US;CT|6100|20081701011;Austin;SANTA CLARA CONSTRUCTION LTD;SAN8316404;austin27.csv;comptable municipal;Paid · litige inconnu;USD;47941458;2;2025-11-03;2025-11-03
+US;CT|6100|20112000098;Austin;SANTA CLARA CONSTRUCTION LTD;SAN8316404;austin27.csv;comptable municipal;Paid · litige inconnu;USD;13442538;2;2025-03-27;2025-03-27
+US;CT|6100|21020400293;Austin;SANTA CLARA CONSTRUCTION LTD;SAN8316404;austin27.csv;comptable municipal;Paid · litige inconnu;USD;46915022;3;2025-06-24;2025-06-24
+US;CT|6100|21050500544;Austin;SANTA CLARA CONSTRUCTION LTD;SAN8316404;austin27.csv;comptable municipal;Paid · litige inconnu;USD;7047046;3;2025-02-27;2025-02-27
+US;CT|6100|21052000586;Austin;M.A. SMITH CONTRACTING CO INC;SMI8307578;austin27.csv;comptable municipal;Paid · litige inconnu;USD;24577554;4;2025-03-14;2025-03-19
+US;CT|6100|21081200843;Austin;RODRIGUEZ BARR INC;BAR7111710;austin27.csv;comptable municipal;Paid · litige inconnu;USD;19076727;4;2025-02-03;2025-05-27
+US;CT|6100|21091000972;Austin;SANTA CLARA CONSTRUCTION LTD;SAN8316404;austin27.csv;comptable municipal;Paid · litige inconnu;USD;2536828;2;2025-02-06;2025-02-06
+US;CT|6100|21092401032;Austin;AUSTIN UNDERGROUND INC;AUS8321418;austin27.csv;comptable municipal;Paid · litige inconnu;USD;36391218;2;2025-06-04;2025-09-16
+US;CT|6100|21121400224;Austin;SANTA CLARA CONSTRUCTION LTD;SAN8316404;austin27.csv;comptable municipal;Paid · litige inconnu;USD;129624644;5;2025-05-14;2025-05-14
+US;CT|6100|21121400227;Austin;AUSTIN UNDERGROUND INC;AUS8321418;austin27.csv;comptable municipal;Paid · litige inconnu;USD;40803788;6;2025-01-22;2025-12-02
+US;CT|6100|22040400486;Austin;AUSTIN UNDERGROUND INC;AUS8321418;austin27.csv;comptable municipal;Paid · litige inconnu;USD;5707005;1;2025-03-26;2025-03-26
+US;CT|6100|22051700575;Austin;DENUCCI CONSTRUCTORS L L C;DEN8303211;austin27.csv;comptable municipal;Paid · litige inconnu;USD;63690307;2;2025-04-03;2025-04-03
+US;CT|6100|22062800675;Austin;SANTA CLARA CONSTRUCTION LTD;SAN8316404;austin27.csv;comptable municipal;Paid · litige inconnu;USD;21889885;2;2025-02-28;2025-02-28
+US;CT|6100|22062900680;Austin;EXCEL CONSTRUCTION SERVICES, L L C;EXC7152535;austin27.csv;comptable municipal;Paid · litige inconnu;USD;232196743;27;2025-01-29;2025-12-16
+US;CT|6100|22071800725;Austin;EXCEL CONSTRUCTION SERVICES, L L C;EXC7152535;austin27.csv;comptable municipal;Paid · litige inconnu;USD;36635935;3;2025-01-22;2025-06-05
+US;CT|6100|22082600851;Austin;AUSTIN UNDERGROUND INC;AUS8321418;austin27.csv;comptable municipal;Paid · litige inconnu;USD;38870074;2;2025-07-07;2025-08-27
+US;CT|6100|22110300053;Austin;M.A. SMITH CONTRACTING CO INC;SMI8307578;austin27.csv;comptable municipal;Paid · litige inconnu;USD;270873232;30;2025-01-28;2025-12-01
+US;CT|6100|22110700063;Austin;MWH CONSTRUCTORS INC;VS0000018981;austin27.csv;comptable municipal;Paid · litige inconnu;USD;3308267565;13;2025-01-07;2025-12-26
+US;CT|6100|22121300129;Austin;MAC INC;MON7153870;austin27.csv;comptable municipal;Paid · litige inconnu;USD;5674890;4;2025-02-20;2025-12-15
+US;CT|6100|23022400240;Austin;AUSTIN UNDERGROUND INC;AUS8321418;austin27.csv;comptable municipal;Paid · litige inconnu;USD;25936637;6;2025-01-22;2025-06-05
+US;CT|6100|23030300260;Austin;CASH CONSTRUCTION CO INC;CAS7125840;austin27.csv;comptable municipal;Paid · litige inconnu;USD;90857368;6;2025-01-22;2025-09-29
+US;CT|6100|23031300283;Austin;MUNIZ CONCRETE & CONTRACTING INC;MUN7143465;austin27.csv;comptable municipal;Paid · litige inconnu;USD;8884646;5;2025-01-14;2025-01-14
+US;CT|6100|23032800315;Austin;M.A. SMITH CONTRACTING CO INC;SMI8307578;austin27.csv;comptable municipal;Paid · litige inconnu;USD;204196125;10;2025-01-22;2025-07-10
+US;CT|6100|23080300599;Austin;FACILITIES REHABILITATION INC;FAC8317993;austin27.csv;comptable municipal;Paid · litige inconnu;USD;398789323;27;2025-01-08;2025-12-26
+US;CT|6100|23092600771;Austin;DENUCCI CONSTRUCTORS L L C;DEN8303211;austin27.csv;comptable municipal;Paid · litige inconnu;USD;1013935377;30;2025-01-28;2025-12-18
+US;CT|6100|23101600017;Austin;FACILITIES REHABILITATION INC;FAC8317993;austin27.csv;comptable municipal;Paid · litige inconnu;USD;61618863;2;2025-01-31;2025-11-05
+US;CT|6100|23102400031;Austin;CASH CONSTRUCTION CO INC;CAS7125840;austin27.csv;comptable municipal;Paid · litige inconnu;USD;360267709;15;2025-01-16;2025-09-10
+US;CT|6100|23110600054;Austin;MUNIZ CONCRETE & CONTRACTING INC;MUN7143465;austin27.csv;comptable municipal;Paid · litige inconnu;USD;78318398;11;2025-04-29;2025-11-24
+US;CT|6100|23110900064;Austin;DENUCCI CONSTRUCTORS L L C;DEN8303211;austin27.csv;comptable municipal;Paid · litige inconnu;USD;44253561;7;2025-01-31;2025-05-21
