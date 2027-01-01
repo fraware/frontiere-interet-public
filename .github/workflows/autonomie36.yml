@@ -1,0 +1,49 @@
+name: Reconstruction sans cache sur deux architectures
+on:
+  workflow_dispatch:
+  push:
+    branches: [programme/observations-36]
+    paths: [.github/workflows/autonomie36.yml, scripts/autonomie36.py]
+permissions:
+  contents: read
+jobs:
+  reprise:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            demande
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Vérifier la cible et reconstruire les témoins
+        run: |
+          uname -m
+          if [[ "$RUNNER_ARCH" == ARM64 ]]; then
+            test "$(uname -m)" = aarch64
+            sed -i 's/linux-x64/linux-arm64/g' scripts/machines24.py scripts/chronometre21.py scripts/reprise21.sh
+          else
+            test "$(uname -m)" = x86_64
+          fi
+          npm install --prefix "$RUNNER_TEMP/cli" --ignore-scripts --no-fund --no-audit npm@11.21.3
+          export PATH="$RUNNER_TEMP/cli/node_modules/.bin:$PATH"
+          ARCHIVE_27=preparer python -m scripts.machines24 "$RUNNER_TEMP/initial"
+          for app in agrements-assistants-maternels-et-familiaux suite.territoriale; do
+            curl -fsSL --retry 2 https://registry.npmjs.org/pg/-/pg-8.23.0.tgz -o "$RUNNER_TEMP/initial/$app/pg.tgz"
+          done
+          curl -fsSL --retry 2 https://registry.npmjs.org/typescript/-/typescript-4.6.3.tgz -o "$RUNNER_TEMP/initial/estime/typescript.tgz"
+      - name: Installer depuis des archives locales et remplacer un composant critique
+        run: |
+          failed=0
+          for app in agrements-assistants-maternels-et-familiaux estime suite.territoriale; do
+            sudo unshare --net bash -c 'ip link set lo up && exec runuser -u "$1" -- "$2" -m scripts.autonomie36 "$3" "$4"' _ "$(id -un)" "$(command -v python)" "$RUNNER_TEMP" "$app" || failed=1
+          done
+          exit "$failed"
