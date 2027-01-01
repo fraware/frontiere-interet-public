@@ -10,7 +10,7 @@ def adapter(root):
     versions = {x["nom"]: x["version"] for x in lire("communs32.csv")}
     c = {}
     for n in ("path-parse", "ms", "fast-deep-equal", "fast-json-stable-stringify"):
-        c[n] = 0
+        c[n] = []
         for p in root.glob("node_modules/**/" + n + "/package.json"):
             if (
                 p.parent.parent.name != "node_modules"
@@ -28,11 +28,13 @@ def adapter(root):
                 raise ValueError(n)
             shutil.copyfile("scripts/adaptateurs35.cjs", p.parent / "adaptateurs35.cjs")
             main.write_text(f"module.exports=require('./adaptateurs35.cjs')['{n}'];\n")
-            c[n] += 1
+            c[n].append(str(p.parent.relative_to(root)))
         if not c[n]:
             raise ValueError(n)
     subprocess.run(
-        ["node", str(Path("scripts/contrat35.cjs").resolve())], cwd=root, check=True
+        ["node", str(Path("scripts/contrat35.cjs").resolve()), json.dumps(c)],
+        cwd=root,
+        check=True,
     )
     print("SUB35 " + json.dumps(c), flush=True)
 

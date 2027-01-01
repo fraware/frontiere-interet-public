@@ -1,9 +1,14 @@
 'use strict';
 const assert=require('node:assert/strict');
-const load=require('node:module').createRequire(process.cwd()+'/package.json');
+const path=require('node:path');
+const copies=JSON.parse(process.argv[2]);
+const load=k=>require(path.resolve(copies[k][0]));
 for(const k of Object.keys(require('./adaptateurs35.cjs'))){
-  const f=load(k);
-  assert.equal(f,require(require('node:path').dirname(load.resolve(k))+'/adaptateurs35.cjs')[k]);
+  assert.ok(copies[k].length);
+  for(const dir of copies[k]){
+    const loader=require('node:module').createRequire(path.resolve(dir,'..','..','package.json'));
+    assert.equal(loader(k),require(path.resolve(dir,'adaptateurs35.cjs'))[k]);
+  }
 }
 for(const s of ['/','/a','a/','/a/b/'])assert.equal(load('path-parse')(s).dir,s.slice(0,s.lastIndexOf('/')));
 assert.equal(load('ms')('1w'),604800000);
