@@ -1,0 +1,14 @@
+reference;date;denomination;siren_candidat;siret_etablissement;qualification;source
+11/023;2011-02-07;COMPTOIR LYONNAIS;956500367;;nom commercial compatible, titulaire non prouvé;lampes33.csv
+13/011;2013-02-13;CODEP ELECTRICITE;;;identité non corroborée;lampes33.csv
+14/124;2015-01-13;SONEPAR SUD-EST;956500367;;correspondance de dénomination;lampes33.csv
+16/149;2016-12-14;SONEPAR;;;enseigne seule;lampes33.csv
+18-177774;2019-01-02;inconnue;;;consultation sans attribution identifiée;avis30.csv
+21/011;2021-02-10;SONEPAR SUD-EST;956500367;95650036700670;nom et adresse concordants, établissement candidat;attributions31.csv
+Lyon;2022-04-01;SONEPAR FRANCE DISTRIBUTION;824484653;82448465304253;création à la même adresse;https://recherche-entreprises.api.gouv.fr/search?q=Sonepar%20France%20Distribution%20112%20Jean%20Jaures%20Lyon
+Projet;2022-04-26;SONEPAR SUD-EST;956500367;;projet d’absorption par 824484653;https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202200812663
+Fusion;2022-06-01;SONEPAR FRANCE DISTRIBUTION;824484653;;fusion rapportée avec effet rétroactif au 1er janvier;https://www.pappers.fr/entreprise/sonepar-france-326769379/comptes/SONEPAR%20FRANCE%20-%20Comptes%20sociaux%202022%2014-08-2023.pdf#page=44
+Radiation;2022-07-07;SONEPAR SUD-EST;956500367;;publication de la radiation;https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:B202201312973
+22/161;2022-12-30;SONEPAR;824484653;82448465304253;adresse lyonnaise et calendrier compatibles, attribution juridique à confirmer;attributions31.csv
+2026F00033;2026-02-25;SONEPAR FRANCE DISTRIBUTION;824484653;82448465300012;déclaration nationale, rang 135415 de 2026;bourg32.csv
+25/165;2026-03-04;SONEPAR France DISTRIBUTION;824484653;82448465300012;dénomination et siège concordants, dates et plafonds à rapprocher;attributions31.csv

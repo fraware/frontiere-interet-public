@@ -1,0 +1,21 @@
+dossier;date;evenement;montant_euros;portee;source;repere
+2514863;2022-06-24;Notification;151654.71;montant national;liaisons34.csv;552024
+2514863;2022-06-24;Notification;155650.71;maximum municipal;finance/paris.csv;20222022T04154
+2514863;2023-02-08;Réception;;tranche ferme uniquement;justice33.csv;point 1
+2514863;2023-03-30;Avenant;;tranche ferme, montant inconnu;justice33.csv;point 1
+2514863;2024-01-02;Facture 240102432;26800.60;tranche optionnelle 1;justice33.csv;point 1
+2514863;2024-05-27;Règlement;17824.00;après actualisation;justice33.csv;point 1
+2514863;2024-06-03;Décompte;;accepté et signé;justice33.csv;point 1
+2514863;2024-10-16;Solde;27426.94;règlement rapporté;justice33.csv;point 1
+2514863;2025-05-23;Mandat;3370.34;garantie optionnelle;justice33.csv;point 7
+2514863;2025-06-03;Mandat;5968.70;garantie ferme;justice33.csv;point 7
+2514863;2025-06-20;Mandat;1459.24;intérêts et recouvrement, détail incomplet;justice33.csv;points 6 et 7
+2502490;2022-04-26;Notification;1315793.25;lot 3 HT;finance/smt763.pdf;page 2
+2502490;2023-06-29;Demandes de paiement;;aucun montant isolé;justice33.csv;point 1
+2502490;2023-07-11;Réception;;travaux;justice33.csv;point 1
+2502490;2023-08-28;Levée des dernières réserves;;travaux;justice33.csv;point 1
+2502490;2024-01-10;Avenant 2;;notification, effet financier non précisé;finance/smt543.pdf;page 2
+2502490;2025-01-15;Décompte général définitif;;maître d’ouvrage;justice33.csv;point 1
+2502490;2025-02-13;Signature et facture;42394.34;solde TTC, Chorus;justice33.csv;point 1
+2502490;2025-04-18;Mise en demeure;;reçue le 25 avril;justice33.csv;point 1
+2502490;2025-06-02;Règlement;42394.34;principal TTC rapporté par le juge;justice33.csv;point 4

@@ -1,0 +1,120 @@
+[
+  {
+    "machine": "runnervm0bzw9",
+    "systeme": "7.0.0-1020-azure",
+    "id": "agrements-assistants-maternels-et-familiaux",
+    "archive": "25893fa9fdba61d98d6e4ede6fdbcb3d3542862f72b69fc6491c46e69b5b55a6",
+    "node": "v26.12.1",
+    "npm": "11.21.3",
+    "preparation_s": 0.02,
+    "installation_s": 5.41,
+    "construction_et_base_s": "",
+    "controle_s": 3.78,
+    "total_s": 9.21,
+    "code": 0
+  },
+  {
+    "machine": "runnervm0bzw9",
+    "systeme": "7.0.0-1020-azure",
+    "id": "estime",
+    "archive": "4bf9eb17931ba7d4f6b47f2d1c5d4c43ae01264cf0d815d261bc0993a6973fab",
+    "node": "v24.24.0",
+    "npm": "11.21.3",
+    "preparation_s": 0.17,
+    "installation_s": 17.83,
+    "construction_et_base_s": 39.65,
+    "controle_s": 0.2,
+    "total_s": 57.85,
+    "code": 0
+  },
+  {
+    "machine": "runnervm0bzw9",
+    "systeme": "7.0.0-1020-azure",
+    "id": "suite.territoriale",
+    "archive": "b135d7f15d658116f3b9622ddaff0160d94a58b25e3bb6bf40ea849a4d5ff231",
+    "node": "v24.24.0",
+    "npm": "11.21.3",
+    "preparation_s": 0.42,
+    "installation_s": 19.72,
+    "construction_et_base_s": 19.3,
+    "controle_s": 2.53,
+    "total_s": 41.97,
+    "code": 0
+  },
+  {
+    "path-parse": [
+      "node_modules/path-parse"
+    ],
+    "ms": [
+      "node_modules/ms"
+    ],
+    "fast-deep-equal": [
+      "node_modules/fast-deep-equal"
+    ],
+    "fast-json-stable-stringify": [
+      "node_modules/fast-json-stable-stringify"
+    ]
+  },
+  {
+    "architecture": "arm64",
+    "id": "agrements-assistants-maternels-et-familiaux",
+    "archive": "25893fa9fdba61d98d6e4ede6fdbcb3d3542862f72b69fc6491c46e69b5b55a6",
+    "preparation_s": 0.02,
+    "installation_s": 3.89,
+    "construction_et_base_s": "",
+    "controle_s": 3.77,
+    "total_s": 7.68,
+    "code": 0
+  },
+  {
+    "path-parse": [
+      "node_modules/path-parse"
+    ],
+    "ms": [
+      "node_modules/mocha/node_modules/ms",
+      "node_modules/send/node_modules/ms"
+    ],
+    "fast-deep-equal": [
+      "node_modules/fast-deep-equal"
+    ],
+    "fast-json-stable-stringify": [
+      "node_modules/fast-json-stable-stringify"
+    ]
+  },
+  {
+    "architecture": "arm64",
+    "id": "estime",
+    "archive": "4bf9eb17931ba7d4f6b47f2d1c5d4c43ae01264cf0d815d261bc0993a6973fab",
+    "preparation_s": 0.16,
+    "installation_s": 12.92,
+    "construction_et_base_s": 40.37,
+    "controle_s": 0.2,
+    "total_s": 53.66,
+    "code": 0
+  },
+  {
+    "path-parse": [
+      "node_modules/path-parse"
+    ],
+    "ms": [
+      "node_modules/ms"
+    ],
+    "fast-deep-equal": [
+      "node_modules/fast-deep-equal"
+    ],
+    "fast-json-stable-stringify": [
+      "node_modules/fast-json-stable-stringify"
+    ]
+  },
+  {
+    "architecture": "arm64",
+    "id": "suite.territoriale",
+    "archive": "b135d7f15d658116f3b9622ddaff0160d94a58b25e3bb6bf40ea849a4d5ff231",
+    "preparation_s": 0.43,
+    "installation_s": 15.13,
+    "construction_et_base_s": 20.26,
+    "controle_s": 2.54,
+    "total_s": 38.36,
+    "code": 0
+  }
+]
