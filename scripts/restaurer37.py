@@ -119,6 +119,12 @@ def reconstruire(d, arch):
         (modules / "pg/package.json").write_text(
             json.dumps({"name": "pg", "main": "index.js", "version": "0.0.0-local"})
         )
+        mocha = root / ".mocharc.json"
+        opts = json.loads(mocha.read_text())
+        if "require" in opts:
+            raise ValueError("Préchargement déjà défini")
+        opts["require"] = ["./node_modules/pg/index.js"]
+        mocha.write_text(json.dumps(opts))
         (root / "pilotage37.log").symlink_to(d / "requêtes37")
 
     echecs = []
