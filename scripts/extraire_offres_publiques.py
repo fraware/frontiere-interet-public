@@ -26,7 +26,8 @@ DIR = RACINE / "institutionnel" / "besoins_publics"
 REPERTOIRE = DIR / "offres_postes"
 MANIFESTE = DIR / "manifest_offres_postes.json"
 LIMITE_BRUTE = 190_000_000
-MAX_LIGNES = 300_000
+# Le fichier du 22 novembre 2026 contient 330 820 lignes. Garder la limite en octets.
+MAX_LIGNES = 400_000
 CLES = {
     "Référence": ("reference", 180),
     "Organisme de rattachement": ("organisme", 240),

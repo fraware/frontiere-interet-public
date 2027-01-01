@@ -3,7 +3,7 @@ name: "Besoins publics : emploi et marchés"
 on:
   push:
     branches: [programme/observations-30, main]
-    paths: [.github/workflows/collecte-besoins-publics.yml, scripts/proposition30.py]
+    paths: [.github/workflows/collecte-besoins-publics.yml, scripts/proposition30.py, scripts/extraire_offres_publiques.py]
   workflow_dispatch:
   schedule:
     - cron: "23 3,9,15,21 * * *"
