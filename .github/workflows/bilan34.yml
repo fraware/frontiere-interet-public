@@ -1,0 +1,36 @@
+name: Bilan des sept jours
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 1 9 1 *'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bilan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - id: date
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" != schedule || "$(date -u +%F)" == 2027-01-09 ]]; then
+            echo "active=oui" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v7
+        if: steps.date.outputs.active == 'oui'
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            demande
+      - if: steps.date.outputs.active == 'oui'
+        run: python3 -m scripts.bilan34 bilan
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@v7
+        if: steps.date.outputs.active == 'oui'
+        with:
+          name: bilan-34
+          path: bilan
+          retention-days: 90
+          if-no-files-found: error
