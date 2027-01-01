@@ -2,7 +2,7 @@
 
 Capacités scientifiques et techniques des administrations françaises
 
-[Dimensionner la réserve de compétences](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/arbitrage36.html#reserve36) · [Étude du cycle 36](demande/ETUDE_36.md) · [Sources et reproduction](demande/REPRODUIRE_36.md)
+[Planifier la formation](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.site/arbitrage37.html#apprentissage37) · [Étude du cycle 37](demande/ETUDE_37.md) · [Sources et reproduction](demande/REPRODUIRE_37.md)
 
 Une collectivité envisage de reprendre une activité confiée à un prestataire. Quelle information mérite d’être achetée avant de choisir ? Le comparateur permet de commander une première étude, puis de décider selon son résultat si une seconde vaut son prix.
 
