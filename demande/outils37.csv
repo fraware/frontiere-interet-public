@@ -1,0 +1,9 @@
+nom;version;source;integrite
+@embedded-postgres/linux-arm64;18.7.0-beta.19;https://registry.npmjs.org/@embedded-postgres/linux-arm64/-/linux-arm64-18.7.0-beta.19.tgz;sha512-8Vf8dz6zlaU6KkohjHbMWN4T7/ptHfRIcWP0kh7PTpnXUxAgPGOZAMvud9MFWloM9cEqpHkCYyhWTaXrQodaig==
+@embedded-postgres/linux-x64;18.7.0-beta.19;https://registry.npmjs.org/@embedded-postgres/linux-x64/-/linux-x64-18.7.0-beta.19.tgz;sha512-AtioykrKVZ5N+LNJWnxt1GW3p7yol7/s5nfcvnIpYR6jlCk+c3hHyHgc2c4tK5yeXC/+0uS1Wt53giu22C2yOA==
+node-linux-arm64;24.24.0;https://registry.npmjs.org/node-linux-arm64/-/node-linux-arm64-24.24.0.tgz;sha512-pxQg6NSyNSbDkc/kp1M+AiVWL5piml+GwA7qVlho/cwdJ/7EHbxWGlyM4rnaDtsSN6opRIRQb3mt0tzoslDotQ==
+node-linux-arm64;26.12.1;https://registry.npmjs.org/node-linux-arm64/-/node-linux-arm64-26.12.1.tgz;sha512-8Oxs6Y7rDcKufVIM/zYRSwytj46WOrZk7yFCLTKDcs17bBjAeD9HMAqo97hMfMyxozIud0S4vZCs5WB/3iavNQ==
+node-linux-x64;24.24.0;https://registry.npmjs.org/node-linux-x64/-/node-linux-x64-24.24.0.tgz;sha512-xYN4A7XAcYxmqIBttSk7fqc+bJzsZoID7vOkRt0Q15P21Sjc9NdoOQWk94YYs8LQNaCUhN7P0Kz0quC7Q6+/TA==
+node-linux-x64;26.12.1;https://registry.npmjs.org/node-linux-x64/-/node-linux-x64-26.12.1.tgz;sha512-jk5LMAmgHlPlPMWpsUrSOqNaEZG+11UNd35hWQ+p5/XGaelWuTqJ69IcAy/5xtPPN4d5ZRBNOGB6gLMCh2kL9A==
+npm;11.21.3;https://registry.npmjs.org/npm/-/npm-11.21.3.tgz;sha512-5Cf+jE+XctbhH/zjOOqXC+ity7eec/Tkk4Ql38tf6w+1htp2wYPHmE4c1R1Es3DY227Ac14+SLrlYJwkBicbTg==
+postgres;3.4.7;https://registry.npmjs.org/postgres/-/postgres-3.4.7.tgz;sha512-Jtc2612XINuBjIl/QTWsV5UvE8UHuNblcO3vVADSrKsrc6RqGX6lOW1cEo3CM2v0XG4Nat8nI+YM7/f26VxXLw==
