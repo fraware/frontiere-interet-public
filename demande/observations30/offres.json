@@ -1,0 +1,31 @@
+{
+  "cellules_tronquees": 4657,
+  "couverture_integrale_du_csv": false,
+  "doublons_identiques": 957,
+  "empreintes_partitions": {
+    "lot_00.jsonl": "00f1fb8669a69d58e19b82992bfcd6a9392ad5b67331ec85e96ab0b26f753480",
+    "lot_01.jsonl": "445abfc22ddd5983de58f715b32dff6f907e0430cd37f3aef963923c232ecdd6",
+    "lot_02.jsonl": "9581b1db745091b726d6380ae9484a38969bf1277b7f4d2a2e86af82d7dd6ee5",
+    "lot_03.jsonl": "399b85ea745d049450d7b180b043e88693a2f72d39a6d6f1e88801b6f16cdd72",
+    "lot_04.jsonl": "bdd6398b7307de712b2f268efc5b8e89135e5139ac8d2194d97befb105e2cf47",
+    "lot_05.jsonl": "d5f1fc0d402543cca0fc7491f77437e92dfb14907535a2f8370a101abcd93ebd",
+    "lot_06.jsonl": "9acadbc5b3c7806f2c80b4b6bd3bb4ea0c85b08c78e7f667967d561fd930f120",
+    "lot_07.jsonl": "632bc0d02dbb7f379bdc1a5355b1453d58bb6b00771a733db7fda72a7a2baf26",
+    "lot_08.jsonl": "9e62aaf1fe85ada1302a01eec535bf6403121fb7e1158da2dd4cfa22d3176da3",
+    "lot_09.jsonl": "da394da1d55dbac4317133b41cf65c0ab02e92348c46a92cbc4f8be765a8c4d2",
+    "lot_0a.jsonl": "c834b47437125db57922c4d72f5f7236d3588cc91091d4836b944db93e31c8e9",
+    "lot_0b.jsonl": "516790fff84594df7b3e0aac36a23a529cc32cba21c7639ab35683220ec48253",
+    "lot_0c.jsonl": "f14d840346b4b3d0c18c9e28248ce5ebe49cf3961b0d65ae0fca3bc7fbba3f87",
+    "lot_0d.jsonl": "64cab21f5c87d75889361ae12f8e153ac07067598f983c75558a1f73dbeca5d1",
+    "lot_0e.jsonl": "ea9f48344632058fabb00e43227e06d72bd39baacff4dd37a8bc5e740e94b801",
+    "lot_0f.jsonl": "caeb60b6278811ca1d041d512fa7374564bcb9ab72646d82529da5077dc4e0f4"
+  },
+  "lignes_lues": 330820,
+  "lignes_sans_reference": 0,
+  "offres_distinctes": 329863,
+  "references_avec_plusieurs_variantes": 1439,
+  "references_distinctes": 327400,
+  "sha256": "30efe052334e9f16d8b265dd84bf2beaaad5c3de7be9481e4daa29568e5cccc1",
+  "source": "https://static.data.gouv.fr/resources/les-offres-diffusees-sur-choisir-le-service-public/20261123-070111/offres-datagouv-20261122.csv",
+  "variantes_supplementaires_de_reference": 2463
+}

@@ -22,7 +22,17 @@ def test_structures_de_recherche_n_ecrivent_plus_directement_sur_main():
 def test_surveillance_conserve_le_signal_d_incident_sans_ecriture_directe():
     contenu = workflow("surveillance-institutionnelle.yml")
     assert "git push" not in contenu
-    assert "scripts/publier_mise_a_jour_institutionnelle.py --source surveillance --publier" in contenu
+    assert "contents: read" in contenu
+    assert ": write" not in contenu
+    assert "--publier" not in contenu
+    assert "gh pr merge" not in contenu
+    assert "git push" not in contenu
+    assert "GH_TOKEN" not in contenu
+    assert "persist-credentials: false" in contenu
+    assert "cancel-in-progress: false" in contenu
+    assert contenu.index("--source surveillance") < contenu.index("scripts.proposition30 surveillance") < contenu.index("actions/upload-artifact")
+
+
     assert "persist-credentials: false" in contenu
     assert "steps.surveillance.outputs.code == '2'" in contenu
     assert "      - name: Signaler une source critique indisponible" in contenu

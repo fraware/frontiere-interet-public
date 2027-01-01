@@ -29,11 +29,13 @@ def test_chaine_programmee_et_seule_habilitee_pour_ces_trois_sources():
     contenu = procedure("preparer-proposition-referentiel.yml")
     assert 'cron: "47 5 * * *"' in contenu
     assert "cancel-in-progress: false" in contenu
-    assert "contents: write" in contenu
-    assert "pull-requests: write" in contenu
-    assert "actions: write" in contenu
+    assert "contents: read" in contenu
+    assert ": write" not in contenu
+    assert "--publier" not in contenu
+    assert "gh pr merge" not in contenu
+    assert "git push" not in contenu
+    assert "GH_TOKEN" not in contenu
     assert "persist-credentials: false" in contenu
-    assert "scripts/publier_mise_a_jour_institutionnelle.py --source referentiel --publier" in contenu
-    assert "git push origin HEAD:main" not in contenu
-    assert "if: ${{ github.event_name == 'schedule' || inputs.publier }}" in contenu
-    assert "if: ${{ github.event_name != 'schedule' && !inputs.publier }}" in contenu
+    assert "cancel-in-progress: false" in contenu
+    assert contenu.index("--source referentiel") < contenu.index("scripts.proposition30 referentiel") < contenu.index("actions/upload-artifact")
+    assert 'cron: "47 5 * * *"' in contenu

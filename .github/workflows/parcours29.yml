@@ -4,8 +4,8 @@ on:
   schedule:
     - cron: '17 */6 * * *'
   push:
-    branches: [programme/continuite-29, main]
-    paths: [.github/workflows/parcours29.yml, scripts/sonder29.py]
+    branches: [programme/observations-30, main]
+    paths: [.github/workflows/parcours29.yml, scripts/sonder29.py, scripts/sondes30.py]
 permissions:
   contents: read
 jobs:
@@ -32,7 +32,7 @@ jobs:
         with:
           name: parcours-${{ matrix.os }}
           path: parcours.json
-          retention-days: 60
+          retention-days: 90
       - run: |
           python3 - <<'PY'
           import json,sys
@@ -43,3 +43,25 @@ jobs:
           if len(t)!=3 or all(x["etat"]!="contrôlé" for x in t) or any(x["etat"]!="contrôlé" and x["resultat"]!="HTTP 403" for x in t):
               sys.exit("Contrôle incomplet, comparer les postes avant de conclure")
           PY
+  rapprochement:
+    needs: lecture
+    if: always() && github.repository == 'fraware/frontiere-interet-public'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: parcours-*
+          path: observations
+      - run: python3 -m scripts.sondes30 observations | tee rapprochement.json
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bilan-parcours
+          path: rapprochement.json
+          retention-days: 90
+          if-no-files-found: error

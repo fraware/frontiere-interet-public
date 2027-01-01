@@ -44,15 +44,16 @@ def test_la_procedure_ne_publie_jamais_sans_ordre_explicite():
     chemin = RACINE / ".github/workflows/preparer-proposition-referentiel.yml"
     texte = chemin.read_text(encoding="utf-8")
     assert "  workflow_dispatch:" in texte
-    assert "default: false" in texte
-    assert 'cron: "47 5 * * *"' in texte
-    assert "  push:" not in texte
+    assert "contents: read" in texte
+    assert ": write" not in texte
+    assert "--publier" not in texte
+    assert "gh pr merge" not in texte
+    assert "git push" not in texte
+    assert "GH_TOKEN" not in texte
     assert "persist-credentials: false" in texte
     assert "cancel-in-progress: false" in texte
-    assert "if: ${{ github.event_name != 'schedule' && !inputs.publier }}" in texte
-    assert "if: ${{ github.event_name == 'schedule' || inputs.publier }}" in texte
-    assert "scripts/publier_mise_a_jour_institutionnelle.py --source referentiel --publier" in texte
-    assert "git push" not in texte
+    assert texte.index("--source referentiel") < texte.index("scripts.proposition30 referentiel") < texte.index("actions/upload-artifact")
+    assert 'cron: "47 5 * * *"' in texte
 
 
 def test_importations_liees_executees_dans_un_ordre_fixe():

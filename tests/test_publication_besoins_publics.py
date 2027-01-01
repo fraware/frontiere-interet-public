@@ -42,13 +42,13 @@ def test_cadence_et_controles_des_sources_de_besoins():
     f = (RACINE / ".github/workflows/collecte-besoins-publics.yml").read_text(encoding="utf-8")
     assert 'cron: "23 3,9,15,21 * * *"' in f
     assert "scripts/collecter_besoins_publics.py" in f
-    assert "scripts/publier_mise_a_jour_institutionnelle.py --source besoins --publier" in f
-    assert "gh run watch" in f
-    fusion = f.index('gh pr merge "$BRANCHE"')
-    relance = f.index("gh workflow run index-boamp-historique.yml")
-    assert fusion < relance
-    assert '--ref main' in f
-    assert all(name in f for name in ("Python 3.11", "Python 3.12", "Conteneur"))
-    assert "institutionnel/besoins_publics/annonces_boamp.json" in f
-    assert "git push origin HEAD:main" not in f
+    assert "contents: read" in f
+    assert ": write" not in f
+    assert "--publier" not in f
+    assert "gh pr merge" not in f
+    assert "git push" not in f
+    assert "GH_TOKEN" not in f
     assert "persist-credentials: false" in f
+    assert "cancel-in-progress: false" in f
+    assert f.index("--source besoins") < f.index("scripts.proposition30 besoins") < f.index("actions/upload-artifact")
+    assert "scripts/collecter_historique_boamp.py" in f
