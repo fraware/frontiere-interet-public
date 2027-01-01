@@ -407,6 +407,20 @@
       "titre": "Entreprises, participez au webinaire proposé par la DAE, la Mission French Tech et l’UGAP le 24 septembre 2026 !"
     },
     {
+      "categorie_source": "communication_institutionnelle",
+      "date_publication": "2026-12-23T14:01:05+00:00",
+      "description": "📢 L’ANR lance l’édition 2027 du programme #SRSEI, afin de renforcer la candidature de réseaux de recherche déjà constitués et coordonnés par un partenaire français dans la 2e étape d’un appel collaboratif européen ou international. 📆 ouvert en continu jusqu’au 30/11/2027 ➡ https://anr.fr/SRSEI-2027",
+      "empreinte_contenu": "dd5c7983c981be9e8d3ad6d06e591715d6bf031419bf2932aafdbf1b925ca0cc",
+      "identifiant_publication": "0e0794547521b42284d9e43a1ff98a1138d9adee5b60be7291cc750cca2633d2",
+      "lien": "https://bsky.app/profile/agencerecherche.bsky.social/post/3n5dq4ue2d42i",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_bluesky",
+      "titre": "📢 L’ANR lance l’édition 2027 du programme #SRSEI, afin de renforcer la candidature de réseaux de recherche déjà constitués et coordonnés par un partenaire français dans la 2e étape d’un appel collaboratif européen ou international. 📆 ouvert en continu jusqu’au"
+    },
+    {
       "categorie_source": "actualite_administrative",
       "date_publication": "2026-12-03T23:00:00+00:00",
       "description": "Suite aux violences urbaines et aux dégradations survenues le 17 octobre 2026, un nouveau dispositif de soutien financier est mis en place. Il vise à soutenir les petites entreprises et est mobilisable à partir du 21 novembre 2026.",
@@ -470,6 +484,20 @@
       "titre": "L’aide au carburant pour les entreprises du bâtiment et des travaux publics est prolongée"
     },
     {
+      "categorie_source": "achats_publics",
+      "date_publication": null,
+      "description": "",
+      "empreinte_contenu": "03228de9b5b0699bdb91dfb144a9aa3989e7560711633d5f3f01e02139a488c2",
+      "identifiant_publication": "0ffbcbc4857a04a98c5b515f442a8acbf22ca74f298c57552bb7b79cf4427cbe",
+      "lien": "https://www.economie.gouv.fr/dae/entreprises-participez-lenquete-de-la-direction-des-achats-de-letat",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_achats_etat",
+      "titre": "Entreprises, participez à l’enquête de la direction des achats de l’État !"
+    },
+    {
       "categorie_source": "actualite_recherche",
       "date_publication": "2026-07-23T09:34:31+00:00",
       "description": "Six ans après sa création, le Réseau science ouverte des agences de financement françaises qui rassemble l’Agence de la transition écologique (ADEME), l’Agence nationale de la recherche (ANR), l'ANRS Maladies infectieuses émergentes (ANRS MIE), l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses), l’Institut national du cancer (INCa), et la Fondation pour la recherche médicale (FRM) organise une rencontre à l’UNESCO le mercredi 23 septembre à parti",
@@ -482,6 +510,20 @@
       "observe_initialement_le": "2026-10-12T21:58:28+00:00",
       "source_id": "anr_actualites",
       "titre": "Science ouverte : Rencontres du Réseau science ouverte des agences de financement françaises"
+    },
+    {
+      "categorie_source": "communication_institutionnelle",
+      "date_publication": "2026-12-30T08:30:13+00:00",
+      "description": "📢 L’ANR a lancé le programme Percée JCJC 2027 pour les lauréates et lauréats de projets JCJC (jeunes chercheurs jeunes chercheuses) souhaitant déposer un projet à un appel monobénéficiaire de l’ERC. 📅 jusqu’au 04/03/2027 à 15h ➡ https://anr.fr/Percee-JCJC-2027",
+      "empreinte_contenu": "58958cb4ed38e5577d621c5e6c2010eeedf8354bb6094fe60caccbc5ebefce6d",
+      "identifiant_publication": "106803682fb9d17cc5d0af8662328aeb63db6fd96a309943832176efd254d001",
+      "lien": "https://bsky.app/profile/agencerecherche.bsky.social/post/3n5uqvo3ecg2m",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_bluesky",
+      "titre": "📢 L’ANR a lancé le programme Percée JCJC 2027 pour les lauréates et lauréats de projets JCJC (jeunes chercheurs jeunes chercheuses) souhaitant déposer un projet à un appel monobénéficiaire de l’ERC. 📅 jusqu’au 04/03/2027 à 15h ➡ https://anr.fr/Percee-JCJC-2027"
     },
     {
       "categorie_source": "achats_publics",
@@ -580,6 +622,20 @@
       },
       "source_id": "service_public_pro",
       "titre": "Création d’une procédure simplifiée de recouvrement des créances commerciales incontestées"
+    },
+    {
+      "categorie_source": "actualite_ministerielle",
+      "date_publication": null,
+      "description": "Une consultation du public est ouverte du 6 janvier au 27 janvier 2027 sur un projet de décret codifiant les dispositions réglementaires du code minier concernant le « régime légal des carrières » et les « fouilles et levés géophysiques »",
+      "empreinte_contenu": "44f78d5ad769711cb0b90f3e33997f3d712d05c76c177de181bb387ac868b6e8",
+      "identifiant_publication": "11b6b7cc2159e621af30225b4160c30c5cc14aacbe58ac7f3aee61f5617808f3",
+      "lien": "https://www.economie.gouv.fr/actualites/projet-de-decret-codifiant-les-dispositions-reglementaires-du-code-minier-concernant-le-regime-legal-des-carrieres-et-les-fouilles-et",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_actualites",
+      "titre": "Projet de décret codifiant les dispositions réglementaires du code minier concernant le « régime légal des carrières » et les « fouilles et levés géophysiques"
     },
     {
       "categorie_source": "actualite_administrative",
@@ -687,6 +743,20 @@
       "titre": "La durée des arrêts de travail plafonnée depuis le 1er septembre"
     },
     {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-24T09:54:04+00:00",
+      "description": "",
+      "empreinte_contenu": "e29c023994b8b656c1570d8277e746225afcfe6ccdcff9f5c2095ca38ea6f580",
+      "identifiant_publication": "15e95c65f3c1392dc9f063f505c9365e6eab12a725fe4dff1c55c2e392075eec",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Arrêté du 21 décembre 2026 portant nomination du commissaire du Gouvernement auprès de certains centres techniques industriels"
+    },
+    {
       "categorie_source": "actualite_administrative",
       "date_publication": "2026-06-03T22:00:00+00:00",
       "description": "Depuis l’effectivité de la loi Pacte en 2023 et la création du RNE , les documents de référence que sont l’ extrait Kbis et l’attestation RNE peuvent être confondus en raison de leurs objectifs similaires. Cependant, ces deux documents détiennent des différences sur certains points.",
@@ -748,6 +818,20 @@
       "observe_initialement_le": "2026-12-20T18:49:09+00:00",
       "source_id": "anr_actualites",
       "titre": "Le CNRS, l’ANR, IMRA Europe et Université Côte d’Azur officialisent le lancement de la Chaire industrielle UMAI"
+    },
+    {
+      "categorie_source": "communication_institutionnelle",
+      "date_publication": "2026-12-23T14:33:32+00:00",
+      "description": "📢L’ANR lance J-MRSEI 2027 pour les lauréats ou responsables scientifiques français de projets PRCI ou internationaux cofinancés par l’ANR qui souhaitent déposer, en tant que coordinateur, un projet à un appel européen ou international 📆ouvert en continu jusqu’au 30/11/2027 ➡ anr.fr/fr/detail/ca...",
+      "empreinte_contenu": "82ff00ab7e85ff958b2f9c4b28541c4fb9a0854ad4eaee2cb50efaaa8ab7ed97",
+      "identifiant_publication": "16649c59198499e9a7f54492338a21c872bd438ace5bed9102884b214c4f84d7",
+      "lien": "https://bsky.app/profile/agencerecherche.bsky.social/post/3n5drwux4mc2i",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_bluesky",
+      "titre": "📢L’ANR lance J-MRSEI 2027 pour les lauréats ou responsables scientifiques français de projets PRCI ou internationaux cofinancés par l’ANR qui souhaitent déposer, en tant que coordinateur, un projet à un appel européen ou international 📆ouvert en continu jusqu’"
     },
     {
       "categorie_source": "communication_institutionnelle",
@@ -848,6 +932,20 @@
       "titre": "Financement du terrorisme : Tracfin organise un séminaire international"
     },
     {
+      "categorie_source": "actualite_ministerielle",
+      "date_publication": null,
+      "description": "Revalorisation du barème de l’impôt sur le revenu, abaissement du plafond de l’abattement fiscal des retraités, élargissement du prêt à taux zéro (PTZ), nouveau calendrier du chèque énergie, hausse du taux du PEL… Découvrez les principales mesures du budget 2027 et les autres changements qui concernent votre quotidien.",
+      "empreinte_contenu": "0067a2e7056d2c7011cf7412a851bb86d54435d50ada8c8e160700a93dc0ece8",
+      "identifiant_publication": "195d78e7144e89816c4497e88a369820550d2d838a02ab63bac6b99c1a724d29",
+      "lien": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_actualites",
+      "titre": "Particuliers : ce qui change au 1er janvier 2027"
+    },
+    {
       "categorie_source": "actualite_recherche",
       "date_publication": "2026-11-17T16:20:01+00:00",
       "description": "Le 13 novembre 2026, en marge de la COP31 qui se tient à Antalya en Turquie du 9 au 20 novembre, la Commission européenne, le Wellcome Trust et neuf agences de financement de la recherche issues des cinq continents ont lancé la Multilateral Initiative on Climate & Health Research Funding, la première alliance mondiale de bailleurs de fonds publics et multilatéraux dédiée à la recherche sur les liens entre climat et santé. Le secrétariat de cette alliance sera coordonné par l’ANR.",
@@ -902,6 +1000,20 @@
       "observe_initialement_le": "2026-10-12T21:58:28+00:00",
       "source_id": "economie_actualites",
       "titre": "Crise au Moyen-Orient : toutes les mesures de soutien économique"
+    },
+    {
+      "categorie_source": "actualite_administrative",
+      "date_publication": "2026-09-21T22:00:00+00:00",
+      "description": "L’indice des loyers commerciaux (ILC), l'indice des loyers des activités tertiaires (ILAT) et l'indice du coût de la construction (ICC) sont utilisés pour calculer l’évolution du loyer lors de la révision triennale ou annuelle des loyers des baux commerciaux et des baux professionnels. Ils sont également utilisés pour calculer le loyer lors du renouvellement du bail.",
+      "empreinte_contenu": "b10a29a8134d289afb171dd319430d3c07be23f40e1c15626edfe2ccbe888f63",
+      "identifiant_publication": "1a95a56309d5aa5e7de0a72519294bea95c00f63d071836c6196186788f28f07",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A18980?xtor=RSS-112",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "service_public_pro",
+      "titre": "Révision des baux commerciaux et professionnels : les indices du 3e trimestre 2026 sont parus"
     },
     {
       "categorie_source": "appel_a_projets",
@@ -1088,6 +1200,20 @@
     {
       "categorie_source": "actualite_ministerielle",
       "date_publication": null,
+      "description": "Vous avez acheté un véhicule neuf ou d’occasion dans un autre pays de l’Union européenne (UE) ? Pour obtenir votre carte grise, vous aurez besoin d’un quitus fiscal. De quoi s'agit-il ? Comment l'obtenir ? On vous répond.",
+      "empreinte_contenu": "b1116246a428e04215fc625365f1314b96f65488efa41786da4684f3b655ffbc",
+      "identifiant_publication": "268e99cddf04723f374a1f45debd2f989cbfe596db8ac99994f07a5fc76ef55f",
+      "lien": "https://www.economie.gouv.fr/particuliers/voyager-et-se-deplacer/achat-dun-vehicule-dans-un-autre-pays-de-lue-comment-obtenir-un-quitus-fiscal",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_actualites",
+      "titre": "Achat d'un véhicule dans un autre pays de l'UE : comment obtenir un quitus fiscal ?"
+    },
+    {
+      "categorie_source": "actualite_ministerielle",
+      "date_publication": null,
       "description": "Le 26 octobre 2023, la société Transition Elements AS a déposé une demande d’octroi de permis exclusif de recherches (PER) de lithium sur une superficie de 218,17 km² (21 817 ha), situé sur le territoire de 26 communes du département de l’Hérault (Occitanie), dont Lodève, pour une durée de cinq (5) ans. L’engagement financier minimum s’élève à 130 000 euros.",
       "empreinte_contenu": "f4b01d30159f8675909f2ddb36c7196980a05c810b1d17d8527b64f23d3fe842",
       "identifiant_publication": "27290d6ebba7aba4a73c843f7f87f53ed31451f547a68b80f526829a5a2769ad",
@@ -1182,6 +1308,20 @@
       "observe_initialement_le": "2026-12-20T18:49:09+00:00",
       "source_id": "economie_affaires_juridiques",
       "titre": "Marchés publics : le Conseil d’État exclut la qualification de marché public pour un appel à projets d’innovation financé par une subvention"
+    },
+    {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-21T12:56:02+00:00",
+      "description": "",
+      "empreinte_contenu": "0171f73e582c95d432cf8724b03fbf155a96b86bc2ad67536567447c2613d5d9",
+      "identifiant_publication": "28a37bf74e9f88a58769ae70e3ad874e139427a6d6601934abc26da1c930e550",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Arrêté du 17 décembre 2026 portant affectation à la mission « Aménagement des territoires, ville, logement et outre-mer » du Contrôle général économique et financier"
     },
     {
       "categorie_source": "actualite_administrative",
@@ -1294,6 +1434,20 @@
       "observe_initialement_le": "2026-10-12T21:58:28+00:00",
       "source_id": "anr_bluesky",
       "titre": "L’ANR s’associe au 2e appel à projets transnational: \"Long-term Joint Europe-Africa Research and Innovation Projects on Sustainable Energy\" (LEAP-SE), conjointement avec La Réunion Innovation pour la France. 📆 jusqu’au 05/02/2026 à 16h CET (pré-propositions) ➡"
+    },
+    {
+      "categorie_source": "actualite_administrative",
+      "date_publication": "2026-12-21T23:00:00+00:00",
+      "description": "À partir du 1 er janvier 2027, les entreprises inscrites au répertoire Sirene disposeront d’un nouveau code APE (Activité Principale Exercée). Elles peuvent déjà connaître le code qui leur sera attribué en se connectant au site sirene.gouv.fr.",
+      "empreinte_contenu": "32d159ba1272ce15473e4f49a69b98fff400e190022de935fcd6083de6b2b7d7",
+      "identifiant_publication": "2e02ca5abf455a1b140693552d8eacd9836266447163209f56a60f2fe62afa32",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A18780?xtor=RSS-112",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "service_public_pro",
+      "titre": "Votre code APE change au 1er janvier 2027, quelles démarches accomplir ?"
     },
     {
       "categorie_source": "decision_administrative",
@@ -1499,6 +1653,20 @@
       "titre": "L’ANR participe à #BiodivFuture, appel à projets transnational du partenariat européen Biodiversa+ : \"Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures\" 📅 10/11/2026 à 12h (pré-propositions) ➡ anr.fr/BiodivFuture"
     },
     {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-21T12:56:03+00:00",
+      "description": "",
+      "empreinte_contenu": "13a452a62f1d9754700052bc1a07596c20ea5f8efccb962722cbecd094c28ae8",
+      "identifiant_publication": "351ec66815d0dfbc259eac509966358244e2a2807f84c956fc45469d8eba8a68",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Arrêté du 17 décembre 2026 portant affectation à la mission « Gestion des ressources humaines et audit salarial du secteur public » du Contrôle général économique et financier"
+    },
+    {
       "categorie_source": "appel_a_projets",
       "date_publication": "2026-11-18T11:05:13+00:00",
       "description": "Alors que la résistance aux antibiotiques serait responsable de la mort de 1.27 millions de personnes en 2019 (Murray et al., 2022) et que la résistance aux fongicides gagne du terrain, il est désormais urgent d’agir sans attendre. Sans actions de prévention efficaces, et sans nouveaux traitements ou protocoles de soin, les pertes en vies humaines pourraient atteindre 10 millions de personnes en 2050. L’objectif de cet appel est donc de mieux comprendre et modéliser les mécanismes d’émergence et",
@@ -1632,6 +1800,20 @@
       "titre": "Recours aux éco-organismes par les services de l’État : une nouvelle fiche pratique à découvrir"
     },
     {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-24T11:02:02+00:00",
+      "description": "",
+      "empreinte_contenu": "eec504f7f37da95e664d850acbe711bde719b5cb8b86525d872e6033fffa867d",
+      "identifiant_publication": "38906c045e73e112f6c8f3da75445026307c8990fe15956447bdd49f46d3655e",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Arrêté du 22 décembre 2026 portant inscription à un tableau d'avancement de grade (corps des ingénieurs des mines)"
+    },
+    {
       "categorie_source": "communication_institutionnelle",
       "date_publication": "2025-12-09T16:23:34+00:00",
       "description": "[Tribune] PLF : « Ne sacrifions pas la recherche et l'avenir de la France » 8 anciens ministres chargés de la Recherche s'inquiètent des débats budgétaires actuels qui constituent, selon eux, un recul de vingt ans dans la recherche scientifique À lire dans Les Echos➡ www.lesechos.fr/idees-debats...",
@@ -1679,6 +1861,20 @@
       },
       "source_id": "service_public_pro",
       "titre": "Micro-entreprise et entreprise individuelle : comprendre la distinction"
+    },
+    {
+      "categorie_source": "actualite_ministerielle",
+      "date_publication": null,
+      "description": "Le titre-restaurant permet à des millions de bénéficiaires en France de se restaurer chaque jour dans des milliers d’établissements affiliés. Qui peut en obtenir ? Quel est son montant ? Que permet-il d’acheter ? On fait le tour du sujet.",
+      "empreinte_contenu": "5c8985bfcd6e2fb97704728ed9a6c0e2f3d1fef997d45fe4fd7d0ccbab45e14d",
+      "identifiant_publication": "3acf25407a6fa21c84872feec1b9b5b0a9d9111a7ae2bd818c491ad439366a8e",
+      "lien": "https://www.economie.gouv.fr/particuliers/vie-en-entreprise/ce-quil-faut-savoir-sur-les-titres-restaurant-en-tant-que-salarie",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_actualites",
+      "titre": "Ce qu’il faut savoir sur les titres-restaurant en tant que salarié"
     },
     {
       "categorie_source": "decision_administrative",
@@ -2528,6 +2724,20 @@
       "titre": "Pré-annonce : EP BrainHealth ELSA 2027 - Aspects éthiques, légaux et sociaux en lien avec la recherche sur la santé du cerveau"
     },
     {
+      "categorie_source": "communication_institutionnelle",
+      "date_publication": "2026-12-23T13:30:07+00:00",
+      "description": "📢 L’ANR lance l’édition 2027 du programme #MRSEI pour aider les chercheurs et les chercheuses à développer un réseau scientifique en vue de proposer un projet de recherche à un appel européen ou international. 📆 02/02/2027 (1re session), 17/05/2027 (2e session) ➡ https://anr.fr/MRSEI-2027",
+      "empreinte_contenu": "9653ee4368c3558be008de013aa138a565d7ced70d971b43b2988b443effe890",
+      "identifiant_publication": "562e88e41d2c2b37e98791777a01dc0a5005470879d01aec86f521f97f58f699",
+      "lien": "https://bsky.app/profile/agencerecherche.bsky.social/post/3n5dofizcda2a",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_bluesky",
+      "titre": "📢 L’ANR lance l’édition 2027 du programme #MRSEI pour aider les chercheurs et les chercheuses à développer un réseau scientifique en vue de proposer un projet de recherche à un appel européen ou international. 📆 02/02/2027 (1re session), 17/05/2027 (2e session"
+    },
+    {
       "categorie_source": "actualite_administrative",
       "date_publication": "2026-06-11T22:00:00+00:00",
       "description": "La Juridiction unifiée du brevet, mise en place en 2023, est une juridiction ayant pour but d’harmoniser les procédures relatives aux brevets au niveau européen. Elle est la toute première juridiction supranationale en Europe spécialisée pour ce type de litige.",
@@ -2701,6 +2911,20 @@
       "observe_initialement_le": "2026-12-20T18:49:09+00:00",
       "source_id": "anr_actualites",
       "titre": "L’Agence nationale de la recherche et la Région Sud : un partenariat renforcé jusqu’en 2029 au service de la recherche, de l’innovation et du territoire"
+    },
+    {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-24T11:06:02+00:00",
+      "description": "",
+      "empreinte_contenu": "f93b3406759e5b0a4e70b11e99d80661d5dbad301c882676a856432b5b127b8b",
+      "identifiant_publication": "5bbafe76cc79523b3f7741c65b9ffbcf9f8611c563261cb72c2c56187acf328e",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Décision du 23 décembre 2026 fixant la rémunération de la directrice générale de l’Agence du service civique"
     },
     {
       "categorie_source": "actualite_administrative",
@@ -3004,6 +3228,20 @@
       "titre": "📢 L’ANR lance un appel « Tremplin Outre-mer » pour attirer de jeunes chercheurs et chercheuses sur les territoires ultramarins. 📅 jusqu’au 5 mai 2026 à 15h Présentation de l’appel ➡ anr.fr/TremplinOM"
     },
     {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-21T14:02:02+00:00",
+      "description": "",
+      "empreinte_contenu": "c3cb1c56cad0e842fab0b2db19e2a339f16484068319f476a7beeb9006276841",
+      "identifiant_publication": "68f6e50808bf4bb8c1dac4e1c9efd37d1dabd9f6bb6c4d80c7c132eb309767e2",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Arrêté du 17 décembre 2026 portant affectation à la mission de contrôle économique et financier des transports du Contrôle général économique et financier"
+    },
+    {
       "categorie_source": "appel_a_projets",
       "date_publication": "2026-03-17T13:40:04+00:00",
       "description": "Le programme J-MRSEI est proposé en 2026 en phase pilote. Ciblé pour les scientifiques déjà coordinateur, coordinatrice ou responsable scientifique d’une équipe française d’un projet FRAL ou PRCI, le programme J-MRSEI leur donne les moyens de déposer un projet de recherche à des appels collaboratifs européens (Horizon Europe) ou internationaux, dont ils assureront la coordination. Dans le cadre de ce programme, seules sont attendues des propositions ayant pour objet de constituer un réseau scien",
@@ -3060,6 +3298,20 @@
       "titre": "L’ANR lance l’édition 2026 du programme #LabCom dédié à la co-construction de laboratoires communs entre start-up, PME ou ETI et organismes de recherche publics. 📅 27/02/2026 à 17h CET (1re session) et 22/09/2026 à 17h CEST (2e session) ➡ anr.fr/LabCom-2026"
     },
     {
+      "categorie_source": "actualite_administrative",
+      "date_publication": "2026-12-22T23:00:00+00:00",
+      "description": "Retrouvez le calendrier des soldes d'hiver 2027 selon votre lieu de résidence.",
+      "empreinte_contenu": "ff4586c1cfa87cfc9c040007ec4a76c01a7de9abe2d2685258af1dc37c92f6c7",
+      "identifiant_publication": "6af80ed32c83c1de42e923851b935811d24551feda026c212a88cfb1d509085d",
+      "lien": "https://www.service-public.gouv.fr/particuliers/actualites/A17952?xtor=RSS-112",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "service_public_pro",
+      "titre": "Quelles sont les dates des soldes d'hiver 2027 ?"
+    },
+    {
       "categorie_source": "communication_institutionnelle",
       "date_publication": "2026-08-04T09:10:10+00:00",
       "description": "L’ANR lance l’appel à projets #TremplinERC Starting Grant (T-ERC StG 2026) dédié à améliorer le taux de réussite de la France aux appels de l’European Research Council (ERC). 📅 jusqu’au 10/09/26 à 13h ➡ anr.fr/fr/detail/ca...",
@@ -3107,6 +3359,20 @@
       },
       "source_id": "service_public_pro",
       "titre": "Télétravail : quelles conditions pour travailler hors de son domicile ?"
+    },
+    {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-24T10:12:02+00:00",
+      "description": "",
+      "empreinte_contenu": "bbfc03b5e4791798e355195bdd1052807d162255c27cee68ee067192797e501c",
+      "identifiant_publication": "6c2d5f1cee1ac97fc9b25e77fdc42e1ef85590f1f20978175dc1014c947d1d60",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Arrêté du 21 décembre 2026 portant nomination au conseil d’administration du centre d’études et de recherches de l’industrie du béton (CERIB)"
     },
     {
       "categorie_source": "decision_administrative",
@@ -3488,6 +3754,20 @@
     },
     {
       "categorie_source": "actualite_administrative",
+      "date_publication": "2026-12-28T23:00:00+00:00",
+      "description": "Simplification des formalités. À compter du 1 er juillet 2027, l’employeur ne sera, en principe, plus tenu de remettre l’attestation France Travail aux salariés dont le contrat de travail prend fin.",
+      "empreinte_contenu": "4fc60d4e14d6980782be6e526ac8857c0863bdb791d9f79b1f0fd277a62ccf13",
+      "identifiant_publication": "77fe1bd2b4dd6cb590b5ac385f23af439b7a269c67b14d4388b5412e3ef22c2b",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A19205?xtor=RSS-112",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "service_public_pro",
+      "titre": "Attestation France Travail : simplification des modalités de remise au salarié"
+    },
+    {
+      "categorie_source": "actualite_administrative",
       "date_publication": "2026-10-04T22:00:00+00:00",
       "description": "Le dispositif d’aide aux « grands rouleurs » est renouvelé pour les mois d’octobre, novembre et décembre, et ses modalités évoluent. La demande pourra se faire à partir du 22 octobre. Le point avec Service Public .",
       "empreinte_contenu": "c2bfa7ef3470f1dbf7203c63c68b40f947fc78e8ac1dd0aa8a1ad7922f8b837c",
@@ -3506,6 +3786,20 @@
       },
       "source_id": "service_public_pro",
       "titre": "Une nouvelle aide de 100 euros pour les travailleurs « grands rouleurs »"
+    },
+    {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-24T10:52:02+00:00",
+      "description": "",
+      "empreinte_contenu": "e0504191ba4322b70fce7aa3eca5ce4ed64a173d4e9a8a60830d5412f4d0f3bd",
+      "identifiant_publication": "795615a30e7b69473519dbf185b1fcb3a991f7ed6fa65a00022e37a2397def13",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Décision du 15 décembre 2026 fixant la rémunération du directeur du Théâtre national de l’Opéra-Comique"
     },
     {
       "categorie_source": "actualite_administrative",
@@ -3711,6 +4005,20 @@
       "titre": "Clôture du dépôt de l'étape 1 de l’AAPG 2027 le 13 octobre : tout ce qu'il faut savoir pour finaliser votre dossier"
     },
     {
+      "categorie_source": "appel_a_projets",
+      "date_publication": "2026-12-22T16:48:27+00:00",
+      "description": "Le programme MRSEI a été créé pour donner les moyens aux scientifiques travaillant dans des laboratoires français de déposer en tant que coordinatrice/coordinateur un projet de recherche à des appels collaboratifs européens (Horizon Europe) ou internationaux et de leur donner ainsi la possibilité de développer des projets interdisciplinaires ambitieux et de renforcer leur visibilité au niveau international. Dans le cadre de cet appel, seules sont attendues des propositions ayant pour objet de co",
+      "empreinte_contenu": "d2132afef82472bd2479adc966f088462203cee9b218e2b9b4fb22ff041c850a",
+      "identifiant_publication": "80beb15ede5d1b127a8b3d9d2e55000cf81eacf8b2ba75c3a600f1183545cccb",
+      "lien": "https://anr.fr/fr/detail/call/montage-de-reseaux-scientifiques-europeens-ou-internationaux-mrsei-2027/",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_appels",
+      "titre": "Montage de Réseaux Scientifiques Européens ou Internationaux (MRSEI) 2027"
+    },
+    {
       "categorie_source": "actualite_administrative",
       "date_publication": "2026-08-10T22:00:00+00:00",
       "description": "À compter du 11 août 2026, le démarchage téléphonique à des fins commerciales est interdit, sauf dans certains cas. Service Public vous présente les changements.",
@@ -3732,6 +4040,20 @@
       "titre": "Démarchage téléphonique interdit : quelles sont les nouvelles règles ?"
     },
     {
+      "categorie_source": "actualite_ministerielle",
+      "date_publication": null,
+      "description": "Vous souhaitez obtenir une aide financière pour réduire le montant de votre loyer ou de votre redevance ? Trois aides au logement peuvent être attribuées sous certaines conditions : l’aide personnalisée au logement (APL), l’allocation de logement familiale (ALF) et l’allocation de logement sociale (ALS). Quelle aide pouvez-vous obtenir selon votre situation ? Quelles sont les conditions, le montant et les démarches à effectuer ? On fait le point.",
+      "empreinte_contenu": "636b50bceeb32385078e793fc90c6f9b5ea8a345b197025694b6cac7290803e8",
+      "identifiant_publication": "819e02317733f3016562df97f0c4d10c6618881e4928c67d88949d70189c1d45",
+      "lien": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/beneficier-daides-et-de-reductions-dimpots/apl-als-alf-quelles-aides-au-logement-pour-quelle-situation",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_actualites",
+      "titre": "APL, ALS, ALF : quelles aides au logement pour quelle situation ?"
+    },
+    {
       "categorie_source": "commande_publique_et_droit",
       "date_publication": null,
       "description": "Dans un contexte géopolitique marqué par de profondes recompositions, la souveraineté économique s'est imposée comme un fil conducteur de l'action de la DAJ en 2025. Son rapport d'activité revient sur les temps forts d'une année de mobilisation au service des politiques économiques de l'État, de la protection de ses intérêts stratégiques et de la sécurisation de son action.",
@@ -3744,6 +4066,20 @@
       "observe_initialement_le": "2026-12-20T18:49:09+00:00",
       "source_id": "economie_affaires_juridiques",
       "titre": "La DAJ publie son rapport d’activité 2025"
+    },
+    {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-30T14:48:02+00:00",
+      "description": "",
+      "empreinte_contenu": "d0cf545f4ac4cdb28c9513c11add11a422cb6fbc8e1338ba9badfb8c5d1acbc8",
+      "identifiant_publication": "828d1bec42de5274e08bcd758edca819d2e4c08d3d55ba71847f1b76c152ce8d",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Arrêté du 18 décembre 2026 portant nomination au Conseil supérieur de l’énergie"
     },
     {
       "categorie_source": "decision_administrative",
@@ -3849,6 +4185,20 @@
       "observe_initialement_le": "2026-10-19T08:05:21+00:00",
       "source_id": "economie_actualites",
       "titre": "Participation du public sur la demande de permis de recherches de géothermie de Bois d’Arcy (Yvelines), à la société ENGIE Énergie Services SAS"
+    },
+    {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-30T14:52:02+00:00",
+      "description": "",
+      "empreinte_contenu": "ba92b639ff1bdfa198be75964969643017e51f8833e534a80062403bf7287580",
+      "identifiant_publication": "86421353835dcb83d0a931a19cecfd373e1f00475f568a56a240b56e4402489b",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Arrêté du 9 décembre 2026 portant nomination au Conseil supérieur de l’énergie"
     },
     {
       "categorie_source": "actualite_administrative",
@@ -3975,6 +4325,20 @@
       "observe_initialement_le": "2026-10-12T21:58:28+00:00",
       "source_id": "anr_actualites",
       "titre": "Rapport d’activité 2025 : une année importante pour l’ANR"
+    },
+    {
+      "categorie_source": "appel_a_projets",
+      "date_publication": "2026-12-29T11:12:00+00:00",
+      "description": "Le programme Percée JCJC vise à : Accompagner l’excellence scientifique en soutenant des candidats de grande qualité, ayant déjà bénéficié d’un financement JCJC. Renforcer la participation française et augmenter le taux de succès de la France aux prochains appels ERC. Le programme Percée JCJC est proposé en 2027, à nouveau en phase pilote. Il s’adresse aux lauréates et lauréats de l’instrument JCJC désireuses et désireux de candidater à l’ERC. La date de fin du projet scientifique JCJC des candi",
+      "empreinte_contenu": "db052dc17a7ecb654fd864625e5fc257986ce3661da3334699ceed9772210fdb",
+      "identifiant_publication": "8c66a518d684239a97734e4ee9006b391da831a699920415425395538b672d39",
+      "lien": "https://anr.fr/fr/detail/call/percee-jcjc-2027/",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_appels",
+      "titre": "Percée JCJC 2027"
     },
     {
       "categorie_source": "communication_institutionnelle",
@@ -4278,6 +4642,20 @@
       "titre": "Réunion annuelle des correspondants ministériels : l’Agent Judiciaire de l’État (AJE) au cœur de l’interministériel et de la défense des intérêts de l’État"
     },
     {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-30T14:58:04+00:00",
+      "description": "",
+      "empreinte_contenu": "934f8e849007a15c5cabe7b70d5e25ff8b080e625a9cbe0a423719ece169726c",
+      "identifiant_publication": "99f7912f918f08641519212770db45eb786575ec5f7f68a72016d50f2d0814da",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Décision du 16 décembre 2026 habilitant la société BUREAU VERITAS CERTIFICATION FRANCE à réaliser des contrôles au titre des articles 10 et 12-1 du décret n° 2019-570 du 7 juin 2019 portant sur la taxe incitative relative à l'utilisation d'énergie renouve"
+    },
+    {
       "categorie_source": "communication_institutionnelle",
       "date_publication": "2025-12-19T11:08:36+00:00",
       "description": "Nouveaux appels à projets, contrat d’objectifs et de performance État/ANR 2026-2030, 20 ans de l’ANR, Accord de Paris, prix Science ouverte, programmes de recherche stratégiques #France2030 : découvrez la newsletter de décembre 2025 anr.fr/fileadmin/im...",
@@ -4332,6 +4710,20 @@
       },
       "source_id": "service_public_pro",
       "titre": "Décret du 30 avril 2026 : quelles sont les évolutions en matière de formalités d’entreprise ?"
+    },
+    {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-24T10:38:02+00:00",
+      "description": "",
+      "empreinte_contenu": "f0cd130081a02f73d0181c57e1f65f43083bdbe56b35f816acdecd21282d910d",
+      "identifiant_publication": "9d4650197107fcd6252276eac794b43e2fd6f857425e7c788ce6a72aa162a6a5",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Délibération n° 8 du 15 décembre 2026 relative aux coefficients de conversion en capital"
     },
     {
       "categorie_source": "actualite_ministerielle",
@@ -4530,6 +4922,20 @@
       "titre": "ERA4Health 2027 - NanoDiagNCD - Nanotechnologies et technologies clés génériques pour le développement d'outils de diagnostic visant à améliorer la détection et la prise en charge clinique des maladies non transmissibles"
     },
     {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-24T11:04:02+00:00",
+      "description": "",
+      "empreinte_contenu": "463b595a76bd0023a34dac1bc807cc3113482b6950e3ebc5ea1f3b2c3be32776",
+      "identifiant_publication": "a4f7e2899e7ef63e158098f198a1983ec0ef72edb065f9c1fc2824a989ed61c9",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Avenant n°1 à la Convention de délégation de gestion de crédits de l’unité opérationnelle 0302-CDI1-C001 entre la direction générale des douanes et droits indirects (secrétariat général) et le secrétariat général des ministères économiques et financiers"
+    },
+    {
       "categorie_source": "communication_institutionnelle",
       "date_publication": "2025-12-09T17:38:34+00:00",
       "description": "📢 [Rappel] Le jeudi 11 décembre, la conférence internationale \"Renforcer la confiance dans la science\", organisée par l’ANR et @scienceeurope.org, sera diffusée en direct. Programme et inscription 👉 anr.fr/fr/actus/det... En partenariat avec @lexpress.fr et @france.theconversation.com",
@@ -4613,6 +5019,20 @@
       "observe_initialement_le": "2026-10-12T21:58:28+00:00",
       "source_id": "anr_appels",
       "titre": "AAPG - Appel à projets générique 2027"
+    },
+    {
+      "categorie_source": "actualite_ministerielle",
+      "date_publication": null,
+      "description": "Suppression du régime simplifié de TVA, nouveau code APE, déblocage exceptionnel de l'épargne salariale... De nombreux changements sont à prévoir au 1er janvier pour les professionnels. On vous présente les principales nouveautés pour 2027.",
+      "empreinte_contenu": "3dc37b7f2c79c9cfa35c3233be3ea25cb98bc2dbf548bc6f564870626216034a",
+      "identifiant_publication": "a7bfcc5d036b1dd4e843ec2c854200b441f451f050511f186c0208579a5798db",
+      "lien": "https://www.economie.gouv.fr/entreprises/gerer-sa-fiscalite-et-ses-impots/entreprises-ce-qui-change-au-1er-janvier-2027",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_actualites",
+      "titre": "Entreprises : ce qui change au 1er janvier 2027"
     },
     {
       "categorie_source": "actualite_recherche",
@@ -4741,6 +5161,20 @@
       "titre": "Avancement de la date limite de déclaration du chiffre d'affaires de septembre 2026 pour les micro-entrepreneurs"
     },
     {
+      "categorie_source": "appel_a_projets",
+      "date_publication": "2026-12-23T10:27:51+00:00",
+      "description": "Le programme SRSEI a été créé pour donner les moyens aux scientifiques travaillant dans des laboratoires français ayant déposé en tant que coordinatrice/coordinateur un projet de recherche à des appels collaboratifs européens (Horizon Europe) ou internationaux de renforcer la qualité de leur candidature (proposition complète ou audition) pour la seconde étape de l’appel visé. Dans le cadre de cet appel, seules sont attendues des propositions ayant pour objet de renforcer un réseau scientifique e",
+      "empreinte_contenu": "890a754b89c6828b0ecfc772a27b73fc964097301975a48a6ea700f286758b68",
+      "identifiant_publication": "ac70e47274c2eb755b4da7d85d0f47aacdab527fcb16dc33249a613bda3f30fa",
+      "lien": "https://anr.fr/fr/detail/call/soutien-aux-reseaux-scientifiques-europeens-ou-internationaux-srsei-2027/",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_appels",
+      "titre": "Soutien aux Réseaux Scientifiques Européens ou Internationaux (SRSEI) 2027"
+    },
+    {
       "categorie_source": "communication_institutionnelle",
       "date_publication": "2026-02-04T13:44:30+00:00",
       "description": "📆 La date limite de dépôt des pré-dossiers de l’appel à projets international \"OCEAN 2\" du Belmont Forum est décalée au 30 avril 2026 🔍 2 sessions de questions/réponses sont organisées les 6 février (en anglais) et 17 février (en français) En savoir ➕ anr.fr/fr/detail/ca...",
@@ -4816,6 +5250,20 @@
       "observe_initialement_le": "2026-12-20T18:49:09+00:00",
       "source_id": "anr_appels",
       "titre": "Accompagnement Spécifique des Travaux de Recherches et d’Innovation Défense : appel thématique sur les extrêmes climatiques - 2027"
+    },
+    {
+      "categorie_source": "communication_institutionnelle",
+      "date_publication": "2026-12-29T15:03:55+00:00",
+      "description": "L’ANR lance l’appel à projets Access #ERC Starting Grants 2027. 🎯Ouvert uniquement aux disciplines des SHS, il a pour objectif d’accompagner de jeunes chercheurs et chercheuses dans la préparation d’une candidature à l’ERC Starting Grants 📆 23/02/2027 ➡ https://ow.ly/KqtQ510jQ13",
+      "empreinte_contenu": "97edb4f951e9ad6d23827444fb14e341bdad8b2a39bb9ad2fe9277af8109e029",
+      "identifiant_publication": "af83be14e1cdd44ba3e063a07462d18e54d0e0bc2043a77a5dc7b74717e7aac3",
+      "lien": "https://bsky.app/profile/agencerecherche.bsky.social/post/3n5swgqfwys2x",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_bluesky",
+      "titre": "L’ANR lance l’appel à projets Access #ERC Starting Grants 2027. 🎯Ouvert uniquement aux disciplines des SHS, il a pour objectif d’accompagner de jeunes chercheurs et chercheuses dans la préparation d’une candidature à l’ERC Starting Grants 📆 23/02/2027 ➡ https:"
     },
     {
       "categorie_source": "communication_institutionnelle",
@@ -5000,6 +5448,20 @@
       "titre": "#France2030📢L’AAP du programme (PEPR) Maths-Vives, piloté par @cnrs.fr, « Mathématiques en interaction pour le Vivant, l’Environnement et la Société » a été lancé. 📅Dépôt des projets complets : 30/06/26 à 11h 🔗https://bit.ly/3NO9csL 💻Webinaire : 20/01/26 à 13h"
     },
     {
+      "categorie_source": "actualite_administrative",
+      "date_publication": "2026-12-20T23:00:00+00:00",
+      "description": "Créée par la loi du 23 avril 2026, la procédure simplifiée de recouvrement des créances commerciales incontestées est désormais applicable.",
+      "empreinte_contenu": "4404231970a8213593a3536644cb806c89e734d4868d54f54fa5ee463eca3a5c",
+      "identifiant_publication": "b8d6d00dbc25b06aadbf8ddc037ca2097bfe99ff7d18dc96369f19287c768a38",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A19195?xtor=RSS-112",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "service_public_pro",
+      "titre": "Créances commerciales incontestées : la procédure simplifiée de recouvrement entre en vigueur"
+    },
+    {
       "categorie_source": "achats_publics",
       "date_publication": null,
       "description": "",
@@ -5133,6 +5595,62 @@
       "titre": "L’ANR participe à l'appel #NanoDiagNCD du Partenariat ERA4Health: nanotechnologies et technologies clés génériques pour le développement d'outils de diagnostic visant à améliorer la détection et la prise en charge clinique des maladies non transmissibles 📅19/0"
     },
     {
+      "categorie_source": "actualite_ministerielle",
+      "date_publication": null,
+      "description": "Vous êtes une entreprise et développez une activité industrielle dans une filière clé de la transition énergétique ? Vous pouvez peut-être bénéficier du crédit d’impôt au titre des investissements dans l’industrie verte (C3IV). En quoi consiste ce dispositif ? Quelles dépenses sont éligibles et quel est le taux appliqué ? On fait le point",
+      "empreinte_contenu": "1f821eeec901c83ec7825b39db7db9bf16a3019bc7b5f2051b08d1ffc396182d",
+      "identifiant_publication": "bbdd3d4aa9ede97e1271a0f90a5a902c26741ff34899c5536212198a285a3412",
+      "lien": "https://www.economie.gouv.fr/entreprises/trouver-des-aides-et-des-financements/les-aides-et-financements-pour-developper-son-entreprise/tout-savoir-sur-le-credit-dimpot-au-titre",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_actualites",
+      "titre": "Tout savoir sur le crédit d’impôt au titre des investissements dans l’industrie verte (C3IV)"
+    },
+    {
+      "categorie_source": "actualite_administrative",
+      "date_publication": "2026-12-29T23:00:00+00:00",
+      "description": "De nouvelles obligations s’imposent aux entreprises pour l’établissement des bulletins de paie dès le 1 er janvier 2027. Service Public Entreprendre fait le point.",
+      "empreinte_contenu": "dbfb1ec483825264d5661516ad24491ed79d1b459ec18d5e976fdfde74bf6369",
+      "identifiant_publication": "bbf44f14abff38158fa4d4fd585106358402dca04861e855bcc031ee53349e02",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A19192?xtor=RSS-112",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "service_public_pro",
+      "titre": "Bulletins de paie : changements à anticiper au 1er janvier 2027"
+    },
+    {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-21T13:00:03+00:00",
+      "description": "",
+      "empreinte_contenu": "bb61e58e70329f8d84543fce2e20983ee3ec9fde4c3506e331ba24d323123a06",
+      "identifiant_publication": "bc3e7632ff97bfed281122deec75d36fe1851e985d5838207daee44a3f7af146",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Arrêté du 17 décembre 2026 portant affectation à la mission « Emploi et formation professionnelle » du Contrôle général économique et financier"
+    },
+    {
+      "categorie_source": "appel_a_projets",
+      "date_publication": "2026-12-23T10:10:18+00:00",
+      "description": "Le programme J-MRSEI est proposé en 2027 en phase pilote. Ciblé pour les scientifiques déjà coordinateur, coordinatrice ou responsable scientifique d’une équipe française d’un projet PRCI ou d’un projet international co-financé par l’ANR, le programme J-MRSEI leur donne les moyens de déposer un projet de recherche à des appels collaboratifs européens (Horizon Europe) ou internationaux, dont ils assureront la coordination. Dans le cadre de ce programme, seules sont attendues des propositions ayan",
+      "empreinte_contenu": "18fcf6ea6c5c70e4cfe0bf249be72487c7ec082a9c0b09d4b21be05adc42af0a",
+      "identifiant_publication": "bc700b8b4138ffc7fbb662a3cb43ca981b83f636b248bdeb43e32aef6b7758b4",
+      "lien": "https://anr.fr/fr/detail/call/jeton-au-montage-de-reseaux-scientifiques-europeens-ou-internationaux-j-mrsei-2027/",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_appels",
+      "titre": "Jeton au Montage de Réseaux Scientifiques Européens ou Internationaux (J-MRSEI) 2027"
+    },
+    {
       "categorie_source": "communication_institutionnelle",
       "date_publication": "2026-07-28T15:10:07+00:00",
       "description": "L’ANR s'associe au 5e appel à projets transnational du partenariat européen Clean Energy Transition Partnership (CETP) qui vise à soutenir des projets innovants dans le domaine de la #TransitionÉnergétique 📆 08/10/2026 à 14h (pré-propositions) ➡ anr.fr/CETP-2026 #HorizonEU",
@@ -5159,6 +5677,34 @@
       "observe_initialement_le": "2026-10-15T13:41:27+00:00",
       "source_id": "economie_bulletins_officiels",
       "titre": "Arrêté du 12 octobre 2026 portant mise à disposition à temps partiel auprès de la mission « Affaires sociales » du Contrôle général économique et financier"
+    },
+    {
+      "categorie_source": "achats_publics",
+      "date_publication": null,
+      "description": "",
+      "empreinte_contenu": "92f45793f62041a50f1b985e77bdbc41614b99e2e51598916bd0e6d3dbbce5fb",
+      "identifiant_publication": "be77620e2a8d24cc39d16586e10eccf35cbd661f7847566ab23a46aa3511efd3",
+      "lien": "https://www.economie.gouv.fr/dae/presentation-du-recours-au-travail-en-ateliers-penitentiaires-participez-la-capsule-40-du-7-janvier",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_achats_etat",
+      "titre": "Présentation du recours au travail en ateliers pénitentiaires : participez à la Capsule 40’ du 7 janvier"
+    },
+    {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-24T10:24:01+00:00",
+      "description": "",
+      "empreinte_contenu": "6ae0e398e34c07de97eda116d0337ddb94a9d1fb02b6351d562b19f82cc63fc1",
+      "identifiant_publication": "be882367d32034b45eca46ae183b46ab9249c88128cbe2751f7888b029947600",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Délibération n° 6 du 15 décembre 2026 relative à la fixation des paramètres du Régime en application de la charte de pilotage"
     },
     {
       "categorie_source": "actualite_ministerielle",
@@ -5315,6 +5861,20 @@
       "titre": "Pré-annonce : Troisième appel à projets du partenariat européen FutureFoodS"
     },
     {
+      "categorie_source": "appel_a_projets",
+      "date_publication": "2026-12-29T14:06:15+00:00",
+      "description": "Le financement de l’ANR consiste en un contrat post-doctoral d’une durée de deux ans (24 mois), comprise entre le 1er juillet 2027 et le 31 août 2029, ayant pour objectif le dépôt d’une candidature à l’ERC Starting Grants 2029 en octobre 2028. Afin de permettre aux futur(e)s candidat(e)s de postuler à l’ERC Starting Grants avec les meilleures chances de réussite, l'ANR a pris des dispositions autorisant une grande rapidité dans la sélection des propositions, la mise en place des financements et ",
+      "empreinte_contenu": "171fadf0cc2914b6b9f8a8d65aa6380333061ef38b7d4ea6a3199321c907f460",
+      "identifiant_publication": "c5894225c09300201edc7a37f2b95b324d40c5069017ddc8bbce4815284d841b",
+      "lien": "https://anr.fr/fr/detail/call/appel-a-projets-access-erc-starting-grants-2027/",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_appels",
+      "titre": "Appel à projets ACCESS ERC STARTING GRANTS 2027"
+    },
+    {
       "categorie_source": "communication_institutionnelle",
       "date_publication": "2025-11-17T16:22:23+00:00",
       "description": "L’ANR s’associe au nouvel appel à projets transnationaux lancé dans le cadre du Partenariat ERA4Health : \"Comprendre et prévenir le #surpoids et l' #obésité\" (PREVENT-OO) 📆 jusqu’au 21/01/2026 à 12h CET (pré-propositions) Présentation de l'appel ➡ anr.fr/fr/detail/ca...",
@@ -5406,6 +5966,20 @@
       "titre": "Entrée en vigueur du congé supplémentaire de naissance : quelles sont les modalités pratiques ?"
     },
     {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-30T14:58:02+00:00",
+      "description": "",
+      "empreinte_contenu": "d549c052a809803662a242e8c552d473bce7a9006158f0f910aa6e8d1f120360",
+      "identifiant_publication": "ca007c86963a0696946d5407db20f396d869a32b22ce90cc28d8e7e30c11d1fe",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Décision du 16 décembre 2026 habilitant la société CONTROL UNION INSPECTIONS FRANCE à réaliser des contrôles au titre des articles 10 et 12-1 du décret n° 2019-570 du 7 juin 2019 portant sur la taxe incitative relative à l'utilisation d'énergie renouvelab"
+    },
+    {
       "categorie_source": "actualite_institutionnelle",
       "date_publication": null,
       "description": "Dans ce premier numéro de FOCUS TRACFIN, Tracfin propose de traiter la lutte contre le blanchiment de capitaux et le financement du terrorisme (LCB-FT) dans le secteur de l’art.",
@@ -5460,6 +6034,20 @@
       "observe_initialement_le": "2026-12-20T18:49:09+00:00",
       "source_id": "service_public_pro",
       "titre": "Les avis de CFE et d'IFER 2026 sont disponibles en ligne"
+    },
+    {
+      "categorie_source": "actualite_ministerielle",
+      "date_publication": null,
+      "description": "L’épargne salariale est un ensemble de dispositifs permettant aux entreprises d’associer leurs salariés aux résultats et à la performance de l’entreprise tout en bénéficiant d’avantages fiscaux et sociaux. On vous explique quels dispositifs mettre en place, comment et quels sont les avantages.",
+      "empreinte_contenu": "babf53ce3a5a06c25fa9d05c0c51f83be841aea468ba44201c521490c59dd208",
+      "identifiant_publication": "cb1b8fd48ca0bdfad3869bf9e83b75e738eb80a46986253a8c4867b7221cc49d",
+      "lien": "https://www.economie.gouv.fr/entreprises/employeurs-tout-ce-que-vous-devez-savoir-sur-lepargne-salariale",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_actualites",
+      "titre": "Employeurs : tout ce que vous devez savoir sur l’épargne salariale"
     },
     {
       "categorie_source": "appel_a_projets",
@@ -5707,6 +6295,20 @@
       "titre": "Premier appel à projets transnational du Partenariat Européen sur les matières premières – RAMP – appel 2026"
     },
     {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-31T08:41:03+00:00",
+      "description": "",
+      "empreinte_contenu": "705c7d590b5e7351ff21d7e4927770826ba59c1ad6ddf93474799229cc84a939",
+      "identifiant_publication": "d2c4d70351689abe810d8281070187fae36d59b72a84b1d525cbf5fdccad065d",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Circulaire du 29 décembre 2026 relative à la médaille d'honneur des postes et du numérique"
+    },
+    {
       "categorie_source": "actualite_recherche",
       "date_publication": "2026-12-16T17:25:05+00:00",
       "description": "L'Institut de Chimie de Clermont-Ferrand (ICCF) et le groupe Trelleborg inaugurent ce mercredi 16 décembre, en présence de l'Agence nationale de la recherche (ANR), SUNRISE, un Laboratoire Commun consacré à des caoutchoucs plus respectueux de l'environnement et de la santé. Financé à hauteur de 361 k€ par l'ANR, ce programme de 54 mois doit aboutir à une nouvelle génération de tuyaux industriels, aussi performants qu'aujourd'hui, mais à l'empreinte environnementale réduite. Il prolonge une colla",
@@ -5908,6 +6510,34 @@
       },
       "source_id": "service_public_pro",
       "titre": "Le leasing social de voitures électriques est reconduit à partir du 16 juillet 2026"
+    },
+    {
+      "categorie_source": "actualite_administrative",
+      "date_publication": "2026-12-30T23:00:00+00:00",
+      "description": "Le décret n° 2026-1315 du 28 décembre 2026 vise à simplifier les formalités des entreprises, renforcer la fiabilité des informations inscrites dans les registres et améliorer le contrôle des activités exercées sans déclaration.",
+      "empreinte_contenu": "283b6ae32772e2785c7fc41154cc17742240d1a6b7dc000f8fee4eafa45c3dba",
+      "identifiant_publication": "da1cb2d39c2e6709cb9d5707924ba48d770b6ed6e2e97e49506d755268b6dc4f",
+      "lien": "https://entreprendre.service-public.gouv.fr/actualites/A19206?xtor=RSS-112",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "service_public_pro",
+      "titre": "Simplification des formalités des entreprises : nouvelles règles"
+    },
+    {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-24T10:32:02+00:00",
+      "description": "",
+      "empreinte_contenu": "2725d6bbbd206cbac71382489516566d036fbb473201e9b76030d08ee41fef63",
+      "identifiant_publication": "dbcdec3b3f20d0e0b7dd4d7d65033bdf0ab2f13e0c3fadf25391eda33b462034",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Délibération n° 7 du 15 décembre 2026 relative au barème actuariel de modulation de la valeur de service du point en fonction de l’âge de liquidation de la retraite additionnelle"
     },
     {
       "categorie_source": "actualite_administrative",
@@ -6155,6 +6785,20 @@
       "titre": "Avancement de la date limite de déclaration du chiffre d'affaires de septembre 2026 pour les micro-entrepreneurs"
     },
     {
+      "categorie_source": "appel_a_projets",
+      "date_publication": "2026-12-23T11:04:13+00:00",
+      "description": "Pensée à l’origine pour objectiver une problématique et permettre aux décideurs de prendre une décision éclairée, l’expertise scientifique a longtemps reposé sur la séparation implicite entre les chercheurs, producteurs de connaissances, et les institution engagées dans l’action publique. Cette vision sous-tend nombre de situations et de dispositifs d’expertise, et en particulier la forme la plus encadrée et la plus connue du grand public, l’expertise collective telle que développée dans les déc",
+      "empreinte_contenu": "5688fd6fe77fe93cf6685057f7312cc7ba7782c0934ffbfbff8c31cdc174e9db",
+      "identifiant_publication": "e45f8b1e0dfce3989a5d872ef7ee107520ef21ea948c5b5d9da992e426be1d5f",
+      "lien": "https://anr.fr/fr/detail/call/appel-a-projets-science-avec-et-pour-la-societe-co-construire-les-politiques-publiques-par-lexpertise-scientifique-saps-ra-cppe-2027/",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_appels",
+      "titre": "Appel à projets Science avec et pour la société - Co-construire les politiques publiques par l’expertise scientifique (SAPS-RA-CPPE-2027)"
+    },
+    {
       "categorie_source": "communication_institutionnelle",
       "date_publication": "2025-11-05T16:56:48+00:00",
       "description": "[Préannonce] Fin novembre, l’ANR lancera un nouvel appel à projets transnationaux de recherche et d’innovation dans le cadre du partenariat #THCS. 🎯Objectif : contribuer à garantir un accès équitable aux services de #santé et de soins ➡ anr.fr/fr/detail/ca...",
@@ -6358,6 +7002,20 @@
       "titre": "Le Smic va augmenter le 1er juin"
     },
     {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-30T14:34:02+00:00",
+      "description": "",
+      "empreinte_contenu": "c6698f69d47af2c3cba5855a533d5510ec23819484c457acd859fcf29db39dc6",
+      "identifiant_publication": "ed1da459af564015b94cc52cad6fdd79ac3421f3b23ef8e911deed979cb29bf1",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Décision du 28 décembre 2026 fixant la rémunération du directeur général de l'Opéra national de Paris"
+    },
+    {
       "categorie_source": "appel_a_projets",
       "date_publication": "2026-03-26T11:35:13+00:00",
       "description": "Le présent appel à projets a pour objectif de promouvoir une recherche translationnelle de qualité nécessaire pour répondre aux défis posés aux systèmes éducatifs. Il vise à soutenir des projets relevant d'une approche interdisciplinaire et collaborative et dont les résultats auront un effet mesurable et significatif sur les résultats du système éducatif (e.g., réduction des inégalités, qualité des apprentissages, orientation, accès aux études supérieures). Pour cela, les projets examineront d'u",
@@ -6457,6 +7115,20 @@
     },
     {
       "categorie_source": "communication_institutionnelle",
+      "date_publication": "2026-12-21T14:37:54+00:00",
+      "description": "La 5e édition de l’appel à projets #Ecophyto Maturation, opéré par l’ANR et cofinancé par @ofbiodiversite.bsky.social, visant à promouvoir l’émergence de solutions innovantes pour réduire l’usage et l’impact des produits phytosanitaires, est ouverte 📅 Jusqu’au 17/03/2027 ➡ anr.fr/fr/detail/ca...",
+      "empreinte_contenu": "33fe6a9d1e6a3510054c58e660c891f156c2068c31c75379f5f63efa0782cdba",
+      "identifiant_publication": "ef0c19c0d94d8b0e06005b32e751ab225e05e1df0369c486d8ef65fe6f0f919f",
+      "lien": "https://bsky.app/profile/agencerecherche.bsky.social/post/3n56ratkde22k",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_bluesky",
+      "titre": "La 5e édition de l’appel à projets #Ecophyto Maturation, opéré par l’ANR et cofinancé par @ofbiodiversite.bsky.social, visant à promouvoir l’émergence de solutions innovantes pour réduire l’usage et l’impact des produits phytosanitaires, est ouverte 📅 Jusqu’au"
+    },
+    {
+      "categorie_source": "communication_institutionnelle",
       "date_publication": "2026-01-09T13:25:18+00:00",
       "description": "[Rappel] L’ANR a lancé fin 2025 l’appel Access #ERC Starting Grants 2026. Ouvert uniquement aux disciplines des SHS, il vise à accompagner de jeunes chercheurs et chercheuses dans la préparation d’une candidature à l’ERC Starting Grants 📆 24/02/2026 ➡ anr.fr/ACCESS-ERC-S...",
       "empreinte_contenu": "8a050d0a83077c2c804ea865d3dacf1127b8bab18edf448330e63f58cfd404af",
@@ -6503,6 +7175,20 @@
       "observe_initialement_le": "2026-12-20T18:49:09+00:00",
       "source_id": "anr_bluesky",
       "titre": "L’ANR participe au 2e appel à projets transnationaux du partenariat européen OHAMR (One-Health Antimicrobial Resistance @eupohamr.bsky.social) \"Comprendre, modéliser et arrêter la transmission de la résistance aux #antimicrobiens\" 📆 01/02/2027 à 13h (pré-propo"
+    },
+    {
+      "categorie_source": "communication_institutionnelle",
+      "date_publication": "2026-12-21T11:13:40+00:00",
+      "description": "L’ANR lance l’appel à projets #TremplinERC Consolidator Grant (T-ERC CoG) 2027 dédié à améliorer le taux de réussite de la France aux appels de l’European Research Council (ERC). 📅 Jusqu'au 01/02/2027, 13h ➡ anr.fr/fr/detail/ca...",
+      "empreinte_contenu": "7b9263dadf907cfda85d0766f6bb2c1d30c5bfb5276953bc9323547a8f087caf",
+      "identifiant_publication": "f1592cba220abe2eba6e7fcd31dc9bb5ad6875fa2f4387c48145f8b36823410b",
+      "lien": "https://bsky.app/profile/agencerecherche.bsky.social/post/3n56ftnj2hs2e",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "anr_bluesky",
+      "titre": "L’ANR lance l’appel à projets #TremplinERC Consolidator Grant (T-ERC CoG) 2027 dédié à améliorer le taux de réussite de la France aux appels de l’European Research Council (ERC). 📅 Jusqu'au 01/02/2027, 13h ➡ anr.fr/fr/detail/ca..."
     },
     {
       "categorie_source": "decision_administrative",
@@ -6627,12 +7313,13 @@
       "categorie_source": "achats_publics",
       "date_publication": null,
       "description": "",
-      "empreinte_contenu": "eb06c9582b46738624993770e64d5f967455dcd259c3de718bf4051d727e7394",
+      "empreinte_contenu": "1d0338273c881ace74eee50c52889146aeac2787dde21459933914dad5bf22a0",
       "identifiant_publication": "f55d2d905d5d7d7d0f9c4d42adbd6665681e48918ea65055af27fd2b87e37766",
-      "lien": "https://www.economie.gouv.fr/dae/la-politique-des-achats-de-letat/lacces-des-pme-la-commande-publique/entreprises-du-reemploi-referencez-votre-entreprise-pour-etre-visible-des",
-      "mis_a_jour_le": "2026-12-20T18:49:09+00:00",
+      "lien": "https://www.economie.gouv.fr/dae/entreprises-du-reemploi-referencez-votre-entreprise-pour-etre-visible-des-acheteurs-publics",
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
       "nature_signal": "publication_publique_non_qualifiee",
-      "nombre_revisions": 0,
+      "nombre_enrichissements_metadonnees": 0,
+      "nombre_revisions": 1,
       "observe_initialement_le": "2026-12-20T18:49:09+00:00",
       "source_id": "economie_achats_etat",
       "titre": "Entreprises du réemploi : référencez votre entreprise pour être visible des acheteurs publics !"
@@ -6657,6 +7344,20 @@
       },
       "source_id": "service_public_pro",
       "titre": "Violation du RGPD : le salarié est-il systématiquement indemnisé ?"
+    },
+    {
+      "categorie_source": "decision_administrative",
+      "date_publication": "2026-12-21T12:50:02+00:00",
+      "description": "",
+      "empreinte_contenu": "1792f12aea478db8e9b237ec18d12f39e9c015bcc75d5b26a29715619f7ae192",
+      "identifiant_publication": "f66078c9bd1964720e79216ce077221142fdd1bffb96115f7845110ca9976dd7",
+      "lien": null,
+      "mis_a_jour_le": "2027-01-01T09:31:09+00:00",
+      "nature_signal": "publication_publique_non_qualifiee",
+      "nombre_revisions": 0,
+      "observe_initialement_le": "2027-01-01T09:31:09+00:00",
+      "source_id": "economie_bulletins_officiels",
+      "titre": "Convention de délégation de gestion pour des dépenses d’évènements internationaux en 2026"
     },
     {
       "categorie_source": "actualite_administrative",

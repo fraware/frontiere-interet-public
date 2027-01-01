@@ -1,16 +1,16 @@
 {
-  "annonces_distinctes_conservees": 9360,
-  "controle_le": "2026-12-21T00:33:13+00:00",
+  "annonces_distinctes_conservees": 10402,
+  "controle_le": "2027-01-01T09:31:09+00:00",
   "couverture_exhaustive_du_boamp": false,
   "donnees_nominatives_de_contact_copiees": false,
-  "enregistrements_lus": 2754,
-  "enregistrements_valides": 2754,
+  "enregistrements_lus": 1042,
+  "enregistrements_valides": 1042,
   "erreurs": [],
-  "nouveaux_identifiants": 5,
+  "nouveaux_identifiants": 1042,
   "pages_echouees": 0,
-  "pages_reussies": 28,
-  "periode_recherche_commence_le": "2026-12-14",
+  "pages_reussies": 11,
+  "periode_recherche_commence_le": "2026-12-25",
   "recherche_partielle": false,
   "source": "BOAMP",
-  "total_annonces_recherche_declare": 2754
+  "total_annonces_recherche_declare": 1042
 }

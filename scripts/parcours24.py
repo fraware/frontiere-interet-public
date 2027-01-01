@@ -57,7 +57,7 @@ def controle(nom, b):
     return "Guide et lien vidéo repérés, lecture vidéo non testée"
 
 
-def produire():
+def produire(lecture=obtenir):
     for row in lire("parcours23.csv"):
         i = row["id"]
         if i not in CIBLES:
@@ -77,11 +77,11 @@ def produire():
             etat="indéterminé",
         )
         try:
-            a = obtenir(parent)
+            a = lecture(parent)
             x["sha_entree"] = hashlib.sha256(a).hexdigest()
             if href not in html.unescape(a.decode()):
                 raise ValueError("lien absent")
-            b = obtenir(url)
+            b = lecture(url)
             x["sha_cible"] = hashlib.sha256(b).hexdigest()
             x.update(resultat=controle(nom, b), etat="contrôlé")
         except (ValueError, ET.ParseError, subprocess.CalledProcessError) as e:

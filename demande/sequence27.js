@@ -7,6 +7,15 @@ function sequences(r, etudes, budget, partage, calendrier=null) {
      !(calendrier.lien>=0 && calendrier.lien<=1)||!Number.isFinite(calendrier.lien)||
      etudes.some(e=>!Number.isFinite(e.delai)||!Number.isFinite(e.limite)||
         e.delai<0||e.limite<e.delai))) throw new RangeError("Calendrier invalide");
+  const horizon=calendrier?.horizon??Infinity;
+  const perte=calendrier?.perte??0;
+  const abandon=calendrier?.abandon;
+  if((calendrier?.horizon!=null && (!Number.isFinite(horizon)||horizon<0)) ||
+     !Number.isFinite(perte)||perte<0 ||
+     (abandon!=null && (!Number.isFinite(abandon)||abandon<0)))throw new RangeError("Contraintes invalides");
+  const depart=abandon!=null && abandon<r.avant?3:r.totaux.indexOf(r.avant);
+  const reference=depart===3?abandon:r.avant;
+  const maximum=e=>e.p===1?e.delai:e.limite;
   const duree=(i,z)=>z===null?etudes[i].limite:etudes[i].delai;
   function ponctualite(i,z,j){
     const a=etudes[i].p,b=etudes[j].p;
@@ -43,6 +52,7 @@ function sequences(r, etudes, budget, partage, calendrier=null) {
         debut[k]+=c*p;fin[k]+=c*q;
       }
     }
+    if(abandon!=null){debut.push(masse*abandon);fin.push(masse*abandon);}
     return {debut,fin,masse};
   }
   const interpolation=(x,y,t)=>x+(y-x)*t;
@@ -54,14 +64,14 @@ function sequences(r, etudes, budget, partage, calendrier=null) {
   const plans=[];
   for(let i=0;i<5;i++){
     const e=etudes[i];
-    if(e.prix>budget)continue;
+    if(e.prix>budget || maximum(e)>horizon)continue;
     const branches=[];
     for(const a of signaux[i]){
       const seul=cellules(i,a,-1,null);
       if(!seul.masse)continue;
       const suites=[{j:-1,issues:[seul]}];
       for(let j=0;j<5;j++){
-        if(j===i || e.prix+etudes[j].prix>budget)continue;
+        if(maximum(etudes[j])>horizon || j===i || e.prix+etudes[j].prix>budget)continue;
         suites.push({j,issues:signaux[j].map(b=>cellules(i,a,j,b))});
       }
       branches.push({signal:a[0],masse:seul.masse,suites});
@@ -74,7 +84,7 @@ function sequences(r, etudes, budget, partage, calendrier=null) {
       const e=etudes[i];
       // -2 choisit le second devis après observation. -1 s'arrête au premier.
       for(const j of [-2,...branches[0].suites.map(s=>s.j).filter(k=>k===-1||k>i)]){
-        let bas=r.avant-e.prix-(calendrier?0:e.attente),haut=bas,prix=e.prix,jours=0;
+        let bas=reference-e.prix-perte-(calendrier?0:e.attente),haut=bas,prix=e.prix,jours=0;
         const regles=[];
         for(const branche of branches){
           let choix;
@@ -87,11 +97,12 @@ function sequences(r, etudes, budget, partage, calendrier=null) {
               delai=d;
               if(f){
                 const p=ponctualite(i,branche.signal,suite.j);
+                if(j===-2 && d+(p===1?f.delai:f.limite)>horizon)continue;
                 const fin=h=>j===-2?d+h:Math.max(d,h);
                 delai=p*fin(f.delai)+(1-p)*fin(f.limite);
               }
             }
-            const cout=calendrier?(f?.prix||0)+delai*calendrier.jour:f?f.prix+(j===-2?f.attente:Math.max(0,f.attente-e.attente)):0;
+            const cout=calendrier?(f?f.prix+perte:0)+delai*calendrier.jour:f?f.prix+(j===-2?f.attente:Math.max(0,f.attente-e.attente)):0;
             let u=cout*branche.masse,v=u;
             const decisions=[];
             for(const issue of suite.issues){
@@ -117,7 +128,7 @@ function sequences(r, etudes, budget, partage, calendrier=null) {
   }
   const classement=optimiser(partage);
   const a=optimiser(0)[0],b=optimiser(1)[0],p=classement[0];
-  return {classement,independant:a,commun:b,plancher:Math.min(p.bas,p.haut),
+  return {depart,reference,classement,independant:a,commun:b,plancher:Math.min(p.bas,p.haut),
     regret:Math.max(0,a.net-p.bas,b.net-p.haut),signaux};
 }
 if(typeof module!=="undefined")module.exports=sequences;
@@ -128,7 +139,7 @@ if(typeof document!=="undefined"){
   const titre=x=>x.i<0?"Aucune étude":noms[x.i]+(x.j===-2?" en premier":x.j<0?" seule":" et "+noms[x.j]+" en parallèle");
   const ligne=(tag,s)=>{const a=document.createElement(tag);a.textContent=s;zone.append(a)};
   const valeur=(z,i)=>z===null?"Non livrée":i===4?["Normal","Dégradé"][z]:["Bas","Central","Haut"][z+1];
-  const options=["contrat","équipe interne","solution mixte"];
+  const options=["contrat","équipe interne","solution mixte","abandon du projet"];
   function afficher(){
     zone.replaceChildren();
     if(!f.checkValidity())return;
@@ -143,8 +154,17 @@ if(typeof document!=="undefined"){
       x.limite=f.elements["limite"+i].valueAsNumber;
       if(x.limite<x.delai){ligne("p","Le délai maximal doit couvrir le délai normal pour "+noms[i]+".");return;}
     }
+    if(c && f.elements.horizon){
+      c.horizon=f.elements.horizon.valueAsNumber;
+      c.perte=f.elements.perte.valueAsNumber;
+      if(f.elements.sortie.checked)c.abandon=f.elements.abandon.valueAsNumber;
+    }
     const s=sequences(r,e,p.budget,t,c),a=s.classement[0];
     ligne("h2","Décider en deux étapes au maximum");
+    if(c?.horizon!=null){
+      ligne("p","Décision immédiate · "+options[s.depart]+" pour "+euros(s.reference)+". Échéance impérative à "+c.horizon+" jours.");
+      ligne("p","Perte irréversible attendue · "+euros(a.i<0?0:c.perte*(1+a.regles.reduce((v,b)=>v+(b.suivante>=0?b.probabilite:0),0))));
+    }
     ligne("strong",titre(a)+" · gain net attendu "+euros(a.net));
     if(c)ligne("p","Attente moyenne de "+a.jours.toLocaleString("fr-FR",{maximumFractionDigits:2})+" jours, soit "+euros(Math.round(a.jours*1e8)/1e8*c.jour)+".");
     ligne("p","Commandes moyennes "+euros(a.prix)+". Le budget de "+euros(p.budget)+" est respecté pour chaque suite possible.");

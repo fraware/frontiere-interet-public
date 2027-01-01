@@ -1,9 +1,9 @@
 {
   "comptes_sociaux_authentifies_par_cette_collecte": 0,
-  "controle_le": "2026-12-20T23:50:56+00:00",
+  "controle_le": "2027-01-01T09:32:04+00:00",
   "couverture_nationale": false,
   "formats_des_candidats_verifies": 0,
-  "liens_candidats_dans_les_sites_reussis": 11,
+  "liens_candidats_dans_les_sites_reussis": 20,
   "sites": [
     {
       "aucune_absence_de_flux_prouvee": true,
@@ -38,7 +38,7 @@
         }
       ],
       "id": "anr_flux",
-      "observe_le": "2026-12-20T23:50:56+00:00",
+      "observe_le": "2027-01-01T09:32:04+00:00",
       "organisme": "Agence nationale de la recherche",
       "page_source": "https://anr.fr/fr/flux-rss-et-reseaux-sociaux/"
     },
@@ -82,7 +82,7 @@
         }
       ],
       "id": "ccsd_flux",
-      "observe_le": "2026-12-20T23:50:56+00:00",
+      "observe_le": "2027-01-01T09:32:04+00:00",
       "organisme": "Centre pour la communication scientifique directe (CNRS)",
       "page_source": "https://www.ccsd.cnrs.fr/rester-informe/"
     },
@@ -105,9 +105,81 @@
         }
       ],
       "id": "cnrs_journal",
-      "observe_le": "2026-12-20T23:50:56+00:00",
+      "observe_le": "2027-01-01T09:32:04+00:00",
       "organisme": "Centre national de la recherche scientifique",
       "page_source": "https://lejournal.cnrs.fr/ecrans"
+    },
+    {
+      "aucune_absence_de_flux_prouvee": true,
+      "candidats": [
+        {
+          "contenu_telecharge": false,
+          "format_confirme": false,
+          "libelle": "Agence du patrimoine immatériel de l’État (APIE)",
+          "methode": "lien_html_evoquant_flux",
+          "url": "https://www.economie.gouv.fr/apie/rss"
+        },
+        {
+          "contenu_telecharge": false,
+          "format_confirme": false,
+          "libelle": "Bulletin officiel de l’administration centrale",
+          "methode": "lien_html_evoquant_flux",
+          "url": "https://www.economie.gouv.fr/bulletins-officiels/rss"
+        },
+        {
+          "contenu_telecharge": false,
+          "format_confirme": false,
+          "libelle": "Contrôle général économique et financier (CGEFI)",
+          "methode": "lien_html_evoquant_flux",
+          "url": "https://www.economie.gouv.fr/cgefi/rss"
+        },
+        {
+          "contenu_telecharge": false,
+          "format_confirme": false,
+          "libelle": "Direction des achats de l'État",
+          "methode": "lien_html_evoquant_flux",
+          "url": "https://www.economie.gouv.fr/dae/rss"
+        },
+        {
+          "contenu_telecharge": false,
+          "format_confirme": false,
+          "libelle": "Direction des affaires juridiques (DAJ)",
+          "methode": "lien_html_evoquant_flux",
+          "url": "https://www.economie.gouv.fr/daj/rss"
+        },
+        {
+          "contenu_telecharge": false,
+          "format_confirme": false,
+          "libelle": "IGPDE- Actualités",
+          "methode": "lien_html_evoquant_flux",
+          "url": "https://www.economie.gouv.fr/igpde/rss"
+        },
+        {
+          "contenu_telecharge": false,
+          "format_confirme": false,
+          "libelle": "Visiter la page des flux RSS d'Economie",
+          "methode": "lien_html_evoquant_flux",
+          "url": "https://www.economie.gouv.fr/rss"
+        },
+        {
+          "contenu_telecharge": false,
+          "format_confirme": false,
+          "libelle": "Actualités du portail",
+          "methode": "lien_html_evoquant_flux",
+          "url": "https://www.economie.gouv.fr/rss/toutesactualites"
+        },
+        {
+          "contenu_telecharge": false,
+          "format_confirme": false,
+          "libelle": "Tracfin",
+          "methode": "lien_html_evoquant_flux",
+          "url": "https://www.economie.gouv.fr/tracfin/rss"
+        }
+      ],
+      "id": "eco_flux",
+      "observe_le": "2027-01-01T09:32:04+00:00",
+      "organisme": "Ministères économiques et financiers",
+      "page_source": "https://www.economie.gouv.fr/tous-les-fils-d-infos"
     },
     {
       "aucune_absence_de_flux_prouvee": true,
@@ -120,14 +192,10 @@
   ],
   "sites_en_echec": [
     {
-      "id": "eco_flux",
-      "motif": "HTTP_403"
-    },
-    {
       "id": "ecologie_flux",
-      "motif": "URLError"
+      "motif": "HTTP_503"
     }
   ],
-  "sites_reussis": 3,
+  "sites_reussis": 4,
   "version": "decouverte-canaux-v1"
 }

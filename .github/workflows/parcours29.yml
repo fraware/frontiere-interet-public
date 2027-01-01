@@ -1,0 +1,45 @@
+name: Parcours publics observés depuis deux machines
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    branches: [programme/continuite-29, main]
+    paths: [.github/workflows/parcours29.yml, scripts/sonder29.py]
+permissions:
+  contents: read
+jobs:
+  lecture:
+    if: github.repository == 'fraware/frontiere-interet-public'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            demande
+      - name: Installer le lecteur de documents
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils
+      - run: python3 -m scripts.sonder29 | tee parcours.json
+        shell: bash
+      - uses: actions/upload-artifact@v7
+        with:
+          name: parcours-${{ matrix.os }}
+          path: parcours.json
+          retention-days: 60
+      - run: |
+          python3 - <<'PY'
+          import json,sys
+          t=json.load(open("parcours.json"))
+          for x in t:
+              if x["resultat"]=="HTTP 403":
+                  print("::warning::Accès refusé pour "+x["service"]+" — couverture incomplète")
+          if len(t)!=3 or all(x["etat"]!="contrôlé" for x in t) or any(x["etat"]!="contrôlé" and x["resultat"]!="HTTP 403" for x in t):
+              sys.exit("Contrôle incomplet, comparer les postes avant de conclure")
+          PY
