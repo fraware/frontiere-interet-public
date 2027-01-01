@@ -1,0 +1,47 @@
+name: Sept jours de visibilité et de parcours
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * 2-8 1 *'
+  push:
+    branches: [programme/observations-34, main]
+    paths: [.github/workflows/campagne34.yml, scripts/campagne34.py]
+permissions:
+  contents: read
+jobs:
+  observation:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, ubuntu-22.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - id: date
+        shell: bash
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" != schedule || "$(date -u +%F)" =~ ^2027-01-0[2-8]$ ]]; then
+            echo "active=oui" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v7
+        if: steps.date.outputs.active == 'oui'
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            demande
+      - if: steps.date.outputs.active == 'oui' && matrix.os == 'ubuntu-24.04'
+        run: python3 -m scripts.campagne34 collecter releve
+      - if: always() && steps.date.outputs.active == 'oui'
+        shell: bash
+        run: |
+          mkdir -p releve
+          command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils)
+          python3 -c "from scripts.poste33 import asn, json, heure; from scripts.poste32 import produire, lecture; print(json.dumps(dict(avant=asn(), mesure=dict(parcours=[dict(x,fin=heure()) for x in produire(lecture)]), apres=asn())))" | tee releve/poste.json
+      - uses: actions/upload-artifact@v7
+        if: always() && steps.date.outputs.active == 'oui'
+        with:
+          name: releve-${{ matrix.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: releve
+          retention-days: 30
+          if-no-files-found: error
