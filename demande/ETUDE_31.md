@@ -92,7 +92,7 @@ Le [calculateur](https://frontiere-achats-publics.infinitemarshmallow8.chatgpt.s
 
 ## P0.1.30 · Dépense d’opération et règlement du fournisseur
 
-Le conseil de Cournonterral a approuvé **4 037 000,54 € réalisés en 2024 et 7 918 355,02 € en 2025** pour l’opération 15021. Avec 127 185 € antérieurs et 422 429,44 € prévisionnels, le tableau rejoint exactement les 12 504 970 € autorisés. Ces crédits ne ventilent ni le mandat DAVER ni le recouvrement OSSABOIS. À Pernes-les-Fontaines, l’original municipal confirme les quatre variations du lot 04. Leur somme de 439 € HT laisse toujours 86,30 € inexpliqués sur l’avenant de 525,30 €. Aucun règlement individuel démontré. [Actes municipaux](actes31.csv) · [Détail du programme](operation31.csv).
+Le conseil de Cournonterral a approuvé **4 037 000,54 € réalisés en 2024 et 7 918 355,02 € en 2025** pour l’opération 15021. Avec 127 185 € antérieurs et 422 429,44 € prévisionnels, le tableau rejoint exactement les 12 504 970 € autorisés. Ces crédits ne ventilent ni le mandat DARVER ni le recouvrement OSSABOIS. À Pernes-les-Fontaines, l’original municipal confirme les quatre variations du lot 04. Leur somme de 439 € HT laisse toujours 86,30 € inexpliqués sur l’avenant de 525,30 €. Aucun règlement individuel démontré. [Actes municipaux](actes31.csv) · [Détail du programme](operation31.csv).
 
 ## P0.3.23 · Pourquoi le coût par repas augmente-t-il ?
 

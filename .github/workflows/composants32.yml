@@ -1,0 +1,73 @@
+name: Substitution de versions et rupture commune
+on:
+  workflow_dispatch:
+  push:
+    branches: [programme/observations-32]
+    paths: [.github/workflows/composants32.yml, scripts/composants32.py, scripts/compatibilite32.cjs]
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-22.04
+    outputs:
+      digest: ${{ steps.sceller.outputs.digest }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            demande
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Préparer les ressources et vérifier la reprise avec réseau
+        run: |
+          npm install --prefix "$RUNNER_TEMP/cli" --ignore-scripts --no-fund --no-audit npm@11.21.3
+          export PATH="$RUNNER_TEMP/cli/node_modules/.bin:$PATH"
+          ARCHIVE_27=preparer python -m scripts.machines24 "$RUNNER_TEMP/initial"
+          python -m scripts.autonomie27 preparer "$RUNNER_TEMP"
+      - id: sceller
+        run: echo "digest=$(cat "$RUNNER_TEMP/empreinte")" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ressources-32
+          path: ${{ runner.temp }}/ressources.tar
+          retention-days: 1
+          if-no-files-found: error
+          compression-level: 1
+  destination:
+    needs: source
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [agrements-assistants-maternels-et-familiaux, estime, suite.territoriale, ensemble]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            demande
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: ressources-32
+          path: ${{ runner.temp }}
+      - run: python -m scripts.composants32 "$RUNNER_TEMP" charger
+      - name: Vérifier le transfert
+        env:
+          SHA: ${{ needs.source.outputs.digest }}
+        run: |
+          cd "$RUNNER_TEMP"
+          [[ "$SHA" =~ ^[a-f0-9]{64}$ ]]
+          printf '%s  ressources.tar\n' "$SHA" | sha256sum -c -
+          printf '%s' "$SHA" > empreinte
+      - name: Restaurer avec la seule interface locale
+        run: |
+          sudo unshare --net bash -c 'ip link set lo up && exec runuser -u "$1" -- env MODE32="$4" "$2" -m scripts.composants32 "$3"' _ "$(id -un)" "$(command -v python)" "$RUNNER_TEMP" "${{ matrix.mode }}"

@@ -5,7 +5,7 @@ from pathlib import Path
 from scripts.echantillons import lire, ecrire
 
 
-def mesurer(cache, r, *, essais_http=5):
+def mesurer(cache, r, *, essais_http=5, avant_installation=None, apres_installation=None):
     if type(essais_http) is not int or not 0 <= essais_http <= 60:
         raise ValueError("Nombre de relances HTTP hors limites")
     nom = r["id"]
@@ -33,6 +33,9 @@ def mesurer(cache, r, *, essais_http=5):
                 root, members=(x for x in tf if x.isfile() or x.isdir()), filter="data"
             )
             (root / tf.getnames()[0].split("/")[0]).rename(root / nom)
+
+        if avant_installation is not None:
+            avant_installation(root / nom)
 
         def lancer(cmd, phase, local=False, install=False):
             e = env.copy()
@@ -86,6 +89,8 @@ def mesurer(cache, r, *, essais_http=5):
         inst = time.monotonic()
         if installation:
             raise RuntimeError(nom)
+        if apres_installation is not None:
+            apres_installation(root / nom)
         if phase27 == "preparer":
             (root / "npm-vierge").rename(cache / "dependances")
         if controle:
