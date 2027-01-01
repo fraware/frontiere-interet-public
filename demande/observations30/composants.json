@@ -1,0 +1,152 @@
+{
+ "164501998775": [
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "mode": "temoin",
+   "etat": "succès",
+   "secondes": 9.855,
+   "archive": "5e09bdabb2d965dbe60e9397af2d32b75768aa565914b020294408a48e456960",
+   "composants": 308,
+   "partages": 103,
+   "objet": "83c5b60f6914e9af2e9ed734e777d7d6e5412b333bcaa0315bfdf3c24f37fba472176f9228eb95f9cd30043854c335753da19aa66647fab99c5333dffb7086c2",
+   "octets": 1141941,
+   "donneur": "suite.territoriale"
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "mode": "retrait",
+   "etat": "ENOTCACHED",
+   "secondes": 5.045,
+   "archive": "5e09bdabb2d965dbe60e9397af2d32b75768aa565914b020294408a48e456960",
+   "composants": 308,
+   "partages": 103,
+   "objet": "83c5b60f6914e9af2e9ed734e777d7d6e5412b333bcaa0315bfdf3c24f37fba472176f9228eb95f9cd30043854c335753da19aa66647fab99c5333dffb7086c2",
+   "octets": 1141941,
+   "donneur": "suite.territoriale"
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "mode": "secours",
+   "etat": "succès",
+   "secondes": 9.212,
+   "archive": "5e09bdabb2d965dbe60e9397af2d32b75768aa565914b020294408a48e456960",
+   "composants": 308,
+   "partages": 103,
+   "objet": "83c5b60f6914e9af2e9ed734e777d7d6e5412b333bcaa0315bfdf3c24f37fba472176f9228eb95f9cd30043854c335753da19aa66647fab99c5333dffb7086c2",
+   "octets": 1141941,
+   "donneur": "suite.territoriale"
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "mode": "sans_pg",
+   "etat": "initdb absent",
+   "secondes": 5.362,
+   "archive": "5e09bdabb2d965dbe60e9397af2d32b75768aa565914b020294408a48e456960",
+   "composants": 308,
+   "partages": 103,
+   "objet": "83c5b60f6914e9af2e9ed734e777d7d6e5412b333bcaa0315bfdf3c24f37fba472176f9228eb95f9cd30043854c335753da19aa66647fab99c5333dffb7086c2",
+   "octets": 1141941,
+   "donneur": "suite.territoriale"
+  }
+ ],
+ "164501998779": [
+  {
+   "application": "estime",
+   "mode": "temoin",
+   "etat": "succès",
+   "secondes": 54.216,
+   "archive": "5e09bdabb2d965dbe60e9397af2d32b75768aa565914b020294408a48e456960",
+   "composants": 1230,
+   "partages": 119,
+   "objet": "52381aa6e99695b3219018334fb624739617513e3a17488abbc4865ead1b7303f9773fe1d0f963e9e9c9aa3cf565bab697959aa989eb55bc16396332177178ee",
+   "octets": 199644,
+   "donneur": "suite.territoriale"
+  },
+  {
+   "application": "estime",
+   "mode": "retrait",
+   "etat": "ENOTCACHED",
+   "secondes": 9.838,
+   "archive": "5e09bdabb2d965dbe60e9397af2d32b75768aa565914b020294408a48e456960",
+   "composants": 1230,
+   "partages": 119,
+   "objet": "52381aa6e99695b3219018334fb624739617513e3a17488abbc4865ead1b7303f9773fe1d0f963e9e9c9aa3cf565bab697959aa989eb55bc16396332177178ee",
+   "octets": 199644,
+   "donneur": "suite.territoriale"
+  },
+  {
+   "application": "estime",
+   "mode": "secours",
+   "etat": "succès",
+   "secondes": 52.26,
+   "archive": "5e09bdabb2d965dbe60e9397af2d32b75768aa565914b020294408a48e456960",
+   "composants": 1230,
+   "partages": 119,
+   "objet": "52381aa6e99695b3219018334fb624739617513e3a17488abbc4865ead1b7303f9773fe1d0f963e9e9c9aa3cf565bab697959aa989eb55bc16396332177178ee",
+   "octets": 199644,
+   "donneur": "suite.territoriale"
+  },
+  {
+   "application": "estime",
+   "mode": "sans_pg",
+   "etat": "succès",
+   "secondes": 50.425,
+   "archive": "5e09bdabb2d965dbe60e9397af2d32b75768aa565914b020294408a48e456960",
+   "composants": 1230,
+   "partages": 119,
+   "objet": "52381aa6e99695b3219018334fb624739617513e3a17488abbc4865ead1b7303f9773fe1d0f963e9e9c9aa3cf565bab697959aa989eb55bc16396332177178ee",
+   "octets": 199644,
+   "donneur": "suite.territoriale"
+  }
+ ],
+ "164501998834": [
+  {
+   "application": "suite.territoriale",
+   "mode": "temoin",
+   "etat": "succès",
+   "secondes": 30.533,
+   "archive": "5e09bdabb2d965dbe60e9397af2d32b75768aa565914b020294408a48e456960",
+   "composants": 1047,
+   "partages": 173,
+   "objet": "83c5b60f6914e9af2e9ed734e777d7d6e5412b333bcaa0315bfdf3c24f37fba472176f9228eb95f9cd30043854c335753da19aa66647fab99c5333dffb7086c2",
+   "octets": 1141941,
+   "donneur": "agrements-assistants-maternels-et-familiaux"
+  },
+  {
+   "application": "suite.territoriale",
+   "mode": "retrait",
+   "etat": "ENOTCACHED",
+   "secondes": 11.367,
+   "archive": "5e09bdabb2d965dbe60e9397af2d32b75768aa565914b020294408a48e456960",
+   "composants": 1047,
+   "partages": 173,
+   "objet": "83c5b60f6914e9af2e9ed734e777d7d6e5412b333bcaa0315bfdf3c24f37fba472176f9228eb95f9cd30043854c335753da19aa66647fab99c5333dffb7086c2",
+   "octets": 1141941,
+   "donneur": "agrements-assistants-maternels-et-familiaux"
+  },
+  {
+   "application": "suite.territoriale",
+   "mode": "secours",
+   "etat": "succès",
+   "secondes": 29.438,
+   "archive": "5e09bdabb2d965dbe60e9397af2d32b75768aa565914b020294408a48e456960",
+   "composants": 1047,
+   "partages": 173,
+   "objet": "83c5b60f6914e9af2e9ed734e777d7d6e5412b333bcaa0315bfdf3c24f37fba472176f9228eb95f9cd30043854c335753da19aa66647fab99c5333dffb7086c2",
+   "octets": 1141941,
+   "donneur": "agrements-assistants-maternels-et-familiaux"
+  },
+  {
+   "application": "suite.territoriale",
+   "mode": "sans_pg",
+   "etat": "initdb absent",
+   "secondes": 10.772,
+   "archive": "5e09bdabb2d965dbe60e9397af2d32b75768aa565914b020294408a48e456960",
+   "composants": 1047,
+   "partages": 173,
+   "objet": "83c5b60f6914e9af2e9ed734e777d7d6e5412b333bcaa0315bfdf3c24f37fba472176f9228eb95f9cd30043854c335753da19aa66647fab99c5333dffb7086c2",
+   "octets": 1141941,
+   "donneur": "agrements-assistants-maternels-et-familiaux"
+  }
+ ]
+}

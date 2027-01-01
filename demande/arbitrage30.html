@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="fr">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>Trois organisations pour un même service · Frontière</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      max-width: 980px;
+      margin: auto;
+      padding: 2rem 5%;
+      font: 15px/1.5 system-ui;
+      color: #191919;
+    }
+    nav,
+    footer {
+      border-block: 1px solid;
+      padding: 12px 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    a {
+      color: inherit;
+    }
+    h1 {
+      font-size: 21px;
+      margin: 32px 0 6px;
+    }
+    h2,
+    legend {
+      font-size: 16px;
+      font-weight: 650;
+    }
+    p {
+      max-width: 78ch;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-block: 22px;
+    }
+    fieldset {
+      min-width: 0;
+      margin: 0;
+      padding: 14px;
+      border: 1px solid #aaa;
+    }
+    label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin: 6px 0;
+    }
+    input,
+    button {
+      background: white;
+      color: inherit;
+      font: inherit;
+      border: 1px solid #aaa;
+      padding: 5px 8px;
+    }
+    input {
+      width: 9em;
+      text-align: right;
+    }
+    button {
+      cursor: pointer;
+      border-color: #333;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+    }
+    th,
+    td {
+      text-align: right;
+      border-bottom: 1px solid #ccc;
+      padding: 9px 4px;
+    }
+    th:first-child {
+      text-align: left;
+    }
+    section {
+      overflow: auto;
+    }
+    footer {
+      margin-top: 24px;
+    }
+    @media (max-width: 680px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      body {
+        font-size: 14px;
+      }
+      input {
+        width: 8em;
+      }
+      table {
+        font-size: 13px;
+      }
+    }
+    @media print {
+      body {
+        font-size: 10pt;
+        padding: 0;
+      }
+      button,
+      nav {
+        display: none;
+      }
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      fieldset,
+      section {
+        break-inside: avoid;
+      }
+      input {
+        border: none;
+      }
+    }
+    .justification {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.4fr;
+      gap: 8px;
+      align-items: center;
+      margin: 8px 0;
+    }
+    .justification input,
+    select {
+      width: 100%;
+      min-width: 0;
+      font: inherit;
+      color: inherit;
+      background: white;
+      padding: 6px;
+      border: 1px solid #999;
+      text-align: left;
+    }
+    #analyse {
+      overflow-wrap: anywhere;
+    }
+    #plage,
+    #incertitude {
+      margin-bottom: 18px;
+    }
+    @media (max-width: 680px) {
+      .justification {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media print {
+      #incertitude {
+        display: none;
+      }
+      #analyse {
+        overflow: visible;
+      }
+    }
+  .devis{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}.devis label{display:block}.devis input{width:100%;margin-top:5px}#budget26 h3{margin:16px 0 4px}@media print{#portefeuille button{display:none}}
+  </style>
+  <nav>
+    <strong><a href="./">Frontière</a>　/　Achats publics</strong
+    ><a href="comparaison21.html">Note par destinataire</a
+    ><a href="fiches17.html">Historiques d’achat</a>
+  </nav>
+  <h1>Quel travail garder en interne ?</h1>
+  <p>
+    Comparez trois façons d’assurer le même niveau de service. Remplacez les
+    chiffres fictifs par vos devis et vos coûts complets en euros constants.
+    Toutes les opérations restent dans votre navigateur.
+  </p>
+  <form id="choix">
+    <fieldset id="base">
+      <legend>Référence externalisée et horizon commun</legend>
+    </fieldset>
+    <div class="grid">
+      <fieldset id="interne"><legend>Reprise intégrale</legend></fieldset>
+      <fieldset id="mixte">
+        <legend>Équipe interne et prestataire</legend>
+      </fieldset>
+    </div>
+    <fieldset id="plage">
+      <legend>Incertitude autour du budget</legend>
+      <label
+        >Variation des coûts et prix (± %)<input
+          name="ecart"
+          type="number"
+          min="0"
+          max="100"
+          required
+          value="15"
+      /></label>
+      <label
+        >Retard supplémentaire (mois)<input
+          name="retard"
+          type="number"
+          min="0"
+          max="360"
+          required
+          value="3"
+      /></label>
+      <label
+        >Hausse du risque (points)<input
+          name="risque"
+          type="number"
+          min="0"
+          max="100"
+          required
+          value="10"
+      /></label>
+      <p>
+        Le prix externe et les coûts de chaque reprise prennent séparément une
+        valeur basse, centrale ou haute. Pour chaque reprise, le délai et le
+        risque restent inchangés ou augmentent. Le scénario dégradé du tableau
+        conserve ses marges fixes pour comparaison.
+      </p>
+    </fieldset>
+    <fieldset id="information">
+      <legend>Décider s’il faut financer une étude</legend>
+      <label>Probabilité du coût central par poste (%)<input type="number" name="centre" min="0" max="100" required value="50" /></label>
+      <label>Probabilité du retard avec risque accru (%)<input type="number" name="stress" min="0" max="100" required value="25" /></label>
+      <label>Coût envisagé pour étudier un seul poste (€)<input type="number" name="etude" min="0" max="10000000000" required value="5000" /></label>
+      <label>Part de signal fiable (%)<input type="number" name="fidelite" min="0" max="100" required value="75" /></label>
+      <label>Chance de disposer du résultat à temps (%)<input type="number" name="exploitation" min="0" max="100" required value="90" /></label>
+      <label>Coût supplémentaire de l’attente (€)<input type="number" name="attente" min="0" max="10000000000" required value="500" /></label>
+      <p>Chaque étude porte sur un seul facteur. Dans la part fiable, elle indique sa vraie valeur. Sinon, elle donne un résultat tiré au hasard selon les probabilités initiales, parfois juste par chance. Le délai est indépendant du résultat. Les frais sont engagés dans tous les cas. Utilisez des euros actualisés et évitez de compter deux fois le même retard.</p>
+      <p>Les probabilités proposées sont illustratives. Pour chacun des quatre postes de coût, le solde se répartit à égalité entre les valeurs basse et haute. Les quatre postes et le scénario de retard sont indépendants. Une même variation relative touche les deux projets. Le retard et la hausse du risque surviennent ensemble. Ce calcul pondéré est distinct du test de résistance.</p>
+    </fieldset>
+    <fieldset id="budget26">
+<legend>Quelles études commander ensemble ?</legend>
+<p>Renseignez vos devis. Les montants ci-dessous sont indépendants du tarif commun du test isolé. Le plafond porte sur les commandes. Les études démarrent ensemble et seul le coût d’attente le plus élevé est déduit du gain.</p>
+<label>Budget des études (€)<input type="number" min="0" max="10000000000" required name="budget" value="4000"></label>
+<p>Les signaux et les dates de livraison sont supposés indépendants entre études. Une étude en retard reste facturée et son résultat est ignoré. Les chiffres proposés servent d’exemple.</p>
+<h3>Prix du contrat</h3><div class="devis"><label>Devis (€)<input type="number" min="0" max="10000000000" required name="prix0" value="1800"></label><label>Attente (€)<input type="number" min="0" max="10000000000" required name="attente0" value="250"></label><label>Signal fiable (%)<input type="number" min="0" max="100" required name="qualite0" value="90"></label><label>À temps (%)<input type="number" min="0" max="100" required name="livraison0" value="90"></label></div>
+<h3>Équipe et maintien</h3><div class="devis"><label>Devis (€)<input type="number" min="0" max="10000000000" required name="prix1" value="1800"></label><label>Attente (€)<input type="number" min="0" max="10000000000" required name="attente1" value="250"></label><label>Signal fiable (%)<input type="number" min="0" max="100" required name="qualite1" value="90"></label><label>À temps (%)<input type="number" min="0" max="100" required name="livraison1" value="90"></label></div>
+<h3>Transition</h3><div class="devis"><label>Devis (€)<input type="number" min="0" max="10000000000" required name="prix2" value="1800"></label><label>Attente (€)<input type="number" min="0" max="10000000000" required name="attente2" value="250"></label><label>Signal fiable (%)<input type="number" min="0" max="100" required name="qualite2" value="90"></label><label>À temps (%)<input type="number" min="0" max="100" required name="livraison2" value="90"></label></div>
+<h3>Prestation résiduelle</h3><div class="devis"><label>Devis (€)<input type="number" min="0" max="10000000000" required name="prix3" value="1800"></label><label>Attente (€)<input type="number" min="0" max="10000000000" required name="attente3" value="250"></label><label>Signal fiable (%)<input type="number" min="0" max="100" required name="qualite3" value="90"></label><label>À temps (%)<input type="number" min="0" max="100" required name="livraison3" value="90"></label></div>
+<h3>Retard et risque</h3><div class="devis"><label>Devis (€)<input type="number" min="0" max="10000000000" required name="prix4" value="1800"></label><label>Attente (€)<input type="number" min="0" max="10000000000" required name="attente4" value="250"></label><label>Signal fiable (%)<input type="number" min="0" max="100" required name="qualite4" value="90"></label><label>À temps (%)<input type="number" min="0" max="100" required name="livraison4" value="90"></label></div>
+</fieldset>
+    <fieldset id="liaison">
+      <legend>Faut-il attendre un premier résultat ?</legend>
+      <label>Part commune de la fiabilité (%)<input type="number" min="0" max="100" step="1" name="partage" required value="50"></label>
+      <p>Ce calcul réutilise les devis, les probabilités et le budget. Les délais ci-dessous remplacent les montants d’attente du tableau simultané. Le coût d’attente réduit le gain et reste hors budget des commandes.</p>
+<label>Échéance impérative (jours)<input type="number" name="horizon" min="0" max="7300" required value="30"></label>
+<label>Perte irréversible par commande (€)<input type="number" name="perte" min="0" required value="0"></label>
+<label><input type="checkbox" name="sortie"> Autoriser l’abandon du projet</label>
+<label>Coût total de l’abandon (€)<input type="number" min="0" required name="abandon" value="0"></label>
+<label>Coût quotidien (€)<input type="number" name="coutJour" min="0" max="10000000" required value="50"></label>
+<label>Part commune des aléas de livraison (%)<input type="number" name="retards" min="0" max="100" required value="0"></label>
+<p>Une étude reçue à temps prend le délai normal. Sinon, on attend le délai maximal sans obtenir le résultat. En série, les durées s’ajoutent. En parallèle, la plus longue s’applique.</p>
+<h3>Prix du contrat</h3><div class="devis"><label>Délai normal (jours)<input type="number" min="0" max="3650" required name="duree0" value="5"></label><label>Délai maximal (jours)<input type="number" min="0" max="3650" required name="limite0" value="10"></label></div>
+<h3>Équipe et maintien</h3><div class="devis"><label>Délai normal (jours)<input type="number" min="0" max="3650" required name="duree1" value="5"></label><label>Délai maximal (jours)<input type="number" min="0" max="3650" required name="limite1" value="10"></label></div>
+<h3>Transition</h3><div class="devis"><label>Délai normal (jours)<input type="number" min="0" max="3650" required name="duree2" value="5"></label><label>Délai maximal (jours)<input type="number" min="0" max="3650" required name="limite2" value="10"></label></div>
+<h3>Prestation résiduelle</h3><div class="devis"><label>Délai normal (jours)<input type="number" min="0" max="3650" required name="duree3" value="5"></label><label>Délai maximal (jours)<input type="number" min="0" max="3650" required name="limite3" value="10"></label></div>
+<h3>Retard et risque</h3><div class="devis"><label>Délai normal (jours)<input type="number" min="0" max="3650" required name="duree4" value="5"></label><label>Délai maximal (jours)<input type="number" min="0" max="3650" required name="limite4" value="10"></label></div>
+<p>Deux paramètres indépendants règlent le partage de la fiabilité et des aléas de livraison. À 0 %, les tirages sont indépendants. À 100 %, chaque étude est comparée au même tirage pour le facteur concerné. Le premier retard modifie ainsi la chance de recevoir la seconde étude. Les bornes ci-dessous font varier uniquement la fiabilité commune.</p>
+      <p>Le gain minimal et l’écart maximal portent sur toutes les pondérations de 0 à 100 %, pour le plan choisi et ses décisions fixées. Ils ne bornent pas le coût réellement constaté.</p>
+    </fieldset>
+    <fieldset id="incertitude">
+      <legend>Sur quelles pièces repose votre estimation ?</legend>
+      <p>
+        Choisissez le niveau le plus faible du groupe. Une observation locale
+        doit porter sur le même service. Les références sont reprises dans la
+        note imprimée.
+      </p>
+    </fieldset>
+    <fieldset>
+      <legend>Crédits par exercice et retour au contrat</legend>
+      <p>Cette simulation distincte compare le maintien du contrat, la reprise et la solution mixte. Une tentative est possible en début d’exercice. En cas d’échec, les frais de départ restent dus et le contrat continue. Après réussite, un retour définitif au contrat est possible une fois le chevauchement terminé.</p>
+      <label>Coût total du retour, payé en début d’exercice (€)<input type="number" required name="retour30" min="0" max="10000000000" value="20000"></label>
+      <p>Une case vide reprend le prix annuel de référence ou 350 000 € de crédits. Les plafonds s’appliquent séparément à chaque scénario possible, sans report entre exercices. Les dépenses récurrentes sont payées mensuellement à terme échu, en euros constants. Les études et l’abandon du projet sont traités séparément.</p>
+      <div id="exercices30"></div>
+      <section id="projection30" aria-live="polite"></section>
+    </fieldset>
+    <button type="reset">Rétablir l’exemple</button>
+    <button type="button" id="papier">Imprimer la note</button>
+  </form>
+  <section aria-live="polite" id="resultats"></section>
+  <p>Seul le calcul en deux étapes applique ces contraintes. Une commande engage une perte supplémentaire hors budget, même sans livraison. Toute suite susceptible de dépasser l’échéance est écartée. L’abandon met fin au projet, avec un coût incluant les bénéfices perdus, hors études et attente déjà comptées. Les calculs précédents servent de référence sans ces contraintes.</p>
+  <section id="sequence" aria-live="polite"></section>
+  <h2>Comparaison séparée des commandes simultanées</h2>
+  <p>Les 32 choix ci-dessous supposent des fiabilités indépendantes et permettent de commander plus de deux études. Leur export porte uniquement sur cette comparaison.</p>
+  <section id="portefeuille" aria-live="polite"></section>
+  <section id="valeur" aria-live="polite"></section>
+  <section id="analyse" aria-live="polite"></section>
+  <h2>Comment lire le seuil</h2>
+  <p>
+    Le seuil est le prix annuel du contrat actuel au-dessus duquel la reprise
+    devient moins coûteuse en espérance. Le prix de la prestation résiduelle
+    reste fixe. Vérifiez la réversibilité, les délais de recrutement et la
+    couverture des astreintes avant de décider.
+  </p>
+  <p>
+    Les frais engagés au départ restent acquis dans les deux issues. En cas
+    d’échec, le contrat actuel continue seul. En cas de succès, les dépenses
+    internes et résiduelles commencent après le délai indiqué. Le contrat
+    initial se poursuit aussi pendant le chevauchement. Les flux sont actualisés
+    en fin de mois, sans valeur terminale. Le scénario dégradé ajoute trois mois
+    de délai et dix points de risque, dans la limite de 100 %.
+  </p>
+  <p>
+    Les
+    <a href="https://statistiques.francetravail.org/offres/offrespub/228438"
+      >statistiques de France Travail</a
+    >
+    décrivent des offres clôturées. Pour le risque de votre projet, utilisez la
+    fréquence des campagnes comparables sans prise de poste à la date prévue.
+  </p>
+  <footer>
+    Frontière　/　Cycle 27　·　Calcul local　·　Hypothèses imprimées avec les
+    résultats
+  </footer>
+  <script src="hybride22.js"></script>
+  <script src="preuves23.js"></script>
+  <script src="etudes25.js"></script>
+  <script src="information24.js"></script>
+  <script src="portefeuille26.js"></script>
+  <script src="sequence27.js"></script>
+  <script src="credits30.js"></script>
+</html>
