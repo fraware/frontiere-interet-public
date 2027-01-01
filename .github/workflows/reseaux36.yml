@@ -1,0 +1,41 @@
+name: Trois passages espacés sur les parcours publics
+on:
+  workflow_dispatch:
+  push:
+    branches: [programme/observations-36]
+    paths: [.github/workflows/reseaux36.yml]
+permissions:
+  contents: read
+jobs:
+  parcours:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            demande
+      - run: |
+          if ! command -v pdftotext; then
+            if [[ "$RUNNER_OS" == macOS ]]; then
+              HOMEBREW_NO_AUTO_UPDATE=1 brew install poppler
+            else
+              sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils
+            fi
+          fi
+          command -v pdftotext
+      - name: Lire les trois parcours et contrôler le réseau de sortie
+        shell: bash
+        run: |
+          python3 -m scripts.serie36 | tee poste.jsonl
+      - uses: actions/upload-artifact@v7
+        with:
+          name: poste-${{ matrix.os }}
+          path: poste.jsonl
+          retention-days: 30
