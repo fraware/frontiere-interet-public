@@ -4,6 +4,7 @@ import hashlib, io, json, re, subprocess, sys, zipfile
 from pathlib import Path
 from datetime import datetime, timezone
 from scripts.campagne34 import analyser
+from scripts.distribution36 import distribution
 from scripts.fenetres35 import analyser as fenetres
 
 
@@ -48,4 +49,6 @@ if __name__ == "__main__":
     x = analyser(d, fin)
     print(json.dumps(x["jours"]))
     (d / "bilan.json").write_text(json.dumps(x, indent=2))
-    (d / "fenetres35.json").write_text(json.dumps(fenetres(d, fin), indent=2))
+    releves = fenetres(d, fin)
+    (d / "fenetres35.json").write_text(json.dumps(releves, indent=2))
+    (d / "distribution36.json").write_text(json.dumps(list(distribution(releves)), indent=2))

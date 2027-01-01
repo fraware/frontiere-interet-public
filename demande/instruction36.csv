@@ -1,0 +1,16 @@
+reference;minutes;heures_imputables;salaire_brut_mensuel;euros_bruts
+minimum conditionnel;5;1200;3736;3.11
+milieu conditionnel;47.5;1200;3736;29.58
+maximum conditionnel;90;1200;3736;56.04
+moyenne pondérée de la rubrique;30.875;1200;3736;19.22
+dossier entier publié;49.7;1200;3736;30.95
+minimum conditionnel;5;1400;3736;2.67
+milieu conditionnel;47.5;1400;3736;25.35
+maximum conditionnel;90;1400;3736;48.03
+moyenne pondérée de la rubrique;30.875;1400;3736;16.48
+dossier entier publié;49.7;1400;3736;26.53
+minimum conditionnel;5;1600;3736;2.34
+milieu conditionnel;47.5;1600;3736;22.18
+maximum conditionnel;90;1600;3736;42.03
+moyenne pondérée de la rubrique;30.875;1600;3736;14.42
+dossier entier publié;49.7;1600;3736;23.21
