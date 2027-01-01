@@ -1,0 +1,80 @@
+{
+ "164492007000": [
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "mode": "temoin",
+   "secondes": 8.351,
+   "etat": "succès",
+   "processeurs": 4,
+   "sha256": "8d7e788eb4e0d3429a08e8edee3661f37341f561e13c777b0e0eae83445a94b7"
+  },
+  {
+   "application": "estime",
+   "mode": "temoin",
+   "secondes": 59.99,
+   "etat": "succès",
+   "processeurs": 4,
+   "sha256": "8d7e788eb4e0d3429a08e8edee3661f37341f561e13c777b0e0eae83445a94b7"
+  },
+  {
+   "application": "suite.territoriale",
+   "mode": "temoin",
+   "secondes": 37.581,
+   "etat": "succès",
+   "processeurs": 4,
+   "sha256": "8d7e788eb4e0d3429a08e8edee3661f37341f561e13c777b0e0eae83445a94b7"
+  }
+ ],
+ "164492007002": [
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "mode": "sans_cache",
+   "secondes": 0.761,
+   "etat": "ENOTCACHED",
+   "processeurs": 4,
+   "sha256": "8d7e788eb4e0d3429a08e8edee3661f37341f561e13c777b0e0eae83445a94b7"
+  },
+  {
+   "application": "estime",
+   "mode": "sans_cache",
+   "secondes": 2.103,
+   "etat": "ENOTCACHED",
+   "processeurs": 4,
+   "sha256": "8d7e788eb4e0d3429a08e8edee3661f37341f561e13c777b0e0eae83445a94b7"
+  },
+  {
+   "application": "suite.territoriale",
+   "mode": "sans_cache",
+   "secondes": 2.02,
+   "etat": "ENOTCACHED",
+   "processeurs": 4,
+   "sha256": "8d7e788eb4e0d3429a08e8edee3661f37341f561e13c777b0e0eae83445a94b7"
+  }
+ ],
+ "164492007102": [
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "mode": "mono",
+   "secondes": 10.797,
+   "etat": "succès",
+   "processeurs": 1,
+   "sha256": "8d7e788eb4e0d3429a08e8edee3661f37341f561e13c777b0e0eae83445a94b7"
+  },
+  {
+   "application": "estime",
+   "mode": "mono",
+   "secondes": 96.199,
+   "etat": "succès",
+   "processeurs": 1,
+   "sha256": "8d7e788eb4e0d3429a08e8edee3661f37341f561e13c777b0e0eae83445a94b7"
+  },
+  {
+   "application": "suite.territoriale",
+   "mode": "mono",
+   "secondes": 74.06,
+   "etat": "succès",
+   "processeurs": 1,
+   "sha256": "8d7e788eb4e0d3429a08e8edee3661f37341f561e13c777b0e0eae83445a94b7"
+  }
+ ]
+}

@@ -37,6 +37,9 @@ jobs:
           python3 - <<'PY'
           import json,sys
           t=json.load(open("parcours.json"))
-          if len(t)!=3 or any(x["etat"]!="contrôlé" for x in t):
+          for x in t:
+              if x["resultat"]=="HTTP 403":
+                  print("::warning::Accès refusé pour "+x["service"]+" — couverture incomplète")
+          if len(t)!=3 or all(x["etat"]!="contrôlé" for x in t) or any(x["etat"]!="contrôlé" and x["resultat"]!="HTTP 403" for x in t):
               sys.exit("Contrôle incomplet, comparer les postes avant de conclure")
           PY

@@ -1,0 +1,52 @@
+name: Préparer les relevés pour examen
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 4 * * *'
+permissions:
+  contents: read
+jobs:
+  proposition:
+    if: github.repository == 'fraware/frontiere-interet-public'
+    timeout-minutes: 45
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - {source: surveillance, commande: surveiller_sources_institutionnelles}
+          - {source: sources, commande: decouvrir_sources_publiques}
+          - {source: sources, commande: balayer_catalogue_national}
+          - {source: decp, commande: collecter_catalogues_decp}
+          - {source: canaux, commande: decouvrir_liens_syndication}
+          - {source: besoins, commande: collecter_besoins_publics}
+          - {source: flux, commande: collecter_flux_publics}
+          - {source: beauamp, commande: collecter_beauamp}
+          - {source: deliberations, commande: moissonner_deliberations_publiques}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Collecter puis contrôler avant toute préparation
+        env:
+          SOURCE: ${{ matrix.source }}
+          COMMANDE: ${{ matrix.commande }}
+        run: |
+          set -eu
+          python3 "scripts/$COMMANDE.py"
+          mkdir "$RUNNER_TEMP/examen"
+          git rev-parse HEAD > "$RUNNER_TEMP/examen/base"
+          python3 -m scripts.prealable29 "$SOURCE" > "$RUNNER_TEMP/examen/empreintes"
+          git add -- institutionnel
+          git diff --cached --binary > "$RUNNER_TEMP/examen/releve.patch"
+          if test -s "$RUNNER_TEMP/examen/releve.patch"; then
+            git apply --cached --reverse --check "$RUNNER_TEMP/examen/releve.patch"
+          fi
+          cd "$RUNNER_TEMP/examen"
+          sha256sum base empreintes releve.patch > controle
+      - uses: actions/upload-artifact@v4
+        with:
+          name: proposition-${{ matrix.commande }}
+          path: ${{ runner.temp }}/examen
+          retention-days: 14
