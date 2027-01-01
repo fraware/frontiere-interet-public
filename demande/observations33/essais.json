@@ -1,0 +1,182 @@
+{
+ "164560237967": [
+  {
+   "application": "suite.territoriale",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "vide",
+   "code": "ENOTCACHED"
+  },
+  {
+   "application": "suite.territoriale",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "complet",
+   "id": "suite.territoriale",
+   "archive": "b135d7f15d658116f3b9622ddaff0160d94a58b25e3bb6bf40ea849a4d5ff231",
+   "preparation_s": 0.45,
+   "installation_s": 9.51,
+   "construction_et_base_s": 17.51,
+   "controle_s": 2.47,
+   "total_s": 29.94,
+   "code": 0
+  },
+  {
+   "application": "suite.territoriale",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "natif",
+   "id": "suite.territoriale",
+   "archive": "b135d7f15d658116f3b9622ddaff0160d94a58b25e3bb6bf40ea849a4d5ff231",
+   "preparation_s": 0.43,
+   "installation_s": 9.24,
+   "construction_et_base_s": 17.34,
+   "controle_s": 2.46,
+   "total_s": 29.48,
+   "code": 0
+  },
+  {
+   "application": "suite.territoriale",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "tiers",
+   "id": "suite.territoriale",
+   "archive": "b135d7f15d658116f3b9622ddaff0160d94a58b25e3bb6bf40ea849a4d5ff231",
+   "preparation_s": 0.43,
+   "installation_s": 9.87,
+   "construction_et_base_s": 18.46,
+   "controle_s": 2.46,
+   "total_s": 31.22,
+   "code": 0
+  },
+  {
+   "application": "suite.territoriale",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "deux",
+   "id": "suite.territoriale",
+   "archive": "b135d7f15d658116f3b9622ddaff0160d94a58b25e3bb6bf40ea849a4d5ff231",
+   "preparation_s": 0.44,
+   "installation_s": 10.2,
+   "construction_et_base_s": 17.63,
+   "controle_s": 2.48,
+   "total_s": 30.75,
+   "code": 0
+  }
+ ],
+ "164560238052": [
+  {
+   "application": "estime",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "vide",
+   "code": "ENOTCACHED"
+  },
+  {
+   "application": "estime",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "complet",
+   "id": "estime",
+   "archive": "4bf9eb17931ba7d4f6b47f2d1c5d4c43ae01264cf0d815d261bc0993a6973fab",
+   "preparation_s": 0.25,
+   "installation_s": 15.6,
+   "construction_et_base_s": 47.32,
+   "controle_s": 0.28,
+   "total_s": 63.45,
+   "code": 0
+  },
+  {
+   "application": "estime",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "natif",
+   "id": "estime",
+   "archive": "4bf9eb17931ba7d4f6b47f2d1c5d4c43ae01264cf0d815d261bc0993a6973fab",
+   "preparation_s": 0.25,
+   "installation_s": 15.26,
+   "construction_et_base_s": 46.83,
+   "controle_s": 0.27,
+   "total_s": 62.61,
+   "code": 0
+  },
+  {
+   "application": "estime",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "tiers",
+   "id": "estime",
+   "archive": "4bf9eb17931ba7d4f6b47f2d1c5d4c43ae01264cf0d815d261bc0993a6973fab",
+   "preparation_s": 0.25,
+   "installation_s": 15.22,
+   "construction_et_base_s": 46.69,
+   "controle_s": 0.28,
+   "total_s": 62.44,
+   "code": 0
+  },
+  {
+   "application": "estime",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "deux",
+   "id": "estime",
+   "archive": "4bf9eb17931ba7d4f6b47f2d1c5d4c43ae01264cf0d815d261bc0993a6973fab",
+   "preparation_s": 0.26,
+   "installation_s": 15.8,
+   "construction_et_base_s": 47.36,
+   "controle_s": 0.28,
+   "total_s": 63.71,
+   "code": 0
+  }
+ ],
+ "164560238060": [
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "vide",
+   "code": "ENOTCACHED"
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "complet",
+   "id": "agrements-assistants-maternels-et-familiaux",
+   "archive": "25893fa9fdba61d98d6e4ede6fdbcb3d3542862f72b69fc6491c46e69b5b55a6",
+   "preparation_s": 0.02,
+   "installation_s": 4.25,
+   "construction_et_base_s": "",
+   "controle_s": 3.98,
+   "total_s": 8.25,
+   "code": 0
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "natif",
+   "id": "agrements-assistants-maternels-et-familiaux",
+   "archive": "25893fa9fdba61d98d6e4ede6fdbcb3d3542862f72b69fc6491c46e69b5b55a6",
+   "preparation_s": 0.07,
+   "installation_s": 4.25,
+   "construction_et_base_s": "",
+   "controle_s": 4.96,
+   "total_s": 9.28,
+   "code": 0
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "tiers",
+   "id": "agrements-assistants-maternels-et-familiaux",
+   "archive": "25893fa9fdba61d98d6e4ede6fdbcb3d3542862f72b69fc6491c46e69b5b55a6",
+   "preparation_s": 0.02,
+   "installation_s": 3.91,
+   "construction_et_base_s": "",
+   "controle_s": 3.84,
+   "total_s": 7.77,
+   "code": 0
+  },
+  {
+   "application": "agrements-assistants-maternels-et-familiaux",
+   "ressources": "5bfab8154dcdd723e340f3867671f84f85cb19f4e67fa6f24653d253e1e0172d",
+   "mode": "deux",
+   "id": "agrements-assistants-maternels-et-familiaux",
+   "archive": "25893fa9fdba61d98d6e4ede6fdbcb3d3542862f72b69fc6491c46e69b5b55a6",
+   "preparation_s": 0.02,
+   "installation_s": 3.91,
+   "construction_et_base_s": "",
+   "controle_s": 3.96,
+   "total_s": 7.89,
+   "code": 0
+  }
+ ]
+}
