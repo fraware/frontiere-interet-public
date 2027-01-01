@@ -1,0 +1,28 @@
+name: Parcours publics et réseaux de sortie
+on:
+  workflow_dispatch:
+  push:
+    branches: [programme/observations-33, main]
+    paths: [.github/workflows/poste33.yml, scripts/poste33.py]
+permissions:
+  contents: read
+jobs:
+  poste:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            demande
+      - run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils)
+      - run: python3 -m scripts.poste33 | tee poste.json
+        shell: bash
+      - uses: actions/upload-artifact@v7
+        with:
+          name: poste
+          path: poste.json
+          retention-days: 90
+          if-no-files-found: error
