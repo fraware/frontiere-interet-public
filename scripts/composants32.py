@@ -41,7 +41,7 @@ def charger(d, reseau):
             raise ValueError(k)
 
 
-def essai(d, nom):
+def essai(d, nom, barriere=None):
     if {n for _, n in socket.if_nameindex()} != {"lo"}:
         raise RuntimeError("réseau")
     charger(d, False)
@@ -50,9 +50,28 @@ def essai(d, nom):
     if sha != (d / "empreinte").read_text():
         raise ValueError("archive")
     source = d / "original"
-    source.mkdir()
-    with tarfile.open(arc) as f:
-        f.extractall(source, filter="data")
+    if barriere is None:
+        source.mkdir()
+        with tarfile.open(arc) as f:
+            f.extractall(source, filter="data")
+    if nom == "ensemble":
+        from multiprocessing import get_context
+
+        ctx = get_context("spawn")
+        verrou = ctx.Barrier(3, timeout=120)
+        enfants = [
+            ctx.Process(target=essai, args=(d, r["id"], verrou))
+            for r in lire("reprise19.csv")
+        ]
+        if len(enfants) != 3:
+            raise ValueError("cohorte")
+        for p in enfants:
+            p.start()
+        for p in enfants:
+            p.join()
+        if any(p.exitcode for p in enfants):
+            raise RuntimeError("essai commun")
+        return
     (app,) = [a for a in lire("reprise19.csv") if a["id"] == nom]
     objets = paquets(source / nom)
     index = {"".join(p.parts[-3:]): p for p in objets}
@@ -66,6 +85,9 @@ def essai(d, nom):
         ("version_B", 2, 2),
         ("versions_AB", 3, 3),
     ]:
+        if barriere is not None and mode != "rupture_AB":
+            continue
+        intervalle = {}
         with tempfile.TemporaryDirectory(dir=d) as tmp:
             r = Path(tmp) / nom
             shutil.copytree(source / nom, r, symlinks=True)
@@ -94,6 +116,11 @@ def essai(d, nom):
                             integrity="sha512-" + h,
                         )
                     versions.append(x["version"])
+                if barriere is not None:
+                    import time
+
+                    barriere.wait()
+                    intervalle["debut_ns"] = time.monotonic_ns()
                 if remplacements:
                     p.write_text(json.dumps(lock))
 
@@ -126,7 +153,11 @@ def essai(d, nom):
                     or "ENOTCACHED" not in log.read_text(errors="replace")
                 ):
                     raise
-                resultat = {"code": "ENOTCACHED"}
+                if barriere is not None:
+                    import time
+
+                    intervalle["fin_ns"] = time.monotonic_ns()
+                resultat = {"code": "ENOTCACHED", **intervalle}
             print(
                 "OBS32 "
                 + json.dumps(
