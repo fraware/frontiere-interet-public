@@ -74,14 +74,14 @@ def remplacer(root, n):
         )
 
 
-def essai(d, nom):
+def essai(d, nom, *, systeme="/usr/bin:/bin", variantes=None, journal="OBS36"):
     if {n for _, n in socket.if_nameindex()} != {"lo"}:
         raise ValueError("réseau")
     arch = {"aarch64": "arm64", "x86_64": "x64"}[platform.machine()]
     r = d / "initial" / nom
     os.environ.pop("ARCHIVE_27", None)
     os.environ["PATH"] = (
-        f"{r}/tool/node_modules/node-linux-{arch}/bin:{d}/cli/node_modules/.bin:/usr/bin:/bin"
+        f"{r}/tool/node_modules/node-linux-{arch}/bin:{d}/cli/node_modules/.bin:{systeme}"
     )
     if (
         subprocess.check_output(["node", "-p", "process.arch"], text=True).strip()
@@ -135,19 +135,19 @@ def essai(d, nom):
             flush=True,
         )
 
-    for variante in ("origine", n):
+    if variantes is None:
+        variantes = {"origine": None, n: lambda root: remplacer(root, n)}
+    for variante, installer in variantes.items():
         try:
             res = mesurer(
                 r,
                 x,
                 essais_http=45,
                 avant_installation=froid,
-                apres_installation=(
-                    None if variante == "origine" else lambda root: remplacer(root, n)
-                ),
+                apres_installation=installer,
             )
             print(
-                "OBS36 "
+                "{} ".format(journal)
                 + json.dumps(dict(architecture=arch, variante=variante, **res)),
                 flush=True,
             )
