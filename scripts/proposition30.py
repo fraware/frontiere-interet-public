@@ -36,7 +36,19 @@ def preparer(source, dossier):
     (dossier / "empreintes").write_text("".join(lignes))
     (dossier / "base").write_bytes(git("rev-parse", "HEAD"))
     if noms:
-        git("add", "--", "institutionnel")
+        # Le référentiel produit aussi deux synthèses hors d’institutionnel.
+        # Indexer uniquement les chemins validés, sans expansion de motifs.
+        subprocess.run(
+            [
+                "git",
+                "--literal-pathspecs",
+                "add",
+                "--pathspec-from-file=-",
+                "--pathspec-file-nul",
+            ],
+            input=("\0".join(noms) + "\0").encode(),
+            check=True,
+        )
         ajoutes = git("diff", "--cached", "--name-only", "-z").decode().split("\0")[:-1]
         if sorted(ajoutes) != sorted(noms):
             raise ValueError("périmètre modifié")
